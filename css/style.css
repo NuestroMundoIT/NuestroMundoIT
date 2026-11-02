@@ -1,135 +1,156 @@
+/* ==========================================================================
+   Variables
+   ========================================================================== */
+:root {
+  --color-bg: #0a0f1d;
+  --color-text: #efeaff;
+  --color-accent: #74c0fc;
+  --color-surface: #2b303f6c;
+
+  --font-heading: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+/* ==========================================================================
+   Reset y base
+   ========================================================================== */
 * {
-  /*Elimina el espacio blanco por defecto alrededor del <body> y de elementos*/
+  /* Elimina el espacio por defecto alrededor del <body> y de los elementos */
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
 body {
-  background-color: #0a0f1d;
-  color: #efeaff;
+  background-color: var(--color-bg);
+  color: var(--color-text);
   height: 100%;
 }
+
 h1,
 h2 {
-  font-family: "Plus Jakarta Sans";
+  font-family: var(--font-heading);
 }
+
 p,
 td,
 th,
 h3 {
-  font-family: "Inter";
+  font-family: var(--font-body);
 }
-/*font*/
+
+a {
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+/* Clases utilitarias de fuente */
 .plus-jakarta-sans {
-  font-family: "Plus Jakarta Sans", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-}
-.inter {
-  font-family: "Inter", sans-serif;
+  font-family: var(--font-heading);
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
 }
 
-a {
-  text-decoration: none;
-  color: #efeaff;
+.inter {
+  font-family: var(--font-body);
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
 }
-/*padre de navbar*/
+
+/* Header y navegación*/
+/* Padre del navbar */
 header {
   display: flex;
   justify-content: space-evenly;
   align-items: center;
   width: 100%;
   height: 105px;
-  /*background-color: #555fe9;*/
 }
-/*padre de etiqueta ul*/
+
+/* Padre de la etiqueta ul */
 .nav-header {
-  /*background-color: red;*/
   display: flex;
   justify-content: space-evenly;
   align-items: center;
   width: 100%;
   height: 100px;
 }
+
 .logo {
   text-align: left;
 }
+
 .logo div {
   display: flex;
-  text-align: left;
   justify-content: space-between;
   align-items: center;
   gap: 2px;
-  /*background-color: aqua;*/
+  text-align: left;
 }
+
 .logo div p {
-  background-color: #2b303f6c;
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 2px 10px;
   border-radius: 7px;
-  padding: 2px;
-  padding-inline: 10px;
-  color: #74c0fc;
+  background-color: var(--color-surface);
+  color: var(--color-accent);
 }
-/*ul*/
+
+/* ul */
 .menu {
   display: flex;
   justify-content: center;
   align-items: center;
-  list-style: none;
-  /*background-color: aqua;*/
+  /* gap separa cada li */
+  gap: 10px;
   width: auto;
   height: 100%;
-  padding: 0;
-  margin: 0;
-  gap: 10px;
-  /*gap espacia cada li*/
+  list-style: none;
 }
+
+/* Alinea los elementos del menú. */
 .menu li,
 .footer li {
-  /*alinea los elementos del menú*/
   display: flex;
   justify-content: center;
   align-items: center;
-  /*width: 100% a cada li obliga a cada botón a estirarse y ocupar 
-  todo el espacio disponible en la barra, empujando las palabras lejos unas de otras.*/
   height: 100%;
   padding: 0 15px;
-  /*background-color: #8d8b00;*/
 }
-/*fin menu*/
 
-/*proposito*/
+/* Página principal */
+/* Propósito */
+.acerca-de-nosotros-presentacion h1 {
+  font-size: 1.5em;
+}
 .acerca-de-nosotros {
-  height: 250px;
-  max-width: 4000px;
-  width: 100%;
   display: flex;
-  margin-top: 0;
   flex-direction: column;
-  /*background-color: #b2b4d8;*/
   justify-content: center;
   align-items: center;
+  width: 100%;
+  max-width: 4000px;
+  height: 250px;
   text-align: center;
 }
+
 .acerca-de-nosotros-presentacion {
-  font-size: 36px;
   height: fit-content;
+  font-size: 36px;
 }
+
 .acerca-de-nosotros-redes {
   display: flex;
   justify-content: center;
-  align-items: top;
-  text-align: center;
+  align-items: flex-start;
   gap: 20px;
   width: 100%;
   height: 350px;
-  /*background-color: #10bb6b6c;*/
+  text-align: center;
 }
 .acerca-de-nosotros-redes div {
   display: flex;
@@ -140,126 +161,245 @@ header {
   width: 250px;
   height: 250px;
   border-radius: 15px;
-  border: 2px solid white;
-  /* background-color: aqua;*/
+}
+.acerca-de-nosotros-redes-instagram,
+.acerca-de-nosotros-redes-discord {
+  color: var(--color-accent);
+  background-color: var(--color-surface);
+}
+/* El div que tiene la imagen de fondo */
+.acerca-de-nosotros-redes-instagram div:nth-child(1) {
+  background-image: url(../images/akar-icons--instagram-fill.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 150px; /* achicá o agrandá este valor */
+}
+
+.acerca-de-nosotros-redes-discord div:nth-child(1) {
+  background-image: url("../images/akar-icons--discord-fill.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 160px;
 }
 .acerca-de-nosotros-redes-instagram div:nth-child(1),
 .acerca-de-nosotros-redes-discord div:nth-child(1) {
-  flex: 2; /* Este ocupará el doble de espacio (ej. 66%) */
+  flex: 2;
   border: none;
 }
+
 .acerca-de-nosotros-redes-instagram div:nth-child(2),
 .acerca-de-nosotros-redes-discord div:nth-child(2) {
+  flex: 1;
   border: none;
-  flex: 1; /* Este ocupará la mitad de espacio que el anterior (ej. 33%) */
 }
+
 .made-in-argentina {
-  width: 100%;
-  height: 150px;
   display: flex;
   justify-content: center;
   align-items: flex-end;
-  color: #74c0fc;
-  /*background-color: aquamarine;*/
+  width: 100%;
+  height: 150px;
+  color: var(--color-accent);
 }
+
 .made-in-argentina div {
-  padding: 5px;
-  padding-inline: 15px;
-  border: 1px solid #74c0fc;
+  padding: 5px 15px;
+  border: 1px solid var(--color-accent);
   border-radius: 11px;
 }
-/*titulo: ¿que estas buscando?*/
+
+/* Título: ¿qué estás buscando? */
 .subtitulo1 {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
-  text-align: center;
   width: 100%;
-  padding-inline-start: 2%;
-  /*background-color: #2f38e0;*/
   height: 350px;
+  padding-inline-start: 2%;
+  text-align: center;
 }
-.boton-index {
-  background-color: transparent;
-  border-radius: 11px;
+
+.boton-index,
+.boton-recursos {
+  display: inline-block;
   margin-top: 50px;
-  padding: 50px;
-  padding-inline: 80px;
-  background-color: #2b303f6c;
-  color: #74c0fc;
+  padding: 50px 80px;
   border: none;
+  border-radius: 11px;
+  background-color: var(--color-surface);
+  color: var(--color-accent);
   cursor: pointer;
 }
 
 /* Footer */
 footer {
-  /*background-color: #b2b4d8;*/
   display: flex;
-  justify-content: space-between;
+  flex: 1 1 90px;
+  justify-content: space-around;
   align-items: center;
-  text-align: left;
-  height: 120px;
-  gap: 30px;
   width: 100%;
+  height: 150px;
   margin: 0 auto;
   padding-inline: 30px;
+  /*background-color: rgb(204, 143, 63);*/
 }
+
 .disclaimer {
-  flex: 0 1 390px;
-  /*background-color: red;*/
-}
-/*navegador en footer*/
-.nav-footer {
   display: flex;
-  align-items: center;
+  flex-direction: column;
   justify-content: center;
-  flex: 1 1 100px;
-  gap: 20px;
-  /*background-color: rgb(151, 103, 40);*/
-}
-.nav-footer section {
-  display: flex;
-  justify-content: space-evenly;
-  height: 100%;
-  /*background-color: beige;*/
-  gap: 10px;
-  flex: 1 2;
-}
-.contacto {
+  align-items: center; /*centra horizontalmente al div hijo */
   text-align: left;
-  list-style: none;
+  flex: 0 1 50%;
+  height: 100%;
+  /*background-color: #4c30aa;*/
+}
+.disclaimer div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  width: 80%;
+  height: 100%;
+  /*background-color: #3748e0;*/
+}
+
+/* Navegador en footer */
+.menu-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1 2;
+  gap: 20px;
+  height: 100%;
+  width: 50%;
+  /*background-color: rgba(77, 141, 119, 0.774);*/
+  padding: 0;
 }
 .contacto ul {
   list-style: none;
-  /*background-color: #74c0fc;*/
-  padding: 0;
-  margin: 0;
+  /*background-color: #9cbb47;*/
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
-.contenedor-cursos {
-  /*background-color: #74c0fc;*/
+/* Página de cursos */
+.titulo-recorrido {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
   width: 100%;
+  height: 100px;
+  text-align: center;
+}
+
+.recorrido-menu li {
+  padding: 6px;
+  border: 1px solid var(--color-surface);
+  border-radius: 10px;
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+}
+.recorrido-menu button {
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font-family: var(--font-body);
+  font-size: inherit;
+  cursor: pointer;
+}
+
+.recorrido-menu button[aria-pressed="true"] {
+  text-decoration: underline;
+}
+
+.contenedor-recursos {
   display: grid;
+  grid-template-columns: repeat(5, calc(100% / 5.8));
   justify-content: center;
   align-items: center;
-  grid-template-columns: repeat(5, calc((100%) / 5.8));
+  gap: 30px;
+  width: 100%;
   padding-top: 30px;
   padding-bottom: 50px;
-  gap: 30px;
   border: none;
 }
 
-.contenedor-cursos div {
+.contenedor-recursos div {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
+  width: 260px;
+  height: 150px;
+  margin: 0 auto;
   border: 1px solid white;
   border-radius: 10px;
-  height: 150px;
-  width: 260px;
-  margin: 0 auto;
   cursor: pointer;
-  /*background-color: rgb(46, 114, 114);*/
 }
+.contenedor-recursos div a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  text-align: center;
+}
+/* Tarjeta de universidad */
+.contenedor-recursos .tarjeta-universidad {
+  gap: 6px;
+  padding: 10px;
+  overflow-y: auto; /* si una universidad tiene muchas carreras, scrollea */
+  text-align: center;
+  cursor: default;
+}
+
+.tarjeta-titulo {
+  font-weight: 700;
+}
+
+.tarjeta-universidad ul {
+  list-style: none;
+}
+
+.tarjeta-universidad li a {
+  font-size: 0.8rem;
+  text-decoration: underline;
+}
+/* Mensaje cuando una categoría está vacía o falla la carga */
+.mensaje-vacio {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+/*contenedor de sugerencias*/
+.contenedor-sugerencias {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-surface);
+  margin: 50px 0;
+}
+.contenedor-sugerencias-texto{
+  font-size: 35px;
+  height: 100%;
+  width: 100%;
+  /*background-color: #74c0fc;*/
+}
+.contenedor-sugerencias div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  padding-inline: 80px;
+  gap: 30px;
+}
+

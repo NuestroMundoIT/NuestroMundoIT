@@ -3,26 +3,30 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>NMIT</title>
+    <meta
+      name="description"
+      content="Recursos de acceso abierto para impulsar tus habilidades tech desde cualquier punto de Argentina. 100% gratis y en un solo lugar."
+    />
+    <meta name="theme-color" content="#0a0f1d" />
+    <title>NMIT | nuestromundoit</title>
+
     <!-- Fuentes de Google -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-      rel="stylesheet"
-    />
-    <!--css --->
+
+    <!-- CSS -->
     <link rel="stylesheet" href="./css/style.css" />
-    <!--favicon--->
-    <link rel="icon" href="./images/logo.png" type="image/x-icon" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="./images/logo.png" type="image/png" />
   </head>
   <body>
     <header>
-      <nav class="nav-header">
+      <nav class="nav-header" aria-label="Principal">
         <div class="logo">
           <div>
             <div>
@@ -39,24 +43,23 @@
             <a href="#acerca-de-nosotros"><p>Acerca de Nosotros</p></a>
           </li>
           <li>
-            <a href="#recursos-e-instituciones"><p>Recursos Gratuitos</p></a>
-          </li>
-          <li>
             <a href="#contacto"><p>Contacto</p></a>
           </li>
         </ul>
       </nav>
     </header>
+
     <main>
       <section class="made-in-argentina">
         <div>
           <p>HECHO EN ARGENTINA</p>
         </div>
       </section>
+
       <section id="acerca-de-nosotros" class="acerca-de-nosotros">
         <article>
           <div class="acerca-de-nosotros-presentacion">
-            <h2>nuestromundoit</h2>
+            <h1>nuestromundoit</h1>
           </div>
           <p>
             Tu próximo paso empieza acá. Impulsá tus habilidades tech desde
@@ -65,7 +68,8 @@
           </p>
         </article>
       </section>
-      <article class="acerca-de-nosotros-redes">
+
+      <section class="acerca-de-nosotros-redes">
         <div class="acerca-de-nosotros-redes-instagram">
           <div></div>
           <div>
@@ -74,68 +78,55 @@
         </div>
         <div class="acerca-de-nosotros-redes-discord">
           <div></div>
-          <div><p>SUMATE A DISCORD</p></div>
+          <div>
+            <p>SUMATE A DISCORD</p>
+          </div>
         </div>
-      </article>
+      </section>
       <section class="subtitulo1">
         <div>
           <p>
             Presionando el botón podrás encontrar recursos de acceso abierto que
             fueron recopilados <br />
             de diversas fuentes argentinas e internacionales y se categorizaron
-            para facilitar su acceso <br />
+            para facilitar su acceso
           </p>
         </div>
-        <article>
-          <div class="contenedor-boton-index">
-            <button type="button" class="boton-index">
-              <p>EMPEZÁ EL RECORRIDO</p>
-            </button>
-          </div>
-        </article>
+        <div class="contenedor-boton-index">
+          <a class="boton-index" href="./pages/comenzaRecorrido.html">
+            <p>EMPEZÁ EL RECORRIDO</p>
+          </a>
+        </div>
       </section>
     </main>
-    <footer>
+
+   <footer class="footer">
       <section class="disclaimer">
-        <h3>Nuestro Mundo IT</h3>
-        <p>
-          Plataforma diseñada exclusivamente con fines informativos y educativos
-          para centralizar el acceso a recursos públicos y gratuitos.
-        </p>
+        <div>
+          <h3>Nuestro Mundo IT</h3>
+          <p>
+            Plataforma diseñada exclusivamente con fines informativos y
+            educativos para centralizar el acceso a recursos públicos y
+            gratuitos.
+          </p>
+        </div>
       </section>
-      <nav class="nav-footer">
-        <section class="menu-footer">
-          <div class="contacto">
-            <h3>CATEGORIAS</h3>
-            <ul>
-              <a href="./pages/cursos.html"><li>Cursos Gratuitos</li></a>
-              <a href="./pages/recursos.html"><li>Recursos Gratuitos</li></a>
-              <a href="./pages/eventos.html"><li>Eventos</li></a>
-              <a href="#"><li>Peliculas y Series</li></a>
-            </ul>
-          </div>
-          <div class="contacto">
-            <h3>COMUNIDAD</h3>
-            <ul>
-              <li>Instagram</li>
-              <li>Discord</li>
-            </ul>
-          </div>
-          <div class="contacto">
-            <h3>REPORTANOS</h3>
-            <ul>
-              <li>Sugeri Material Educativo</li>
-              <li>Reporta Enlaces Caidos</li>
-              <a href="./pages/descargoDeResponsabilidad.html"
-                ><li>Descargo de Responsabilidad</li></a
-              >
-            </ul>
-          </div>
-        </section>
-      </nav>
-      <div>
-        <p>&copy; 2026</p>
-      </div>
+      <section class="menu-footer">
+        <div class="contacto">
+          <ul>
+            <li><h3>COMUNIDAD</h3></li>
+            <li>Instagram</li>
+            <li>Discord</li>
+          </ul>
+        </div>
+        <div class="contacto">
+          <ul>
+            <li><h3>REPORTANOS</h3></li>
+            <li>Sugeri Material Educativo</li>
+            <li>Reporta Enlaces Caidos</li>
+          </ul>
+        </div>
+      </section>
     </footer>
   </body>
 </html>
