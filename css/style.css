@@ -1,6 +1,4 @@
-/* ==========================================================================
-   Variables
-   ========================================================================== */
+/* Variables */
 :root {
   --color-bg: #0a0f1d;
   --color-text: #efeaff;
@@ -11,9 +9,7 @@
   --font-body: "Inter", sans-serif;
 }
 
-/* ==========================================================================
-   Reset y base
-   ========================================================================== */
+/*global*/
 * {
   /* Elimina el espacio por defecto alrededor del <body> y de los elementos */
   margin: 0;
@@ -59,8 +55,7 @@ a {
   font-style: normal;
 }
 
-/* Header y navegación*/
-/* Padre del navbar */
+/* Header y nav*/
 header {
   display: flex;
   justify-content: space-evenly;
@@ -69,7 +64,6 @@ header {
   height: 105px;
 }
 
-/* Padre de la etiqueta ul */
 .nav-header {
   display: flex;
   justify-content: space-evenly;
@@ -120,116 +114,6 @@ header {
   align-items: center;
   height: 100%;
   padding: 0 15px;
-}
-
-/* Página principal */
-/* Propósito */
-.acerca-de-nosotros-presentacion h1 {
-  font-size: 1.5em;
-}
-.acerca-de-nosotros {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  max-width: 4000px;
-  height: 250px;
-  text-align: center;
-}
-
-.acerca-de-nosotros-presentacion {
-  height: fit-content;
-  font-size: 36px;
-}
-
-.acerca-de-nosotros-redes {
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 20px;
-  width: 100%;
-  height: 350px;
-  text-align: center;
-}
-.acerca-de-nosotros-redes div {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  width: 250px;
-  height: 250px;
-  border-radius: 15px;
-}
-.acerca-de-nosotros-redes-instagram,
-.acerca-de-nosotros-redes-discord {
-  color: var(--color-accent);
-  background-color: var(--color-surface);
-}
-/* El div que tiene la imagen de fondo */
-.acerca-de-nosotros-redes-instagram div:nth-child(1) {
-  background-image: url(../images/akar-icons--instagram-fill.svg);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 150px; /* achicá o agrandá este valor */
-}
-
-.acerca-de-nosotros-redes-discord div:nth-child(1) {
-  background-image: url("../images/akar-icons--discord-fill.svg");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 160px;
-}
-.acerca-de-nosotros-redes-instagram div:nth-child(1),
-.acerca-de-nosotros-redes-discord div:nth-child(1) {
-  flex: 2;
-  border: none;
-}
-
-.acerca-de-nosotros-redes-instagram div:nth-child(2),
-.acerca-de-nosotros-redes-discord div:nth-child(2) {
-  flex: 1;
-  border: none;
-}
-
-.made-in-argentina {
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  width: 100%;
-  height: 150px;
-  color: var(--color-accent);
-}
-
-.made-in-argentina div {
-  padding: 5px 15px;
-  border: 1px solid var(--color-accent);
-  border-radius: 11px;
-}
-
-/* Título: ¿qué estás buscando? */
-.subtitulo1 {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: center;
-  width: 100%;
-  height: 350px;
-  padding-inline-start: 2%;
-  text-align: center;
-}
-
-.boton-index,
-.boton-recursos {
-  display: inline-block;
-  margin-top: 50px;
-  padding: 50px 80px;
-  border: none;
-  border-radius: 11px;
-  background-color: var(--color-surface);
-  color: var(--color-accent);
-  cursor: pointer;
 }
 
 /* Footer */
@@ -285,6 +169,121 @@ footer {
   align-items: flex-start;
 }
 
+/* Index */
+/* Propósito */
+.acerca-de-nosotros-presentacion h1 {
+  font-size: 1.5em;
+}
+.acerca-de-nosotros {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 4000px;
+  height: 250px;
+  text-align: center;
+}
+
+.acerca-de-nosotros-presentacion {
+  height: fit-content;
+  font-size: 36px;
+}
+
+.acerca-de-nosotros-redes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+  height: 350px;
+}
+.acerca-de-nosotros-redes-instagram,
+.acerca-de-nosotros-redes-discord {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  width: 250px;
+  height: 250px;
+  border-radius: 15px;
+  color: var(--color-accent);
+  background-color: var(--color-surface);
+}
+/* El div que tiene la imagen de fondo */
+.acerca-de-nosotros-redes-instagram{
+  background-image: url(../images/akar-icons--instagram-fill.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 160px; /* achicá o agrandá este valor */
+}
+
+.acerca-de-nosotros-redes-discord p, .acerca-de-nosotros-redes-instagram p{
+  padding-bottom: 10px;
+}
+
+.acerca-de-nosotros-redes-discord{
+  background-image: url("../images/akar-icons--discord-fill.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 160px;
+  text-align: center;
+}
+.acerca-de-nosotros-redes-instagram div:nth-child(1),
+.acerca-de-nosotros-redes-discord div:nth-child(1) {
+  flex: 2;
+  border: none;
+}
+
+.acerca-de-nosotros-redes-instagram div:nth-child(2),
+.acerca-de-nosotros-redes-discord div:nth-child(2) {
+  flex: 1;
+  border: none;
+}
+
+.made-in-argentina {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  width: 100%;
+  height: 150px;
+  color: var(--color-accent);
+}
+
+.made-in-argentina div {
+  padding: 5px 15px;
+  border: 1px solid var(--color-accent);
+  border-radius: 11px;
+}
+
+/* Título: ¿qué estás buscando? */
+.subtitulo1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  height: 350px;
+  padding-inline-start: 2%;
+  text-align: center;
+}
+
+.boton-index,
+.boton-recursos {
+  display: inline-block;
+  margin-top: 50px;
+  padding: 50px 80px;
+  border: none;
+  border-radius: 11px;
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+  cursor: pointer;
+}
+.descargo-responsabilidad{
+  cursor: pointer;
+}
+/*fin index*/
+
 /* Página de cursos */
 .titulo-recorrido {
   display: flex;
@@ -292,8 +291,14 @@ footer {
   justify-content: center;
   gap: 6px;
   width: 100%;
-  height: 100px;
+  height: 200px;
   text-align: center;
+}
+a {
+  text-decoration: none;
+}
+.acerca-de-nosotros-redes a {
+  color: var(--color-accent);
 }
 
 .recorrido-menu li {
@@ -387,7 +392,7 @@ footer {
   background-color: var(--color-surface);
   margin: 50px 0;
 }
-.contenedor-sugerencias-texto{
+.contenedor-sugerencias-texto {
   font-size: 35px;
   height: 100%;
   width: 100%;
@@ -402,4 +407,3 @@ footer {
   padding-inline: 80px;
   gap: 30px;
 }
-

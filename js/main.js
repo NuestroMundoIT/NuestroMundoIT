@@ -1,8 +1,21 @@
-// Elementos del HTML
+// Elementos del HTML (ahora protegidos o manejados con seguridad)
 const contenedorRecursos = document.getElementById("contenedorRecursos");
 const menuComenzaRecorrido = document.getElementById("categorias-comenza-recorrido");
+const descargo = document.getElementById("descargo-responsabilidad");
 
 const CATEGORIA_INICIAL = "cursos_virtuales";
+
+// 1. Protegemos el evento del descargo de responsabilidad
+if (descargo) {
+    descargo.addEventListener("click", () => {
+        Swal.fire({
+            title: "DESCARGO DE RESPONSABILIDAD",
+            html: "<p style='text-align: justify'><br />NMIT (Nuestro Mundo IT) es una plataforma sin fines de lucro, diseñada exclusivamente con fines informativos y educativos para centralizar y facilitar el acceso a recursos tecnológicos públicos y gratuitos. NMIT no es titular ni responsable del contenido alojado en los sitios externos enlazados. <br />Propiedad Intelectual y Enlaces Externos: <br />NMIT actúa como un directorio y curador de hipervinculos. No alojamos, revendemos, reproducimos, distribuimos, ni comercializamos el contenido de terceros. Todos los cursos, libros, herramientas, repositorios y sitios oficiales enlazados pertenecen legítimamente a sus respectivos autores, creadores, instituciones o empresas de origen. <br />Uso nombre de marcas: <br />La mención y visualización de nombres de instituciones plataformas, herramientas o empresas se realiza con fines estrictamente informativos y de referencia para facilitar al usuario la identificación de la fuente oficial de origen, y no constituye un uso comercial de las marcas ni busca suplantar identidades, infringir derechos marcarios ni generar confusión sobre el origen de los servicios. <br />Limitación de responsabilidad: <br />Los creadores de NMIT no asumen responsabilidad de ninguna índole por modificaciones en los planes de estudio, costos, gratuidad, disponibilidad de cupos, términos de servicio, políticas de privacidad o fallas operativas de los sitios web externos vinculados. Se recomienda siempre verificar la información directamente en los canales oficiales de cada organización.</p>",
+            background: '#1d212eee',
+            color: '#d2d2d3'
+        });
+    });
+}
 
 // Acá guardo el JSON completo una sola vez
 let datos = {};
@@ -18,6 +31,8 @@ function esEnlaceSeguro(enlace) {
 }
 
 function mostrarMensaje(texto) {
+    // Validamos que el contenedor exista antes de usarlo para evitar otros errores si falta en otra página
+    if (!contenedorRecursos) return;
     const p = document.createElement("p");
     p.className = "mensaje-vacio";
     p.textContent = texto;
@@ -86,6 +101,8 @@ function crearTarjetaUniversidad(universidad, carreras) {
 
 // Dibuja en la misma página el array de la categoría elegida
 function mostrarCategoria(clave) {
+    if (!contenedorRecursos) return;
+
     const lista = Array.isArray(datos[clave]) ? datos[clave] : [];
 
     // descarta objetos vacíos y enlaces inválidos
@@ -110,32 +127,37 @@ function mostrarCategoria(clave) {
 }
 
 function activarBoton(clave) {
+    if (!menuComenzaRecorrido) return;
     menuComenzaRecorrido.querySelectorAll("button").forEach((boton) => {
         boton.setAttribute("aria-pressed", String(boton.dataset.categoria === clave));
     });
 }
 
 // Un solo listener para todo el menú
-menuComenzaRecorrido.addEventListener("click", (evento) => {
-    const boton = evento.target.closest("button[data-categoria]");
-    if (!boton) return;
+if (menuComenzaRecorrido) {
+    menuComenzaRecorrido.addEventListener("click", (evento) => {
+        const boton = evento.target.closest("button[data-categoria]");
+        if (!boton) return;
 
-    activarBoton(boton.dataset.categoria);
-    mostrarCategoria(boton.dataset.categoria);
-});
-
-// Llamo al JSON en comenzar recorrido
-fetch("../document.json")
-    .then((response) => {
-        if (!response.ok) throw new Error(`Error ${response.status}`);
-        return response.json();
-    })
-    .then((data) => {
-        datos = data;
-        activarBoton(CATEGORIA_INICIAL);
-        mostrarCategoria(CATEGORIA_INICIAL);
-    })
-    .catch((error) => {
-        console.error("Error al cargar el JSON:", error);
-        mostrarMensaje("No se pudieron cargar los recursos.");
+        activarBoton(boton.dataset.categoria);
+        mostrarCategoria(boton.dataset.categoria);
     });
+}
+
+// Llamo al JSON en comenzar recorrido (solo se ejecuta si el contenedor del recorrido existe en la página)
+if (contenedorRecursos) {
+    fetch("../document.json")
+        .then((response) => {
+            if (!response.ok) throw new Error(`Error ${response.status}`);
+            return response.json();
+        })
+        .then((data) => {
+            datos = data;
+            activarBoton(CATEGORIA_INICIAL);
+            mostrarCategoria(CATEGORIA_INICIAL);
+        })
+        .catch((error) => {
+            console.error("Error al cargar el JSON:", error);
+            mostrarMensaje("No se pudieron cargar los recursos.");
+        });
+}
