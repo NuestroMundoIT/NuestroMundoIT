@@ -5,7 +5,7 @@ const descargo = document.getElementById("descargo-responsabilidad");
 
 const CATEGORIA_INICIAL = "cursos_virtuales";
 
-// 1. Protegemos el evento del descargo de responsabilidad
+// descargo de responsabilidad
 if (descargo) {
     descargo.addEventListener("click", () => {
         Swal.fire({
@@ -68,34 +68,56 @@ function crearTarjeta(element) {
 
 // Agrupa las carreras por universidad: { "UNDeC" => [carrera1, carrera2] }
 function agruparPorUniversidad(lista) {
-    const grupos = new Map();
+    // creo la variable map
+    const map = new Map();
 
     lista.forEach((item) => {
-        const universidad = item.universidad.trim();
-        if (!grupos.has(universidad)) grupos.set(universidad, []);
-        grupos.get(universidad).push(item);
+        // Si la universidad todavía no está en el mapa, la creamos
+        if (!map.has(item.universidad)) {
+            map.set(item.universidad, {
+                carreras: [],
+                aclaracion: item.aclaracion || ""
+            });
+        }
+        // Agregamos la carrera a su respectiva universidad
+        map.get(item.universidad).carreras.push({
+            nombre: item.nombre,
+            enlace: item.enlace
+        });
+
     });
 
-    return grupos;
+    return map;
 }
 
 // Tarjeta de universidad: nombre arriba y sus carreras como links abajo
-function crearTarjetaUniversidad(universidad, carreras) {
+function crearTarjetaUniversidad(universidad, carreras, aclaracion) {
     const tarjeta = document.createElement("div");
     tarjeta.className = "tarjeta-universidad";
 
+    //titulo de la universidad
     const titulo = document.createElement("p");
     titulo.className = "tarjeta-titulo";
     titulo.textContent = universidad;
 
+   
+    // Solo creamos y agregamos la aclaración si no esta vacia
+    if (aclaracion) {
+        const aclaracionUniversidad = document.createElement("p");
+        aclaracionUniversidad.textContent = aclaracion;
+    }
+    
+    //listado de carreras
     const lista = document.createElement("ul");
-    carreras.forEach((carrera) => {
-        const li = document.createElement("li");
-        li.append(crearEnlace(carrera.enlace, carrera.nombre.trim()));
-        lista.append(li);
-    });
+    if (Array.isArray(carreras)) {
+        carreras.forEach((carrera) => {
+            const li = document.createElement("li");
+            li.append(crearEnlace(carrera.enlace, carrera.nombre.trim()));
+            lista.append(li);
+        });
+    }
 
-    tarjeta.append(titulo, lista);
+   tarjeta.append(titulo, lista, aclaracion);
     return tarjeta;
 }
 
@@ -116,9 +138,10 @@ function mostrarCategoria(clave) {
     // si los items tienen "universidad", se agrupan; si no, tarjetas simples
     if (items.every((item) => item.universidad && item.nombre)) {
         const grupos = agruparPorUniversidad(items);
-        const tarjetas = [...grupos].map(([universidad, carreras]) =>
-            crearTarjetaUniversidad(universidad, carreras)
-        );
+        // datos es el objeto que trae { carreras, aclaracion }
+        const tarjetas = [...grupos.entries()].map(([universidad, datos]) => {
+            return crearTarjetaUniversidad(universidad, datos.carreras, datos.aclaracion);
+        });
         contenedorRecursos.replaceChildren(...tarjetas);
         return;
     }

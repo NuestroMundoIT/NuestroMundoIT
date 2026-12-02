@@ -407,3 +407,260 @@ a {
   padding-inline: 80px;
   gap: 30px;
 }
+
+/* ---------- Notebook chica / tablet horizontal ---------- */
+@media (max-width: 1100px) {
+  .contenedor-recursos {
+    grid-template-columns: repeat(3, 1fr);
+    padding-inline: 20px;
+  }
+
+  .contenedor-recursos div {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .contenedor-sugerencias div {
+    padding-inline: 30px;
+  }
+
+  .contenedor-sugerencias-texto {
+    font-size: 28px;
+  }
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 900px) {
+  /* Header */
+  header {
+    height: auto;
+  }
+
+  .nav-header {
+    height: auto;
+    padding: 15px 20px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .menu li,
+  .footer li {
+    padding: 8px 12px;
+  }
+
+  /* Index: redes */
+  .acerca-de-nosotros-redes {
+    height: auto;
+    padding: 20px;
+    flex-wrap: wrap;
+  }
+
+  /* Recorrido: 2 columnas */
+  .contenedor-recursos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Sugerencias: apilado */
+  .contenedor-sugerencias {
+    flex-direction: column;
+    height: auto;
+    padding: 30px 0;
+  }
+
+  .contenedor-sugerencias div {
+    height: auto;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .contenedor-sugerencias-texto {
+    text-align: center;
+  }
+
+  /* Footer apilado */
+  footer {
+    flex-direction: column;
+    height: auto;
+    padding: 30px 20px;
+    gap: 30px;
+  }
+
+  .disclaimer,
+  .disclaimer div {
+    width: 100%;
+    flex: none;
+    height: auto;
+  }
+
+  .menu-footer {
+    width: 100%;
+    flex: none;
+    height: auto;
+    align-items: flex-start;
+    justify-content: space-around;
+  }
+}
+
+/* ---------- Celu ---------- */
+@media (max-width: 600px) {
+  /* Header: logo arriba, menú abajo, centrados */
+  .nav-header {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .logo,
+  .logo div {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .menu {
+    justify-content: center;
+  }
+
+  /* Index: presentación */
+  .made-in-argentina {
+    height: 90px;
+  }
+
+  .acerca-de-nosotros {
+    height: auto;
+    padding: 30px 20px;
+  }
+
+  .acerca-de-nosotros-presentacion {
+    font-size: 24px;
+  }
+
+  .acerca-de-nosotros-presentacion h1 {
+    font-size: 1.6em;
+    overflow-wrap: anywhere;
+  }
+
+  /* los <br> del texto fuerzan cortes feos en pantallas chicas */
+  .acerca-de-nosotros br,
+  .subtitulo1 br {
+    display: none;
+  }
+
+  /* Index: tarjetas de redes en columna */
+  .acerca-de-nosotros-redes {
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px 20px 30px;
+  }
+
+  .acerca-de-nosotros-redes a {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .acerca-de-nosotros-redes-instagram,
+  .acerca-de-nosotros-redes-discord {
+    width: 100%;
+    height: 220px;
+  }
+
+  /* Index: botón */
+  .subtitulo1 {
+    height: auto;
+    padding: 20px 20px 50px;
+  }
+
+  .boton-index,
+  .boton-recursos {
+    margin-top: 30px;
+    padding: 22px 32px;
+  }
+
+  /* Recorrido: título y menú de categorías */
+  .titulo-recorrido {
+    height: auto;
+    padding: 25px 20px;
+    gap: 15px;
+  }
+
+  .recorrido-menu {
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .recorrido-menu li {
+    height: auto;
+    padding: 10px 14px;
+    text-align: center;
+  }
+
+  /* Recorrido: tarjetas en 1 columna */
+  .contenedor-recursos {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 20px 20px 40px;
+  }
+
+  .contenedor-recursos div {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 110px;
+  }
+
+  .contenedor-recursos div a {
+    padding: 20px 14px;
+  }
+
+  /* sin scroll interno en celu: la tarjeta crece con las carreras */
+  .contenedor-recursos .tarjeta-universidad {
+    overflow-y: visible;
+    padding: 16px;
+  }
+
+  .tarjeta-universidad li a {
+    display: inline-block;
+    padding: 4px 0;
+    font-size: 0.9rem;
+  }
+
+  /* Sugerencias */
+  .contenedor-sugerencias {
+    margin: 30px 0;
+    padding: 30px 20px;
+    gap: 20px;
+  }
+
+  .contenedor-sugerencias div {
+    flex-direction: column;
+    padding-inline: 0;
+    gap: 14px;
+  }
+
+  .contenedor-sugerencias-texto {
+    font-size: 22px;
+  }
+
+  .contenedor-sugerencias .boton-recursos {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  /* Footer en columna */
+  .menu-footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .contacto ul {
+    align-items: center;
+  }
+}
