@@ -141,6 +141,7 @@
             "aclaracion": ""
         },
         {
+            "categoria": "Carreras 100% virtuales y gratuitas",
             "nombre": "Licenciatura en Ciberdefensa",
             "universidad": "FADENA",
             "enlace": "https://undef.edu.ar/fadena/carreras-de-grado/licciberdefensa/",
@@ -148,6 +149,7 @@
             "aclaracion": ""
         },
         {
+            "categoria": "Carreras 100% virtuales y gratuitas",
             "nombre": "Licenciatura en Analisis y Gestión de Datos",
             "universidad": "UNSL",
             "enlace": "https://www.fcejs.unsl.edu.ar/index.php/lagd/",
@@ -155,6 +157,7 @@
             "aclaracion": ""
         },
         {
+            "categoria": "Carreras 100% virtuales y gratuitas",
             "nombre": "Tecnicatura Universitaria en Desarrollo Web",
             "universidad": "UNER",
             "enlace": "https://www.fcad.uner.edu.ar/tecnicatura-universitaria-en-desarrollo-web/",
@@ -162,6 +165,7 @@
             "aclaracion": ""
         },
         {
+            "categoria": "Carreras 100% virtuales y gratuitas",
             "nombre": "Tecnicatura Universitaria en Desarrollo Web",
             "universidad": "UNDeC",
             "enlace": "https://www.undec.edu.ar/tecnicatura-universitaria-en-ciencia-de-datos/",
@@ -169,6 +173,7 @@
             "aclaracion": ""
         },
         {
+            "categoria": "Carreras 100% virtuales y gratuitas",
             "nombre": "Tecnicatura Universitaria en Ciencia de Datos",
             "universidad": "UNDeC",
             "enlace": "https://www.undec.edu.ar/tecnicatura-universitaria-en-desarrollo-web/",
@@ -176,18 +181,33 @@
             "aclaracion": ""
         },
         {
+            "categoria": "Carreras 100% virtuales y gratuitas",
             "nombre": "Tecnicatura Universitaria en Desarrollo de Software",
             "universidad": "ULP",
             "enlace": "https://ulp.edu.ar/paginas/oferta_educativa/tecnicaturas/ict_tuds.php",
             "provincia": "San Luis",
-            "aclaracion": "Ser nacidos en la Provincia de San Luis ó acreditar 2 o más años de residencia en la misma. Adicionalmente, deberán poseer domicilio actualizado en la provincia de San Luis."
+            "aclaracion": "Deben ser nacidos en la Provincia de San Luis o acreditar 2 o más años de residencia en la misma. Adicionalmente, deberán poseer domicilio actualizado en la provincia de San Luis."
         },
         {
-            "nombre": "",
-            "universidad": "",
-            "enlace": "",
-            "provincia": "",
-            "aclaracion": ""
+            "categoria": "Universidades en GBA - Modalidad Hibrida",
+            "nombre": "Licenciatura en Ciberseguridad",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace":  "https://unahur.edu.ar/licenciatura-en-ciberseguridad/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA - Modalidad Hibrida",
+            "nombre": "Licenciatura en Informática",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace":  "https://unahur.edu.ar/licenciatura-informatica/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA - Modalidad Hibrida",
+            "nombre": "Licenciatura en desarrollo de Videojuegos y Simulaciones",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace":  "https://unahur.edu.ar/licenciatura-en-desarrollo-de-videojuegos-y-simulaciones/",
+            "provincia": "GBA"
         }
     ],
     "recursos_opensource": [

@@ -95,19 +95,10 @@ function crearTarjetaUniversidad(universidad, carreras, aclaracion) {
     const tarjeta = document.createElement("div");
     tarjeta.className = "tarjeta-universidad";
 
-    //titulo de la universidad
     const titulo = document.createElement("p");
     titulo.className = "tarjeta-titulo";
     titulo.textContent = universidad;
 
-   
-    // Solo creamos y agregamos la aclaración si no esta vacia
-    if (aclaracion) {
-        const aclaracionUniversidad = document.createElement("p");
-        aclaracionUniversidad.textContent = aclaracion;
-    }
-    
-    //listado de carreras
     const lista = document.createElement("ul");
     if (Array.isArray(carreras)) {
         carreras.forEach((carrera) => {
@@ -117,19 +108,27 @@ function crearTarjetaUniversidad(universidad, carreras, aclaracion) {
         });
     }
 
-   tarjeta.append(titulo, lista, aclaracion);
+    tarjeta.append(titulo, lista);
+
+    if (aclaracion) {
+        const pAclaracion = document.createElement("p");
+        pAclaracion.className = "tarjeta-aclaracion";
+        pAclaracion.textContent = aclaracion;
+        tarjeta.append(pAclaracion);
+    }
+
     return tarjeta;
 }
-const subtituloCategoria = document.getElementById("subtitulo-categoria");
 
-function mostrarSubtitulo(items) {
-    if (!subtituloCategoria) return;
-
-    // toma "categoria" del primer item que la tenga
-    const texto = items.find((item) => item.categoria)?.categoria ?? "";
-
-    subtituloCategoria.textContent = texto;
-    subtituloCategoria.hidden = texto === "";
+// Agrupa items por categoría, respetando el orden del JSON
+function agruparPorCategoria(items) {
+    const map = new Map();
+    items.forEach((item) => {
+        const cat = item.categoria || "";
+        if (!map.has(cat)) map.set(cat, []);
+        map.get(cat).push(item);
+    });
+    return map;
 }
 
 // Dibuja en la misma página el array de la categoría elegida
@@ -141,27 +140,37 @@ function mostrarCategoria(clave) {
     // descarta objetos vacíos y enlaces inválidos
     const items = lista.filter((element) => esEnlaceSeguro(element.enlace));
 
-    mostrarSubtitulo(items);
-
     if (items.length === 0) {
         mostrarMensaje("Todavía no hay recursos en esta categoría.");
         return;
     }
 
-    // si los items tienen "universidad", se agrupan; si no, tarjetas simples
+    // universidades: agrupadas por categoría y luego por universidad
     if (items.every((item) => item.universidad && item.nombre)) {
-        const grupos = agruparPorUniversidad(items);
-        // datos es el objeto que trae { carreras, aclaracion }
-        const tarjetas = [...grupos.entries()].map(([universidad, datos]) => {
-            return crearTarjetaUniversidad(universidad, datos.carreras, datos.aclaracion);
+        const elementos = [];
+
+        agruparPorCategoria(items).forEach((itemsCat, categoria) => {
+            if (categoria) {
+                const subtitulo = document.createElement("p");
+                subtitulo.className = "subtitulo-categoria";
+                subtitulo.textContent = categoria;
+                elementos.push(subtitulo);
+            }
+
+            agruparPorUniversidad(itemsCat).forEach((info, universidad) => {
+                elementos.push(
+                    crearTarjetaUniversidad(universidad, info.carreras, info.aclaracion)
+                );
+            });
         });
-        contenedorRecursos.replaceChildren(...tarjetas);
+
+        contenedorRecursos.replaceChildren(...elementos);
         return;
     }
 
+    // cursos y recursos: tarjetas simples
     contenedorRecursos.replaceChildren(...items.map(crearTarjeta));
 }
-
 function activarBoton(clave) {
     if (!menuComenzaRecorrido) return;
     menuComenzaRecorrido.querySelectorAll("button").forEach((boton) => {
@@ -180,7 +189,7 @@ if (menuComenzaRecorrido) {
     });
 }
 
-// Llamo al JSON en comenzar recorrido (solo se ejecuta si el contenedor del recorrido existe en la página)
+// Carga el JSON (solo si existe el contenedor en la página)
 if (contenedorRecursos) {
     fetch("../document.json")
         .then((response) => {

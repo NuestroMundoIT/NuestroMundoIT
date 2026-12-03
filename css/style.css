@@ -326,7 +326,7 @@ a {
   display: grid;
   grid-template-columns: repeat(5, calc(100% / 5.8));
   justify-content: center;
-  align-items: center;
+  align-items: stretch;
   gap: 30px;
   width: 100%;
   padding-top: 30px;
@@ -359,11 +359,12 @@ a {
 .contenedor-recursos .tarjeta-universidad {
   gap: 6px;
   padding: 10px;
-  overflow-y: auto; /* si una universidad tiene muchas carreras, scrollea */
+  height: auto;       /* en vez de los 150px fijos */
+  min-height: 150px;  /* altura mínima: crece si el contenido es más largo */
+  overflow: visible;  /* sin scroll */
   text-align: center;
   cursor: default;
 }
-
 .tarjeta-titulo {
   font-weight: 700;
 }
@@ -664,10 +665,14 @@ a {
     align-items: center;
   }
 }
-p.subtitulo-categoria{
-  margin: 0 60px 1rem;
-  padding: 10px;
-  font-size: 1.25rem;
-  text-align: left;
+.subtitulo-categoria {
+  grid-column: 1 / -1;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+  text-align: center;
   opacity: 0.8;
+}
+
+.tarjeta-aclaracion {
+  font-size: 0.75rem;
 }
