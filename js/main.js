@@ -140,6 +140,21 @@ function mostrarCategoria(clave) {
     // descarta objetos vacíos y enlaces inválidos
     const items = lista.filter((element) => esEnlaceSeguro(element.enlace));
 
+    const esUniversidades =
+        items.length > 0 && items.every((item) => item.universidad && item.nombre);
+
+    // activa los estilos propios de universidades (y los saca en las demás categorías)
+    contenedorRecursos.classList.toggle("modo-universidades", esUniversidades);
+
+    if (items.length === 0) {
+        mostrarMensaje("Todavía no hay recursos en esta categoría.");
+        return;
+    }
+
+    if (esUniversidades) {
+        // ...el bloque que ya tenés, sin cambios
+    }
+
     if (items.length === 0) {
         mostrarMensaje("Todavía no hay recursos en esta categoría.");
         return;

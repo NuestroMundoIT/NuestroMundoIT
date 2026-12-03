@@ -676,3 +676,88 @@ a {
 .tarjeta-aclaracion {
   font-size: 0.75rem;
 }
+
+/* ---------- Categoría universidades ---------- */
+.contenedor-recursos.modo-universidades {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  align-items: start;          /* todas arrancan arriba, no centradas */
+  gap: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-inline: 30px;
+}
+
+.modo-universidades .subtitulo-categoria {
+  margin: 20px 0 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--color-surface);
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: left;
+  opacity: 1;
+  color: var(--color-accent);
+}
+
+.modo-universidades .tarjeta-universidad {
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: 20px;
+  overflow: visible;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: var(--color-surface);
+  text-align: left;
+  transition: border-color 0.2s;
+}
+
+.modo-universidades .tarjeta-universidad:hover {
+  border-color: var(--color-accent);
+}
+
+.modo-universidades .tarjeta-titulo {
+  font-size: 1.05rem;
+  color: var(--color-accent);
+}
+
+.modo-universidades .tarjeta-universidad ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.modo-universidades .tarjeta-universidad li {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+}
+
+/* pisa el estilo de link de las tarjetas simples (flex, 100% y padding) */
+.modo-universidades .tarjeta-universidad li a {
+  display: inline;
+  width: auto;
+  height: auto;
+  padding: 2px 0;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  text-align: left;
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+.modo-universidades .tarjeta-universidad li a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.modo-universidades .tarjeta-aclaracion {
+  width: 100%;
+  padding-top: 10px;
+  border-top: 1px solid var(--color-surface);
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
