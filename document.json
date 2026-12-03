@@ -1050,6 +1050,356 @@
             "universidad": "Universidad Nacional de Quilmes",
             "enlace": "https://www.unq.edu.ar/carreras/",
             "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Ciberseguridad",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/licenciatura-en-ciberseguridad/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Desarrollo de Videojuegos y Simulaciones",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/licenciatura-en-desarrollo-de-videojuegos-y-simulaciones/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Diseño Industrial",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/licenciatura-en-diseño-industrial/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Gestión del Mantenimiento",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/licenciatura-en-gestion-del-mantenimiento/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Informática",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/licenciatura-informatica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Biotecnología",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/licenciatura-en-biotecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería en Energía Eléctrica",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/ingenieria-electrica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Metalúrgica",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/ingenieria-metalurgica/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Diseño Industrial",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/licenciatura-en-diseño-industrial/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Electromovilidad",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/tecnicatura-universitaria-en-electromovilidad/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Inteligencia Artificial",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/tecnicatura-universitaria-en-inteligencia-artificial/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Mantenimiento Hospitalario",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/tecnicatura-universitaria-en-mantenimiento-hospitalario",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Programación",
+            "universidad": "Universidad Nacional de Hurlingham",
+            "enlace": "https://unahur.edu.ar/licenciatura-informatica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Informática",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Analista en Informática",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Profesorado Universitario en Informática",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería en Energía",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Ambiental",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Química",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Redes Informáticas",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Tecnologías Web",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Procesos Industriales",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería en Informática",
+            "universidad": "Universidad Nacional de La Matanza",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "Universidad Nacional de La Matanza",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad Nacional de La Matanza",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "Universidad Nacional de La Matanza",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Civil",
+            "universidad": "Universidad Nacional de La Matanza",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Web",
+            "universidad": "Universidad Nacional de La Matanza",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Desarrollo de Aplicaciones Móviles",
+            "universidad": "Universidad Nacional de La Matanza",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Gestión Industrial",
+            "universidad": "Universidad Nacional de La Matanza",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Desarrollo de Software",
+            "universidad": "Universidad Nacional de La Matanza",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Electrónica",
+            "universidad": "Universidad Nacional de La Matanza",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería en Computación",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Técnico Universitario en Computación",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Técnico Universitario en Desarrollo de Software",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería de Sonido",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Ambiental",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Sistemas de Información Geográfica",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Estadística y Ciencia de Datos",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Artes Electrónicas",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Aeronáutica / Aeroespacial",
+            "universidad": "UTN Facultad Regional Haedo",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Bioingeniería",
+            "universidad": "UTN Facultad Regional Haedo",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "UTN Facultad Regional Haedo",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Ferroviaria",
+            "universidad": "UTN Facultad Regional Haedo",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "UTN Facultad Regional Haedo",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "UTN Facultad Regional Haedo",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Programación",
+            "universidad": "UTN Facultad Regional Haedo",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Operación de Aeronaves",
+            "universidad": "UTN Facultad Regional Haedo",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Sistema Ferroviario",
+            "universidad": "UTN Facultad Regional Haedo",
+            "enlace": "",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Material Rodante Ferroviario",
+            "universidad": "UTN Facultad Regional Haedo",
+            "enlace": "",
+            "provincia": "GBA"
         }
     ],
     "recursos_opensource": [
