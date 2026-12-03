@@ -761,3 +761,27 @@ a {
   font-size: 0.75rem;
   opacity: 0.8;
 }
+/* ---------- Estilo de tarjetas simples (cursos, recursos, etc.) ---------- */
+/* No toca width, height ni margin: mantienen sus medidas fijas */
+.contenedor-recursos:not(.modo-universidades) > div {
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: var(--color-surface);
+  transition: border-color 0.2s;
+}
+
+.contenedor-recursos:not(.modo-universidades) > div:hover {
+  border-color: var(--color-accent);
+}
+
+.contenedor-recursos:not(.modo-universidades) > div a {
+  font-family: var(--font-body);
+  font-weight: 500;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.contenedor-recursos:not(.modo-universidades) > div:hover a {
+  color: var(--color-accent);
+}

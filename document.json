@@ -163,27 +163,6 @@
             "aclaracion": "Deben ser nacidos en la Provincia de San Luis o acreditar 2 o más años de residencia en la misma. Adicionalmente, deberán poseer domicilio actualizado en la provincia de San Luis."
         },
         {
-            "categoria": "Universidades en GBA - Modalidad Hibrida",
-            "nombre": "Licenciatura en Ciberseguridad",
-            "universidad": "Universidad Nacional de Hurlingham",
-            "enlace": "https://unahur.edu.ar/licenciatura-en-ciberseguridad/",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA - Modalidad Hibrida",
-            "nombre": "Licenciatura en Informática",
-            "universidad": "Universidad Nacional de Hurlingham",
-            "enlace": "https://unahur.edu.ar/licenciatura-informatica/",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA - Modalidad Hibrida",
-            "nombre": "Licenciatura en Desarrollo de Videojuegos y Simulaciones",
-            "universidad": "Universidad Nacional de Hurlingham",
-            "enlace": "https://unahur.edu.ar/licenciatura-en-desarrollo-de-videojuegos-y-simulaciones/",
-            "provincia": "GBA"
-        },
-        {
             "categoria": "Universidades en GBA Zona Norte y Noroeste",
             "nombre": "Licenciatura en Producción y Gestión de Medios",
             "universidad": "Universidad Nacional del Delta",
@@ -601,6 +580,475 @@
             "nombre": "Tecnicatura Universitaria en Sonido Audiovisual",
             "universidad": "UNSO",
             "enlace": "https://www.unso.edu.ar/carreras",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Informática",
+            "universidad": "Universidad Nacional de Avellaneda",
+            "enlace": "https://undav.edu.ar/index.php",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Materiales",
+            "universidad": "Universidad Nacional de Avellaneda",
+            "enlace": "https://undav.edu.ar/index.php",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Gerencia de Empresas",
+            "universidad": "Universidad Nacional de Avellaneda",
+            "enlace": "https://undav.edu.ar/index.php",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Mantenimiento Industrial del Sector Automotriz",
+            "universidad": "Universidad Nacional de Avellaneda",
+            "enlace": "https://undav.edu.ar/index.php",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Seguridad e Higiene de la Industria Mecánico-Automotriz",
+            "universidad": "Universidad Nacional de Avellaneda",
+            "enlace": "https://undav.edu.ar/index.php",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Sistemas",
+            "universidad": "Universidad Nacional de Lanús",
+            "enlace": "https://www.unla.edu.ar/departamentos/desarrollo-productivo-y-tecnologico",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Audiovisión",
+            "universidad": "Universidad Nacional de Lanús",
+            "enlace": "https://www.unla.edu.ar/departamentos/desarrollo-productivo-y-tecnologico",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Diseño Industrial",
+            "universidad": "Universidad Nacional de Lanús",
+            "enlace": "https://www.unla.edu.ar/departamentos/desarrollo-productivo-y-tecnologico",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Tecnologías Ferroviarias",
+            "universidad": "Universidad Nacional de Lanús",
+            "enlace": "https://www.unla.edu.ar/departamentos/desarrollo-productivo-y-tecnologico",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ciclo de Licenciatura en Tecnologías Digitales para la Educación",
+            "universidad": "Universidad Nacional de Lanús",
+            "enlace": "https://www.unla.edu.ar/departamentos/desarrollo-productivo-y-tecnologico",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad Nacional de Lomas de Zamora",
+            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/grado",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Mecatrónica",
+            "universidad": "Universidad Nacional de Lomas de Zamora",
+            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/grado",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Ferroviaria",
+            "universidad": "Universidad Nacional de Lomas de Zamora",
+            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/grado",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "Universidad Nacional de Lomas de Zamora",
+            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/grado",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura en Programación de Computadores",
+            "universidad": "Universidad Nacional de Lomas de Zamora",
+            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/pre-grado",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura en Implementación y Gestión Informática",
+            "universidad": "Universidad Nacional de Lomas de Zamora",
+            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/pre-grado",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Informática",
+            "universidad": "Universidad Nacional Arturo Jauretche",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Bioingeniería",
+            "universidad": "Universidad Nacional Arturo Jauretche",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Electromecánica",
+            "universidad": "Universidad Nacional Arturo Jauretche",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Petróleo",
+            "universidad": "Universidad Nacional Arturo Jauretche",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad Nacional Arturo Jauretche",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Transporte",
+            "universidad": "Universidad Nacional Arturo Jauretche",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Analista en Tecnologías de la Información y la Comunicación",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Analista Programador Universitario",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ciencia de Datos en Organizaciones",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Informática",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Sistemas",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Computación",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Aeroespacial",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Electromecánica",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Agrimensura",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Energía Eléctrica",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Materiales",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Telecomunicaciones",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Química",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Biotecnología y Biología Molecular",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Microbiología",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura en Desarrollo de Software",
+            "universidad": "Universidad Provincial de Ezeiza",
+            "enlace": "https://web.upe.edu.ar/tecnicatura-en-desarrollo-de-software/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Sistemas de Información",
+            "universidad": "UTN La Plata",
+            "enlace": "https://www.frlp.utn.edu.ar/carreras-grado",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Ciencias de Datos",
+            "universidad": "UTN La Plata",
+            "enlace": "https://www.frlp.utn.edu.ar/carreras-grado",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Inteligencia Artificial",
+            "universidad": "UTN La Plata",
+            "enlace": "https://www.frlp.utn.edu.ar/carreras-grado",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Seguridad Informática",
+            "universidad": "UTN La Plata",
+            "enlace": "https://www.frlp.utn.edu.ar/carreras-grado",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Programación",
+            "universidad": "UTN La Plata",
+            "enlace": "https://www.frlp.utn.edu.ar/carreras-grado",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Sistemas de Información",
+            "universidad": "UTN Avellaneda",
+            "enlace": "https://fra.utn.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "UTN Avellaneda",
+            "enlace": "https://fra.utn.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Eléctrica",
+            "universidad": "UTN Avellaneda",
+            "enlace": "https://fra.utn.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Programación (TUP)",
+            "universidad": "UTN Avellaneda",
+            "enlace": "https://fra.utn.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Sistemas Informáticos (TUSI)",
+            "universidad": "UTN Avellaneda",
+            "enlace": "https://fra.utn.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Telecomunicaciones",
+            "universidad": "UTN Avellaneda",
+            "enlace": "https://fra.utn.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Automatización y Control Industrial",
+            "universidad": "UTN Avellaneda",
+            "enlace": "https://fra.utn.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Arquitectura Naval",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Alimentos",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Automatización y Control Industrial",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Bioinformática",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Biotecnología",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Informática",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Biotecnología",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Programación Informática",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Tecnología Ambiental y Petroquímica",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Artes Digitales",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Composición con Medios Electroacústicos",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Música y Tecnología",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Producción Musical y Nuevas Tecnologías",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Producción Digital",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/carreras/",
             "provincia": "GBA"
         }
     ],
