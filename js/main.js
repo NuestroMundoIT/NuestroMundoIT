@@ -120,6 +120,17 @@ function crearTarjetaUniversidad(universidad, carreras, aclaracion) {
    tarjeta.append(titulo, lista, aclaracion);
     return tarjeta;
 }
+const subtituloCategoria = document.getElementById("subtitulo-categoria");
+
+function mostrarSubtitulo(items) {
+    if (!subtituloCategoria) return;
+
+    // toma "categoria" del primer item que la tenga
+    const texto = items.find((item) => item.categoria)?.categoria ?? "";
+
+    subtituloCategoria.textContent = texto;
+    subtituloCategoria.hidden = texto === "";
+}
 
 // Dibuja en la misma página el array de la categoría elegida
 function mostrarCategoria(clave) {
@@ -129,6 +140,8 @@ function mostrarCategoria(clave) {
 
     // descarta objetos vacíos y enlaces inválidos
     const items = lista.filter((element) => esEnlaceSeguro(element.enlace));
+
+    mostrarSubtitulo(items);
 
     if (items.length === 0) {
         mostrarMensaje("Todavía no hay recursos en esta categoría.");

@@ -392,7 +392,7 @@ a {
   background-color: var(--color-surface);
   margin: 50px 0;
 }
-.contenedor-sugerencias-texto {
+.contenedor-sugerencias-texto{
   font-size: 35px;
   height: 100%;
   width: 100%;
@@ -653,7 +653,7 @@ a {
   }
 
   /* Footer en columna */
-  .menu-footer {
+  .menu-footer{
     flex-direction: column;
     align-items: center;
     text-align: center;
@@ -663,4 +663,11 @@ a {
   .contacto ul {
     align-items: center;
   }
+}
+p.subtitulo-categoria{
+  margin: 0 60px 1rem;
+  padding: 10px;
+  font-size: 1.25rem;
+  text-align: left;
+  opacity: 0.8;
 }
