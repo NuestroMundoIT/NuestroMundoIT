@@ -19,6 +19,7 @@
 
 body {
   background-color: var(--color-bg);
+  font-family: var(--font-body);
   color: var(--color-text);
   height: 100%;
 }
@@ -123,7 +124,7 @@ footer {
   justify-content: space-around;
   align-items: center;
   width: 100%;
-  height: 150px;
+  min-height: 150px;
   margin: 0 auto;
   padding-inline: 30px;
   /*background-color: rgb(204, 143, 63);*/
@@ -181,7 +182,7 @@ footer {
   align-items: center;
   width: 100%;
   max-width: 4000px;
-  height: 250px;
+  min-height: 250px;
   text-align: center;
 }
 
@@ -196,7 +197,7 @@ footer {
   align-items: center;
   gap: 30px;
   width: 100%;
-  height: 350px;
+  min-height: 350px;
 }
 .acerca-de-nosotros-redes-instagram,
 .acerca-de-nosotros-redes-discord {
@@ -211,18 +212,19 @@ footer {
   background-color: var(--color-surface);
 }
 /* El div que tiene la imagen de fondo */
-.acerca-de-nosotros-redes-instagram{
+.acerca-de-nosotros-redes-instagram {
   background-image: url(../images/akar-icons--instagram-fill.svg);
   background-repeat: no-repeat;
   background-position: center;
   background-size: 160px; /* achicá o agrandá este valor */
 }
 
-.acerca-de-nosotros-redes-discord p, .acerca-de-nosotros-redes-instagram p{
+.acerca-de-nosotros-redes-discord p,
+.acerca-de-nosotros-redes-instagram p {
   padding-bottom: 10px;
 }
 
-.acerca-de-nosotros-redes-discord{
+.acerca-de-nosotros-redes-discord {
   background-image: url("../images/akar-icons--discord-fill.svg");
   background-repeat: no-repeat;
   background-position: center;
@@ -263,7 +265,7 @@ footer {
   justify-content: flex-start;
   align-items: center;
   width: 100%;
-  height: 350px;
+  min-height: 350px;
   padding-inline-start: 2%;
   text-align: center;
 }
@@ -279,37 +281,47 @@ footer {
   color: var(--color-accent);
   cursor: pointer;
 }
-.descargo-responsabilidad{
+.descargo-responsabilidad {
   cursor: pointer;
 }
 /*fin index*/
 
 /* Página de cursos */
+/* El bloque del menú crece con su contenido, en cualquier ancho */
 .titulo-recorrido {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 6px;
+  height: auto;
   width: 100%;
-  height: 200px;
   text-align: center;
+  padding: 25px 20px;
+  gap: 15px;
 }
-a {
-  text-decoration: none;
+
+.titulo-recorrido .recorrido-menu {
+  height: auto;
+  flex-wrap: wrap;
+  justify-content: center;
 }
+
+.titulo-recorrido .recorrido-menu li {
+  height: auto;
+}
+
 .acerca-de-nosotros-redes a {
   color: var(--color-accent);
 }
 
 .recorrido-menu li {
-  padding: 6px;
+  padding: 0;
   border: 1px solid var(--color-surface);
   border-radius: 10px;
   background-color: var(--color-surface);
   color: var(--color-accent);
 }
 .recorrido-menu button {
-  padding: 0;
+  padding: 8px 14px; 
   border: none;
   background: none;
   color: inherit;
@@ -324,7 +336,7 @@ a {
 
 .contenedor-recursos {
   display: grid;
-  grid-template-columns: repeat(5, calc(100% / 5.8));
+  grid-template-columns: repeat(auto-fill, 260px);
   justify-content: center;
   align-items: stretch;
   gap: 30px;
@@ -334,7 +346,7 @@ a {
   border: none;
 }
 
-.contenedor-recursos div {
+.contenedor-recursos > div {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -346,7 +358,7 @@ a {
   border-radius: 10px;
   cursor: pointer;
 }
-.contenedor-recursos div a {
+.contenedor-recursos > div a {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -359,18 +371,14 @@ a {
 .contenedor-recursos .tarjeta-universidad {
   gap: 6px;
   padding: 10px;
-  height: auto;       /* en vez de los 150px fijos */
-  min-height: 150px;  /* altura mínima: crece si el contenido es más largo */
-  overflow: visible;  /* sin scroll */
+  height: auto; /* en vez de los 150px fijos */
+  min-height: 150px; /* altura mínima: crece si el contenido es más largo */
+  overflow: visible; /* sin scroll */
   text-align: center;
   cursor: default;
 }
 .tarjeta-titulo {
   font-weight: 700;
-}
-
-.tarjeta-universidad ul {
-  list-style: none;
 }
 
 .tarjeta-universidad li a {
@@ -385,7 +393,7 @@ a {
 /*contenedor de sugerencias*/
 .contenedor-sugerencias {
   width: 100%;
-  height: 300px;
+  min-height: 300px;
   display: flex;
   flex-direction: row;
   justify-content: center;
@@ -393,7 +401,7 @@ a {
   background-color: var(--color-surface);
   margin: 50px 0;
 }
-.contenedor-sugerencias-texto{
+.contenedor-sugerencias-texto {
   font-size: 35px;
   height: 100%;
   width: 100%;
@@ -416,12 +424,12 @@ a {
     padding-inline: 20px;
   }
 
-  .contenedor-recursos div {
+  .contenedor-recursos > div {
     width: 100%;
     max-width: 280px;
   }
 
-  .contenedor-sugerencias div {
+  .contenedor-sugerencias > div {
     padding-inline: 30px;
   }
 
@@ -456,7 +464,7 @@ a {
 
   /* Index: redes */
   .acerca-de-nosotros-redes {
-    height: auto;
+    min-height: 0;
     padding: 20px;
     flex-wrap: wrap;
   }
@@ -469,11 +477,11 @@ a {
   /* Sugerencias: apilado */
   .contenedor-sugerencias {
     flex-direction: column;
-    height: auto;
+    min-height: 0;
     padding: 30px 0;
   }
 
-  .contenedor-sugerencias div {
+  .contenedor-sugerencias > div {
     height: auto;
     justify-content: center;
     flex-wrap: wrap;
@@ -532,7 +540,7 @@ a {
   }
 
   .acerca-de-nosotros {
-    height: auto;
+    min-height: 0;
     padding: 30px 20px;
   }
 
@@ -571,7 +579,7 @@ a {
 
   /* Index: botón */
   .subtitulo1 {
-    height: auto;
+    min-height: 0;
     padding: 20px 20px 50px;
   }
 
@@ -581,26 +589,6 @@ a {
     padding: 22px 32px;
   }
 
-  /* Recorrido: título y menú de categorías */
-  .titulo-recorrido {
-    height: auto;
-    padding: 25px 20px;
-    gap: 15px;
-  }
-
-  .recorrido-menu {
-    height: auto;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
-  }
-
-  .recorrido-menu li {
-    height: auto;
-    padding: 10px 14px;
-    text-align: center;
-  }
-
   /* Recorrido: tarjetas en 1 columna */
   .contenedor-recursos {
     grid-template-columns: 1fr;
@@ -608,14 +596,14 @@ a {
     padding: 20px 20px 40px;
   }
 
-  .contenedor-recursos div {
+  .contenedor-recursos > div {
     width: 100%;
     max-width: 100%;
     height: auto;
     min-height: 110px;
   }
 
-  .contenedor-recursos div a {
+  .contenedor-recursos >div a {
     padding: 20px 14px;
   }
 
@@ -638,7 +626,7 @@ a {
     gap: 20px;
   }
 
-  .contenedor-sugerencias div {
+  .contenedor-sugerencias > div {
     flex-direction: column;
     padding-inline: 0;
     gap: 14px;
@@ -654,7 +642,7 @@ a {
   }
 
   /* Footer en columna */
-  .menu-footer{
+  .menu-footer {
     flex-direction: column;
     align-items: center;
     text-align: center;
@@ -673,14 +661,10 @@ a {
   opacity: 0.8;
 }
 
-.tarjeta-aclaracion {
-  font-size: 0.75rem;
-}
-
 /* ---------- Categoría universidades ---------- */
 .contenedor-recursos.modo-universidades {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
-  align-items: start;          /* todas arrancan arriba, no centradas */
+  align-items: start; /* todas arrancan arriba, no centradas */
   gap: 20px;
   max-width: 1400px;
   margin: 0 auto;
@@ -703,7 +687,6 @@ a {
   gap: 12px;
   width: 100%;
   max-width: none;
-  height: auto;
   min-height: 0;
   margin: 0;
   padding: 20px;
@@ -729,6 +712,7 @@ a {
   flex-direction: column;
   gap: 8px;
   width: 100%;
+  list-style: none;
 }
 
 .modo-universidades .tarjeta-universidad li {
@@ -738,15 +722,21 @@ a {
 
 /* pisa el estilo de link de las tarjetas simples (flex, 100% y padding) */
 .modo-universidades .tarjeta-universidad li a {
-  display: inline;
+  display: inline-block;
   width: auto;
   height: auto;
-  padding: 2px 0;
+  padding: 6px 0;
   font-family: var(--font-body);
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   text-align: left;
   text-decoration: none;
   color: var(--color-text);
+}
+.carrera-aclaracion {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.75rem;
+  opacity: 0.7;
 }
 
 .modo-universidades .tarjeta-universidad li a:hover {
@@ -754,15 +744,7 @@ a {
   text-decoration: underline;
 }
 
-.modo-universidades .tarjeta-aclaracion {
-  width: 100%;
-  padding-top: 10px;
-  border-top: 1px solid var(--color-surface);
-  font-size: 0.75rem;
-  opacity: 0.8;
-}
 /* ---------- Estilo de tarjetas simples (cursos, recursos, etc.) ---------- */
-/* No toca width, height ni margin: mantienen sus medidas fijas */
 .contenedor-recursos:not(.modo-universidades) > div {
   border: 1px solid transparent;
   border-radius: 14px;
@@ -785,3 +767,4 @@ a {
 .contenedor-recursos:not(.modo-universidades) > div:hover a {
   color: var(--color-accent);
 }
+

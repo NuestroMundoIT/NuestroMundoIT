@@ -2,8 +2,21 @@
 const contenedorRecursos = document.getElementById("contenedorRecursos");
 const menuComenzaRecorrido = document.getElementById("categorias-comenza-recorrido");
 const descargo = document.getElementById("descargo-responsabilidad");
+const discordAnuncio = document.getElementById("discordAnuncio");
 
 const CATEGORIA_INICIAL = "cursos_virtuales";
+
+// discord en construccion aviso
+if (discordAnuncio) {
+    discordAnuncio.addEventListener("click", () => {
+        Swal.fire({
+            title: "EN CONSTRUCCIÓN",
+            html: "<p>¡Pronto podrás conectarte con la comunidad de Nuestro Mundo IT en Discord!</p>",
+            background: '#1d212eee',
+            color: '#d2d2d3'
+        });
+    });
+}
 
 // descargo de responsabilidad
 if (descargo) {
@@ -17,7 +30,7 @@ if (descargo) {
     });
 }
 
-// Acá guardo el JSON completo una sola vez
+// Acá guardo el JSON completo
 let datos = {};
 
 // Solo permite enlaces http/https (bloquea javascript:, data:, etc.)
@@ -68,30 +81,26 @@ function crearTarjeta(element) {
 
 // Agrupa las carreras por universidad: { "UNDeC" => [carrera1, carrera2] }
 function agruparPorUniversidad(lista) {
-    // creo la variable map
     const map = new Map();
 
     lista.forEach((item) => {
-        // Si la universidad todavía no está en el mapa, la creamos
-        if (!map.has(item.universidad)) {
-            map.set(item.universidad, {
-                carreras: [],
-                aclaracion: item.aclaracion || ""
-            });
-        }
-        // Agregamos la carrera a su respectiva universidad
-        map.get(item.universidad).carreras.push({
-            nombre: item.nombre,
-            enlace: item.enlace
-        });
+        const nombreUni = item.universidad.trim();
 
+        if (!map.has(nombreUni)) {
+            map.set(nombreUni, { carreras: [] });
+        }
+        map.get(nombreUni).carreras.push({
+            nombre: item.nombre,
+            enlace: item.enlace,
+            aclaracion: item.aclaracion || ""
+        });
     });
 
     return map;
 }
 
 // Tarjeta de universidad: nombre arriba y sus carreras como links abajo
-function crearTarjetaUniversidad(universidad, carreras, aclaracion) {
+function crearTarjetaUniversidad(universidad, carreras) {
     const tarjeta = document.createElement("div");
     tarjeta.className = "tarjeta-universidad";
 
@@ -103,20 +112,26 @@ function crearTarjetaUniversidad(universidad, carreras, aclaracion) {
     if (Array.isArray(carreras)) {
         carreras.forEach((carrera) => {
             const li = document.createElement("li");
-            li.append(crearEnlace(carrera.enlace, carrera.nombre.trim()));
+            const nombre = carrera.nombre.trim();
+
+            if (esEnlaceSeguro(carrera.enlace)) {
+                li.append(crearEnlace(carrera.enlace, nombre));
+            } else {
+                li.append(nombre); // sin link: texto plano
+            }
+
+            if (carrera.aclaracion) {
+                const nota = document.createElement("span");
+                nota.className = "carrera-aclaracion";
+                nota.textContent = carrera.aclaracion;
+                li.append(nota);
+            }
+
             lista.append(li);
         });
     }
 
     tarjeta.append(titulo, lista);
-
-    if (aclaracion) {
-        const pAclaracion = document.createElement("p");
-        pAclaracion.className = "tarjeta-aclaracion";
-        pAclaracion.textContent = aclaracion;
-        tarjeta.append(pAclaracion);
-    }
-
     return tarjeta;
 }
 
@@ -137,13 +152,12 @@ function mostrarCategoria(clave) {
 
     const lista = Array.isArray(datos[clave]) ? datos[clave] : [];
 
-    // descarta objetos vacíos y enlaces inválidos
-    const items = lista.filter((element) => esEnlaceSeguro(element.enlace));
+    const esUniversidades = lista.some((item) => item.universidad);
 
-    const esUniversidades =
-        items.length > 0 && items.every((item) => item.universidad && item.nombre);
+    const items = esUniversidades
+        ? lista.filter((item) => item.universidad && item.nombre)   // sin link, pero con nombre
+        : lista.filter((item) => esEnlaceSeguro(item.enlace));      // cursos y recursos: con link
 
-    // activa los estilos propios de universidades (y los saca en las demás categorías)
     contenedorRecursos.classList.toggle("modo-universidades", esUniversidades);
 
     if (items.length === 0) {
@@ -151,17 +165,8 @@ function mostrarCategoria(clave) {
         return;
     }
 
-    if (esUniversidades) {
-        // ...el bloque que ya tenés, sin cambios
-    }
-
-    if (items.length === 0) {
-        mostrarMensaje("Todavía no hay recursos en esta categoría.");
-        return;
-    }
-
     // universidades: agrupadas por categoría y luego por universidad
-    if (items.every((item) => item.universidad && item.nombre)) {
+    if (esUniversidades) {
         const elementos = [];
 
         agruparPorCategoria(items).forEach((itemsCat, categoria) => {
@@ -174,7 +179,7 @@ function mostrarCategoria(clave) {
 
             agruparPorUniversidad(itemsCat).forEach((info, universidad) => {
                 elementos.push(
-                    crearTarjetaUniversidad(universidad, info.carreras, info.aclaracion)
+                    crearTarjetaUniversidad(universidad, info.carreras)
                 );
             });
         });

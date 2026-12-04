@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -45,7 +45,10 @@
     <main>
       <section class="titulo-recorrido">
         <div>
-          <p>Descubre herramientas, capacitaciones, cursos y mucho más navegando por las opciones del menú. </p>
+          <p>
+            Descubre herramientas, capacitaciones, cursos y mucho más navegando
+            por las opciones del menú.
+          </p>
         </div>
         <article>
           <ul class="menu recorrido-menu" id="categorias-comenza-recorrido">
@@ -84,11 +87,16 @@
           <p>¿Conoces algún recurso o institución que debería estar acá?</p>
         </div>
         <div>
-          <button type="button" class="boton-recursos">
-            <p>Proponer Recurso</p>
-          </button>
-          <button type="button" class="boton-recursos">
-            <p>Sumate a Discord</p>
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfAx7zR2mMft5woTCa_vfnqF51icmoS9nxZRXqBepDgEpfPpw/viewform?usp=sharing&ouid=102233305569521152907"
+            target="_blank"
+          >
+            <button type="button" class="boton-recursos">
+              Proponer Recurso
+            </button>
+          </a>
+          <button type="button" class="boton-recursos" id="discordAnuncio">
+            Sumate a Discord
           </button>
         </div>
       </section>
@@ -108,21 +116,45 @@
         <div class="contacto">
           <ul>
             <li><h3>COMUNIDAD</h3></li>
-            <a href="https://www.instagram.com/nuestromundoit/">
-              <li>Instagram</li>
-            </a>
-            <li></li>
+            <li>
+              <a
+                href="https://www.instagram.com/nuestromundoit/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Instagram</a
+              >
+            </li>
           </ul>
         </div>
         <div class="contacto">
           <ul>
             <li><h3>REPORTANOS</h3></li>
-            <li>Sugeri Material Educativo</li>
-            <li>Reporta Enlaces Caidos</li>
+            <li>
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSfAx7zR2mMft5woTCa_vfnqF51icmoS9nxZRXqBepDgEpfPpw/viewform?usp=sharing&ouid=102233305569521152907"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Sugeri Material Educativo</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://forms.gle/1UR178VLAfdJeVz68"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Reporta Enlaces Caidos</a
+              >
+            </li>
           </ul>
         </div>
       </section>
     </footer>
+    <!--Libreria-->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.all.min.js"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.min.css"
+      rel="stylesheet"
+    />
     <!--Javascript-->
     <script src="../js/main.js"></script>
   </body>

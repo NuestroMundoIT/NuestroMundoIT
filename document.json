@@ -13,7 +13,7 @@
             "enlace": "https://desafiolatam.com/cursos_gratuitos/"
         },
         {
-            "plataforma": "Santander Open Cademy",
+            "plataforma": "Santander Open Academy",
             "enlace": "https://app.santanderopenacademy.com/es/program/search?resourceType=SOA_COURSE&resourceType=LMS_COURSE&status=OPEN&mode=ONLINE&countries=AR"
         },
         {
@@ -38,7 +38,7 @@
         },
         {
             "plataforma": "Microsoft Learn",
-            "enlace": "https://skillsbuild.org/es/learning-catalog/university-catalog"
+            "enlace": "https://learn.microsoft.com/es-es/training/browse/"
         },
         {
             "plataforma": "IBM SkillBuild",
@@ -227,48 +227,6 @@
         },
         {
             "categoria": "Universidades en GBA Zona Norte y Noroeste",
-            "nombre": "Tecnicatura Universitaria en Programación (arancelada)",
-            "universidad": "UTN Facultad Regional Pacheco",
-            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Norte y Noroeste",
-            "nombre": "Ingeniería en Energía Eléctrica",
-            "universidad": "UTN Facultad Regional Pacheco",
-            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Norte y Noroeste",
-            "nombre": "Ingeniería en Industria Automotriz",
-            "universidad": "UTN Facultad Regional Pacheco",
-            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Norte y Noroeste",
-            "nombre": "Ingeniería Mecánica",
-            "universidad": "UTN Facultad Regional Pacheco",
-            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Norte y Noroeste",
-            "nombre": "Tecnicatura Universitaria en Moldes, Matrices y Dispositivos",
-            "universidad": "UTN Facultad Regional Pacheco",
-            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Norte y Noroeste",
-            "nombre": "Licenciatura en Organización Industrial",
-            "universidad": "UTN Facultad Regional Pacheco",
-            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Norte y Noroeste",
             "nombre": "Ingeniería en Sistemas de Información",
             "universidad": "UTN Facultad Regional Delta",
             "enlace": "https://www.frd.utn.edu.ar/todas-las-carreras/",
@@ -444,6 +402,48 @@
         },
         {
             "categoria": "Universidades en GBA Zona Norte y Noroeste",
+            "nombre": "Tecnicatura Universitaria en Programación (arancelada)",
+            "universidad": "UTN Facultad Regional Pacheco",
+            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Norte y Noroeste",
+            "nombre": "Ingeniería en Energía Eléctrica",
+            "universidad": "UTN Facultad Regional Pacheco",
+            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Norte y Noroeste",
+            "nombre": "Ingeniería en Industria Automotriz",
+            "universidad": "UTN Facultad Regional Pacheco",
+            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Norte y Noroeste",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "UTN Facultad Regional Pacheco",
+            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Norte y Noroeste",
+            "nombre": "Tecnicatura Universitaria en Moldes, Matrices y Dispositivos",
+            "universidad": "UTN Facultad Regional Pacheco",
+            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Norte y Noroeste",
+            "nombre": "Licenciatura en Organización Industrial",
+            "universidad": "UTN Facultad Regional Pacheco",
+            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Norte y Noroeste",
             "nombre": "Licenciatura en Producción y Desarrollo de Videojuegos",
             "universidad": "UNPAZ",
             "enlace": "https://unpaz.edu.ar/carreras",
@@ -580,6 +580,223 @@
             "nombre": "Tecnicatura Universitaria en Sonido Audiovisual",
             "universidad": "UNSO",
             "enlace": "https://www.unso.edu.ar/carreras",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Analista en Tecnologías de la Información y la Comunicación",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Analista Programador Universitario",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ciencia de Datos en Organizaciones",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Informática",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Sistemas",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Computación",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Aeroespacial",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Electromecánica",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Energía Eléctrica",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Materiales",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Telecomunicaciones",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería Química",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Biotecnología y Biología Molecular",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Microbiología",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Arquitectura Naval",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Alimentos",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Ingeniería en Automatización y Control Industrial",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Bioinformática",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Biotecnología",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Informática",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Biotecnología",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Programación Informática",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Tecnología Ambiental y Petroquímica",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Artes Digitales",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Composición con Medios Electroacústicos",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Licenciatura en Música y Tecnología",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Producción Musical y Nuevas Tecnologías",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/carreras/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Sur",
+            "nombre": "Tecnicatura Universitaria en Producción Digital",
+            "universidad": "Universidad Nacional de Quilmes",
+            "enlace": "https://www.unq.edu.ar/carreras/",
             "provincia": "GBA"
         },
         {
@@ -738,139 +955,6 @@
         },
         {
             "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Analista en Tecnologías de la Información y la Comunicación",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Analista Programador Universitario",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ciencia de Datos en Organizaciones",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Licenciatura en Informática",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Licenciatura en Sistemas",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería en Computación",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería Aeroespacial",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería Electromecánica",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería Electrónica",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería en Agrimensura",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería en Energía Eléctrica",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería en Materiales",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería en Telecomunicaciones",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería Industrial",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería Mecánica",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería Química",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Licenciatura en Biotecnología y Biología Molecular",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Microbiología",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Tecnicatura en Desarrollo de Software",
-            "universidad": "Universidad Provincial de Ezeiza",
-            "enlace": "https://web.upe.edu.ar/tecnicatura-en-desarrollo-de-software/",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
             "nombre": "Ingeniería en Sistemas de Información",
             "universidad": "UTN La Plata",
             "enlace": "https://www.frlp.utn.edu.ar/carreras-grado",
@@ -955,100 +1039,16 @@
         },
         {
             "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Arquitectura Naval",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "nombre": "Licenciatura en Ciencia de Datos",
+            "universidad": "Universidad Nacional Guillermo Brown",
+            "enlace": "https://www.unab.edu.ar/lic-ciencia-datos/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería en Alimentos",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Ingeniería en Automatización y Control Industrial",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Licenciatura en Bioinformática",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Licenciatura en Biotecnología",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Licenciatura en Informática",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Tecnicatura Universitaria en Biotecnología",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Tecnicatura Universitaria en Programación Informática",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Tecnicatura Universitaria en Tecnología Ambiental y Petroquímica",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Licenciatura en Artes Digitales",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/carreras/",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Licenciatura en Composición con Medios Electroacústicos",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/carreras/",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Licenciatura en Música y Tecnología",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/carreras/",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Tecnicatura Universitaria en Producción Musical y Nuevas Tecnologías",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/carreras/",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Sur",
-            "nombre": "Tecnicatura Universitaria en Producción Digital",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/carreras/",
+            "nombre": "Tecnicatura en Desarrollo de Software",
+            "universidad": "Universidad Provincial de Ezeiza",
+            "enlace": "https://web.upe.edu.ar/tecnicatura-en-desarrollo-de-software/",
             "provincia": "GBA"
         },
         {
@@ -1144,262 +1144,647 @@
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
-            "nombre": "Licenciatura en Informática",
-            "universidad": "Universidad Nacional del Oeste",
-            "enlace": "",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Oeste",
-            "nombre": "Analista en Informática",
-            "universidad": "Universidad Nacional del Oeste",
-            "enlace": "",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Oeste",
-            "nombre": "Profesorado Universitario en Informática",
-            "universidad": "Universidad Nacional del Oeste",
-            "enlace": "",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Oeste",
-            "nombre": "Ingeniería en Energía",
-            "universidad": "Universidad Nacional del Oeste",
-            "enlace": "",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Oeste",
-            "nombre": "Ingeniería Ambiental",
-            "universidad": "Universidad Nacional del Oeste",
-            "enlace": "",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Oeste",
-            "nombre": "Ingeniería Química",
-            "universidad": "Universidad Nacional del Oeste",
-            "enlace": "",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Oeste",
-            "nombre": "Tecnicatura Universitaria en Redes Informáticas",
-            "universidad": "Universidad Nacional del Oeste",
-            "enlace": "",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Oeste",
-            "nombre": "Tecnicatura Universitaria en Tecnologías Web",
-            "universidad": "Universidad Nacional del Oeste",
-            "enlace": "",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Oeste",
-            "nombre": "Tecnicatura Universitaria en Procesos Industriales",
-            "universidad": "Universidad Nacional del Oeste",
-            "enlace": "",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería en Informática",
             "universidad": "Universidad Nacional de La Matanza",
-            "enlace": "",
-            "provincia": "GBA"
+            "enlace": "https://www.unlam.edu.ar/academicas/ingenieria-en-informatica/",
+            "provincia": "GBA",
+            "aclaracion": "La página con las carreras no funciona bien siempre"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería Electrónica",
             "universidad": "Universidad Nacional de La Matanza",
-            "enlace": "",
+            "enlace": "https://www.unlam.edu.ar/academicas/ingenieria-electronica/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería Industrial",
             "universidad": "Universidad Nacional de La Matanza",
-            "enlace": "",
+            "enlace": "https://www.unlam.edu.ar/academicas/ingenieria-industrial/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería Mecánica",
             "universidad": "Universidad Nacional de La Matanza",
-            "enlace": "",
+            "enlace": "https://www.unlam.edu.ar/academicas/ingenieria-mecanica/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
-            "nombre": "Ingeniería Civil",
+            "nombre": "Ingeniería en Energías Renovables",
             "universidad": "Universidad Nacional de La Matanza",
-            "enlace": "",
+            "enlace": "https://www.unlam.edu.ar/academicas/ingenieria-en-energias-renovables/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Tecnicatura Universitaria en Web",
             "universidad": "Universidad Nacional de La Matanza",
-            "enlace": "",
+            "enlace": "https://www.unlam.edu.ar/oferta-academica/ingenieria/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Tecnicatura Universitaria en Desarrollo de Aplicaciones Móviles",
             "universidad": "Universidad Nacional de La Matanza",
-            "enlace": "",
+            "enlace": "https://www.unlam.edu.ar/oferta-academica/ingenieria/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Tecnicatura Universitaria en Gestión Industrial",
             "universidad": "Universidad Nacional de La Matanza",
-            "enlace": "",
+            "enlace": "https://www.unlam.edu.ar/oferta-academica/ingenieria/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Tecnicatura Universitaria en Desarrollo de Software",
             "universidad": "Universidad Nacional de La Matanza",
-            "enlace": "",
+            "enlace": "https://www.unlam.edu.ar/oferta-academica/ingenieria/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Tecnicatura Universitaria en Electrónica",
             "universidad": "Universidad Nacional de La Matanza",
-            "enlace": "",
+            "enlace": "https://www.unlam.edu.ar/oferta-academica/ingenieria/",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Informática",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "https://www.uno.edu.ar/index.php/carreras/66-licenciatura-en-informatica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Analista en Informática",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "https://www.uno.edu.ar/index.php/carreras/66-licenciatura-en-informatica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Profesorado Universitario en Informática",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "https://www.uno.edu.ar/oferta-academica/grado/profesorado-universitario-en-informatica.html",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería en Energía",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "https://www.uno.edu.ar/oferta-academica/grado/ingenieria-en-energia.html",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Ambiental",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "https://www.uno.edu.ar/oferta-academica/grado/ingenieria-ambiental.html",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería Química",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "https://www.uno.edu.ar/index.php/carreras/37-ingenieria-quimica",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Redes Informáticas",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "https://www.uno.edu.ar/oferta-academica/tecnicaturas/tecnicatura-universitaria-en-redes-informaticas.html",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Tecnologías Web",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "https://www.uno.edu.ar/oferta-academica/tecnicaturas/tec-univ-en-tecnologias-web.html",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Tecnicatura Universitaria en Procesos Industriales",
+            "universidad": "Universidad Nacional del Oeste",
+            "enlace": "https://www.uno.edu.ar/carreras/1593-tecnicatura-universitaria-en-procesos-industriales.html",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Ingeniería en Electrónica",
+            "universidad": "Universidad Nacional de Moreno",
+            "enlace": "https://www.unm.edu.ar/?oferta-academica=ingenieria-en-electronica-3",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Licenciatura en Biotecnología",
+            "universidad": "Universidad Nacional de Moreno",
+            "enlace": "https://www.unm.edu.ar/?oferta-academica=licenciatura-en-biotecnologia-3",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Diseño Multimedial",
+            "universidad": "Universidad Nacional de Moreno",
+            "enlace": "https://www.unm.edu.ar/?oferta-academica=diseno-multimedial",
+            "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en GBA Zona Oeste",
+            "nombre": "Diseño Industrial",
+            "universidad": "Universidad Nacional de Moreno",
+            "enlace": "https://www.unm.edu.ar/?oferta-academica=diseno-industrial",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería en Computación",
             "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "",
+            "enlace": "https://untref.edu.ar/carrera/ingenieria-en-computacion",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Técnico Universitario en Computación",
             "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "",
+            "enlace": "https://www.untref.edu.ar/carrera/ingenieria-en-computacion",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Técnico Universitario en Desarrollo de Software",
             "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "",
+            "enlace": "https://www.untref.edu.ar/carrera/ingenieria-en-computacion",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería de Sonido",
             "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "",
+            "enlace": "https://untref.edu.ar/carrera/ingenieria-de-sonido",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería Ambiental",
             "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "",
+            "enlace": "https://untref.edu.ar/carrera/ingenieria-ambiental",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Licenciatura en Sistemas de Información Geográfica",
             "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "",
+            "enlace": "https://untref.edu.ar/carrera/sistemas-de-informacion-geografica",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Licenciatura en Estadística y Ciencia de Datos",
             "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "",
+            "enlace": "https://untref.edu.ar/carrera/estadistica",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Licenciatura en Artes Electrónicas",
             "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "",
+            "enlace": "https://untref.edu.ar/carrera/artes-electronicas",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería Aeronáutica / Aeroespacial",
             "universidad": "UTN Facultad Regional Haedo",
-            "enlace": "",
+            "enlace": "https://frh.utn.edu.ar/carreras/ingenieria-aeronautica-aeroespacial/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Bioingeniería",
             "universidad": "UTN Facultad Regional Haedo",
-            "enlace": "",
+            "enlace": "https://frh.utn.edu.ar/carreras/bioingenieria/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería Electrónica",
             "universidad": "UTN Facultad Regional Haedo",
-            "enlace": "",
+            "enlace": "https://frh.utn.edu.ar/carreras/ingenieria-electronica/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería Ferroviaria",
             "universidad": "UTN Facultad Regional Haedo",
-            "enlace": "",
+            "enlace": "https://frh.utn.edu.ar/carreras/ingenieria-ferroviaria/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería Industrial",
             "universidad": "UTN Facultad Regional Haedo",
-            "enlace": "",
+            "enlace": "https://frh.utn.edu.ar/carreras/ingenieria-industrial/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Ingeniería Mecánica",
             "universidad": "UTN Facultad Regional Haedo",
-            "enlace": "",
-            "provincia": "GBA"
-        },
-        {
-            "categoria": "Universidades en GBA Zona Oeste",
-            "nombre": "Tecnicatura Universitaria en Programación",
-            "universidad": "UTN Facultad Regional Haedo",
-            "enlace": "",
+            "enlace": "https://frh.utn.edu.ar/carreras/ingenieria-mecanica/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Tecnicatura Universitaria en Operación de Aeronaves",
             "universidad": "UTN Facultad Regional Haedo",
-            "enlace": "",
+            "enlace": "https://frh.utn.edu.ar/carreras/tec-universitaria-en-operacion-de-aeronaves/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Tecnicatura Universitaria en Sistema Ferroviario",
             "universidad": "UTN Facultad Regional Haedo",
-            "enlace": "",
+            "enlace": "https://frh.utn.edu.ar/carreras/tecnicatura-universitaria-en-sistema-ferroviario/",
             "provincia": "GBA"
         },
         {
             "categoria": "Universidades en GBA Zona Oeste",
             "nombre": "Tecnicatura Universitaria en Material Rodante Ferroviario",
             "universidad": "UTN Facultad Regional Haedo",
-            "enlace": "",
+            "enlace": "https://frh.utn.edu.ar/carreras/tec-universitaria-en-material-rodante-ferroviario/",
             "provincia": "GBA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Bioingeniería",
+            "universidad": "UBA",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/bioingenieria",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería en Energía Eléctrica",
+            "universidad": "UBA",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-electricista",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "UBA",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-electronica",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería Naval",
+            "universidad": "UBA",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-naval",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería en Petróleo",
+            "universidad": "UBA",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-petroleo",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "UBA",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-industrial",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería en Alimentos",
+            "universidad": "UBA",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-alimentos",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería Civil",
+            "universidad": "UBA",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-civil",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "UBA",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-mecanica",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Licenciatura en Sistemas de Información de las Organizaciones",
+            "universidad": "UBA",
+            "enlace": "https://www.economicas.uba.ar/alumnos/sistemas",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Tecnicatura Universitaria en Gestión y Análisis de Datos en Organizaciones",
+            "universidad": "UBA",
+            "enlace": "https://share.google/X6S8mceJ7DkCRT0Tr",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Licenciatura en Análisis de Sistemas",
+            "universidad": "UBA",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/lic-en-analisis-de-sistemas",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería en Informática",
+            "universidad": "UBA",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-informatica",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Profesorado Universitario para la Educación Secundaria en Matemática y Computación",
+            "universidad": "UBA",
+            "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-para-la-educacion-secundaria-en-matematica-y-computacion/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Profesorado Universitario para la Educación Secundaria en Computación y Física",
+            "universidad": "UBA",
+            "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-para-la-educacion-secundaria-en-computacion-y-fisica/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Profesorado Universitario en Computación",
+            "universidad": "UBA",
+            "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-en-computacion/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Licenciatura en Ciencias de la Computación",
+            "universidad": "UBA",
+            "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencias-de-la-computacion",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Licenciatura en Ciencia y Tecnología de Alimentos",
+            "universidad": "UBA",
+            "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencia-y-tecnologia-de-alimentos",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Licenciatura en Ciencia de Datos",
+            "universidad": "UBA",
+            "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencias-de-datos",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería en Sistemas de Información",
+            "universidad": "UTN Facultad Regional Buenos Aires",
+            "enlace": "https://frba.utn.edu.ar/ingreso/ingenieria-en-sistemas-de-informacion/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "UTN Facultad Regional Buenos Aires",
+            "enlace": "https://www.frba.utn.edu.ar/ingreso/ingenieria-electronica/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "UTN Facultad Regional Buenos Aires",
+            "enlace": "https://frba.utn.edu.ar/ingreso/ingenieria-industrial/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería Eléctrica",
+            "universidad": "UTN Facultad Regional Buenos Aires",
+            "enlace": "https://frba.utn.edu.ar/ingreso/ingenieria-electrica/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería Naval",
+            "universidad": "UTN Facultad Regional Buenos Aires",
+            "enlace": "https://frba.utn.edu.ar/ingreso/ingenieria-naval/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "UTN Facultad Regional Buenos Aires",
+            "enlace": "https://frba.utn.edu.ar/ingreso/ingenieria-mecanica/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Licenciatura en Desarrollo y Producción de Videojuegos",
+            "universidad": "Universidad de la Ciudad de Buenos Aires (udelaciudad)",
+            "enlace": "https://www.udelaciudad.edu.ar/ingreso/",
+            "provincia": "CABA",
+            "aclaracion": "Ciclo de complementación curricular: requiere una tecnicatura o carrera de pregrado afín. Modalidad híbrida."
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Licenciatura en Enseñanza con Tecnologías Digitales",
+            "universidad": "Universidad de la Ciudad de Buenos Aires (udelaciudad)",
+            "enlace": "https://www.udelaciudad.edu.ar/ingreso/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en CABA",
+            "nombre": "Profesorado en Informática",
+            "universidad": "Universidad Pedagogica Nacional",
+            "enlace": "https://www.unipe.edu.ar/index.php?option=com_content&view=article&id=303&Itemid=327",
+            "provincia": "CABA",
+            "aclaracion": "Sede Metropolitana, San Telmo."
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Ingeniería en Computación",
+            "universidad": "Universidad Nacional de Mar del Plata ",
+            "enlace": "http://www.fi.mdp.edu.ar/index.php/institucional/carreras-de-grado/ingenieria-en-computacion",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Ingeniería en Informática",
+            "universidad": "Universidad Nacional de Mar del Plata ",
+            "enlace": "http://www.fi.mdp.edu.ar/index.php/institucional/carreras-de-grado/ingenieria-informatica",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Tecnicatura Universitaria en Ciencia de Datos",
+            "universidad": "Universidad Nacional de Mar del Plata ",
+            "enlace": "https://exactas.mdp.edu.ar/estudiantes/tecnicatura-universitaria-en-ciencia-de-datos/",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Tecnicatura Universitaria en Protección de Datos (TUPD)",
+            "universidad": "Universidad Nacional de Mar del Plata ",
+            "enlace": "https://derecho.mdp.edu.ar/index.php/2026/06/20/preinscripcion-a-tecnicatura-universitaria-en-proteccion-de-datos/",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "Universidad Nacional de Mar del Plata ",
+            "enlace": "http://www.fi.mdp.edu.ar/index.php/institucional/carreras-de-grado/ingenieria-electronica",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Ingeniería Eléctrica",
+            "universidad": "Universidad Nacional de Mar del Plata ",
+            "enlace": "http://www.fi.mdp.edu.ar/index.php/institucional/carreras-de-grado/ingenieria-electrica",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Ingeniería Electromecánica",
+            "universidad": "Universidad Nacional de Mar del Plata ",
+            "enlace": "http://www.fi.mdp.edu.ar/index.php/institucional/carreras-de-grado/ingenieria-electromecanica",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "Universidad Nacional de Mar del Plata ",
+            "enlace": "http://www.fi.mdp.edu.ar/index.php/institucional/carreras-de-grado/ingenieria-mecanica",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad Nacional de Mar del Plata ",
+            "enlace": "http://www.fi.mdp.edu.ar/index.php/institucional/carreras-de-grado/ingenieria-industrial",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Ingeniería en Materiales",
+            "universidad": "Universidad Nacional de Mar del Plata ",
+            "enlace": "http://www.fi.mdp.edu.ar/index.php/institucional/carreras-de-grado/ingenieria-en-materiales",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Licenciatura en Gestión Tecnológica",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/licenciatura-en-gestion-tecnologica/",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Analista Programador Universitario",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/analista-programador-universitario/",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Ingeniería de Sistemas",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/ingenieria-de-sistemas/",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Licenciatura en Tecnología Ambiental",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/licenciatura-en-tecnologia-ambiental/",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Profesorado en Informática",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/profesorado-en-informatica/",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Tecnicatura Universitaria en Administración de Redes Informáticas",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/tecnicatura-universitaria-en-administracion-de-redes-informaticas/",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/tecnicatura-universitaria-en-desarrollo-de-aplicaciones-informaticas-tudai/",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Tecnicatura en Sistemas de Información Geográfica",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/tecnicatura-en-sistemas-de-informacion-geografica/",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Tecnicatura Universitaria en Tecnología de los Alimentos",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/tecnicatura-universitaria-en-tecnologia-de-los-alimentos-2/",
+            "provincia": "Interior de la Provincia de Buenos Aires"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Ingeniería Electromecánica",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/ingenieria-electromecanica/",
+            "provincia": "Interior de la Provincia de Buenos Aires",
+            "aclaracion":"Olavarria"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/ingenieria-industrial/",
+            "provincia": "Interior de la Provincia de Buenos Aires",
+            "aclaracion":"Olavarria"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Tecnicatura Universitaria en Electromedicina",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/tecnicatura-universitaria-en-electromedicina/",
+            "provincia": "Interior de la Provincia de Buenos Aires",
+            "aclaracion":"Olavarria"
+        },
+        {
+            "categoria": "Universidades del Interior de la Provincia de Buenos Aires",
+            "nombre": "Tecnicatura Universitaria en Tecnología de los Alimentos",
+            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+            "enlace": "https://www.unicen.edu.ar/carreras-grado/tecnicatura-universitaria-en-tecnologia-de-los-alimentos-3/",
+            "provincia": "Interior de la Provincia de Buenos Aires",
+            "aclaracion":"Olavarria"
         }
     ],
     "recursos_opensource": [
