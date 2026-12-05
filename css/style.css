@@ -321,7 +321,7 @@ footer {
   color: var(--color-accent);
 }
 .recorrido-menu button {
-  padding: 8px 14px; 
+  padding: 8px 14px;
   border: none;
   background: none;
   color: inherit;
@@ -603,7 +603,7 @@ footer {
     min-height: 110px;
   }
 
-  .contenedor-recursos >div a {
+  .contenedor-recursos > div a {
     padding: 20px 14px;
   }
 
@@ -653,23 +653,39 @@ footer {
     align-items: center;
   }
 }
-.subtitulo-categoria {
+.subtitulo-categoria,
+.titulo-seccion,
+.subtitulo-zona,
+.subtitulo-tipo {
   grid-column: 1 / -1;
   margin: 1rem 0;
   font-size: 0.9rem;
-  text-align: center;
+  text-align: left;
   opacity: 0.8;
 }
 
 /* ---------- Categoría universidades ---------- */
 .contenedor-recursos.modo-universidades {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   align-items: start; /* todas arrancan arriba, no centradas */
-  gap: 20px;
-  max-width: 1400px;
-  margin: 0 auto;
-  padding-inline: 30px;
 }
+
+.modo-universidades .grupo-tarjetas {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: subgrid;
+  row-gap: 20px;
+  column-gap: 30px;
+  align-items: start;
+  width: auto;
+  max-width: none;
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+  cursor: default;
+}
+
 
 .modo-universidades .subtitulo-categoria {
   margin: 20px 0 0;
@@ -681,10 +697,16 @@ footer {
   opacity: 1;
   color: var(--color-accent);
 }
+.modo-universidades .subtitulo-tipo {
+  margin: 4px 0 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
 
 .modo-universidades .tarjeta-universidad {
-  align-items: flex-start;
-  gap: 12px;
+  display: block;
   width: 100%;
   max-width: none;
   min-height: 0;
@@ -696,6 +718,53 @@ footer {
   background: var(--color-surface);
   text-align: left;
   transition: border-color 0.2s;
+}
+.modo-universidades .tarjeta-universidad,
+.modo-universidades .tarjeta-universidad li,
+.modo-universidades .tarjeta-universidad li a,
+.carrera-aclaracion {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/*espacio entre titulo de universidades y cantidad de carreras*/
+.modo-universidades .tarjeta-universidad summary {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.modo-universidades .tarjeta-cantidad {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  white-space: nowrap;
+}
+.modo-universidades details.tarjeta-universidad ul {
+  margin-top: 14px;
+}
+/* ---------- Centros de formación: se mantienen como antes (masonry, lista abierta) ---------- */
+.modo-universidades .grupo-tarjetas.grupo-centros {
+  display: block;
+  columns: 260px;
+  column-gap: 30px;
+}
+
+.modo-universidades .grupo-centros .tarjeta-universidad {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 12px;
+  break-inside: avoid;
+  margin: 0 0 30px;
+}
+.modo-universidades .grupo-centros .carrera-aclaracion a {
+  display: inline;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  flex: none;
 }
 
 .modo-universidades .tarjeta-universidad:hover {
@@ -757,14 +826,17 @@ footer {
 }
 
 .contenedor-recursos:not(.modo-universidades) > div a {
-  font-family: var(--font-body);
-  font-weight: 500;
-  color: var(--color-text);
-  text-decoration: none;
-  transition: color 0.2s;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+  padding: 16px 14px;
+  text-align: center;
 }
 
 .contenedor-recursos:not(.modo-universidades) > div:hover a {
   color: var(--color-accent);
 }
-
