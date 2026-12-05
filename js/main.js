@@ -1,25 +1,18 @@
 // =====================================================================
 // 1) ELEMENTOS DE LA PÁGINA
 // =====================================================================
-// Acá agarro los elementos del HTML con los que voy a trabajar.
-// Si alguno no existe en la página actual, queda en null, y más abajo
-// cada función chequea eso antes de usarlo para no romper nada.
 const contenedorRecursos = document.getElementById("contenedorRecursos");
 const menuComenzaRecorrido = document.getElementById("categorias-comenza-recorrido");
 const descargo = document.getElementById("descargo-responsabilidad");
 const discordAnuncio = document.getElementById("discordAnuncio");
 
-const CLAVE_VIRTUALES = "carreras 100% virtuales y gratuitas";
-
 // Categoría que se muestra apenas carga la página
-const CATEGORIA_INICIAL = "cursos_virtuales";
+const CATEGORIA_INICIAL = "cursos_gratuitos";
 
 // =====================================================================
 // 2) AVISOS (ventanitas de SweetAlert)
 // =====================================================================
 
-// Al hacer click en "Sumate a Discord" se muestra un aviso de que todavía
-// está en construcción.
 if (discordAnuncio) {
     discordAnuncio.addEventListener("click", () => {
         Swal.fire({
@@ -31,8 +24,6 @@ if (discordAnuncio) {
     });
 }
 
-// Al hacer click en el descargo de responsabilidad se abre una ventana con
-// el texto legal completo.
 if (descargo) {
     descargo.addEventListener("click", () => {
         Swal.fire({
@@ -51,8 +42,7 @@ if (descargo) {
 // Acá guardo el JSON completo una vez que se descarga.
 let datos = {};
 
-// Dice si un enlace es seguro de abrir. Solo acepta http y https, así se
-// bloquean cosas peligrosas como "javascript:" o "data:".
+// Dice si un enlace es seguro de abrir. Solo acepta http y https.
 function esEnlaceSeguro(enlace) {
     try {
         const url = new URL(enlace);
@@ -62,10 +52,8 @@ function esEnlaceSeguro(enlace) {
     }
 }
 
-// Reemplaza todo el contenido de la página por un mensaje de texto
-// (por ejemplo "Todavía no hay recursos en esta categoría").
+// Reemplaza todo el contenido de la página por un mensaje de texto.
 function mostrarMensaje(texto) {
-    // Si el contenedor no existe en esta página, no hago nada.
     if (!contenedorRecursos) return;
     const p = document.createElement("p");
     p.className = "mensaje-vacio";
@@ -73,8 +61,7 @@ function mostrarMensaje(texto) {
     contenedorRecursos.replaceChildren(p);
 }
 
-// Crea un link que abre en una pestaña nueva. El "noopener noreferrer"
-// evita que la página de destino tenga control sobre la nuestra.
+// Crea un link que abre en una pestaña nueva.
 function crearEnlace(url, texto) {
     const enlace = document.createElement("a");
     enlace.href = url;
@@ -84,8 +71,7 @@ function crearEnlace(url, texto) {
     return enlace;
 }
 
-// Tarjeta simple, la que usan los cursos y los recursos: un cuadrado con
-// el nombre y todo el cuadrado funciona como link.
+// Tarjeta simple, la que usan los cursos y los recursos.
 function crearTarjeta(element) {
     const tarjeta = document.createElement("div");
 
@@ -113,17 +99,21 @@ function crearTarjeta(element) {
 // 4) HERRAMIENTAS PARA AGRUPAR (se usan en universidades y centros)
 // =====================================================================
 
-
-
-
 // Clave del JSON que se muestra con el botón "Universidades y Centros de
-// Formación Profesional". Ese botón muestra las universidades y también
-// los centros de formación, todo junto y ordenado por región y zona.
+// Formación Profesional". Tiene que coincidir con el data-categoria del botón.
 const CLAVE_UNIVERSIDADES = "universidades_gratuitas";
 
-// Texto "limpio" para poder comparar: pasa todo a minúsculas, saca las
-// tildes y los espacios de más. Así "Bahía Blanca", "Bahia Blanca " y
-// "bahia  blanca" se consideran el mismo texto.
+// Categorías que juntan más de una lista del JSON en un mismo botón.
+// La clave es el data-categoria del botón; cada grupo tiene la clave del
+// JSON y el subtítulo que se muestra arriba de sus tarjetas.
+const CATEGORIAS_COMPUESTAS = {
+    cursos_gratuitos: [
+        { clave: "cursos_autoasistidos", titulo: "Virtuales y autoasistidos" },
+        { clave: "cursos_presenciales_o_virtuales_sincronicos", titulo: "Presenciales o virtuales sincrónicos" }
+    ]
+};
+
+// Texto "limpio" para poder comparar: minúsculas, sin tildes ni espacios de más.
 function normalizar(texto) {
     return String(texto || "")
         .normalize("NFD")
@@ -133,10 +123,19 @@ function normalizar(texto) {
         .toLowerCase();
 }
 
+// Saca de una lista los ítems repetidos (mismo nombre y enlace).
+function quitarRepetidos(lista) {
+    const vistos = new Set();
+    return lista.filter((item) => {
+        const id = normalizar(item.plataforma || item.nombre) + "|" + item.enlace;
+        if (vistos.has(id)) return false;
+        vistos.add(id);
+        return true;
+    });
+}
+
 // Busca un grupo dentro de un Map y, si todavía no existe, lo crea.
-// Devuelve el contenido del grupo. Compara con normalizar(), así que
-// no importa si el nombre viene con distinta tilde, mayúscula o espacio.
-// El título se guarda tal como apareció la primera vez.
+// Devuelve el contenido del grupo.
 function obtenerGrupo(mapa, texto, crearContenido) {
     const titulo = String(texto || "").replace(/\s+/g, " ").trim();
     const clave = normalizar(titulo);
@@ -146,8 +145,7 @@ function obtenerGrupo(mapa, texto, crearContenido) {
     return mapa.get(clave).contenido;
 }
 
-// Crea un título de texto con la clase de CSS que le pase (por ejemplo
-// "subtitulo-categoria" para una región o "subtitulo-zona" para una zona).
+// Crea un título de texto con la clase de CSS que le pase.
 function crearTitulo(clase, texto) {
     const p = document.createElement("p");
     p.className = clase;
@@ -166,9 +164,6 @@ function crearGrupoTarjetas() {
 // 5) REGIONES Y ZONAS
 // =====================================================================
 
-// Regiones principales, en el orden en que se muestran. Todo lo que no
-// sea una de estas (CABA, Noreste, carreras virtuales...) se muestra
-// después, con su propio título y en el orden en que viene en el JSON.
 const REGIONES = [
     { clave: "pampeana", titulo: "Región Pampeana" },
     { clave: "cuyo", titulo: "Región de Cuyo" },
@@ -176,17 +171,14 @@ const REGIONES = [
     { clave: "noroeste", titulo: "Región del Noroeste (NOA)" }
 ];
 
-// Todos los centros de formación del JSON son de la provincia de Buenos
-// Aires, así que los ubico dentro de la Región Pampeana.
+// Región donde caen los centros que NO tienen campo "categoria" en el JSON.
+// Hoy todos los centros son de Buenos Aires, así que van a la Pampeana.
 const REGION_DE_LOS_CENTROS = REGIONES[0].titulo;
 
-// Zona donde caen los centros que no tienen una zona válida en el campo
-// "provincia" del JSON (vacío, o que solo dice "Buenos Aires"). Si ves esta
-// zona en la página, hay que completar ese dato en el JSON.
+// Zona donde caen los centros sin zona válida en el campo "provincia".
 const ZONA_SIN_ASIGNAR = "Sin zona asignada";
 
-// Convierte la categoría de una universidad en el título de región que se
-// muestra en la página.
+// Convierte la categoría de una universidad (o centro) en el título de región.
 function obtenerRegion(categoria) {
     const norm = normalizar(categoria);
     if (norm.includes("100% virtuales") || norm.includes("virtuales y gratuitas")) {
@@ -197,8 +189,7 @@ function obtenerRegion(categoria) {
     return String(categoria || "").replace(/^Universidades en\s+/i, "").trim() || "Otras";
 }
 
-// Devuelve la posición de una región en el orden de la página.
-// "Carreras 100% virtuales y gratuitas" va primero (-1).
+// Posición de una región en el orden de la página.
 function ordenRegion(titulo) {
     if (normalizar(titulo).includes("virtuales")) return -1;
     const i = REGIONES.findIndex((r) => r.titulo === titulo);
@@ -206,14 +197,119 @@ function ordenRegion(titulo) {
 }
 
 // =====================================================================
+// 5.b) FILTROS (REGIÓN Y PROVINCIA/ZONA) Y FLECHA PARA SUBIR
+// =====================================================================
+
+// Valores elegidos en los filtros. "" = todas. Guardan la clave
+// normalizada (la misma que usan los Map del árbol).
+let filtroRegion = "";
+let filtroZona = "";
+let barraFiltro = null;
+
+// Arma la barra con los dos <select>. Arranca oculta: solo se muestra en
+// la categoría de universidades.
+function crearBarraFiltro() {
+    const barra = document.createElement("div");
+    barra.className = "filtro-regiones";
+    barra.hidden = true;
+
+    // Filtro 1: región
+    const grupoRegion = document.createElement("div");
+    grupoRegion.className = "filtro-grupo";
+
+    const labelRegion = document.createElement("label");
+    labelRegion.htmlFor = "filtroRegion";
+    labelRegion.textContent = "Región:";
+
+    const selectRegion = document.createElement("select");
+    selectRegion.id = "filtroRegion";
+    selectRegion.addEventListener("change", () => {
+        filtroRegion = selectRegion.value;
+        filtroZona = ""; // al cambiar de región, se reinicia la provincia/zona
+        mostrarCategoria(CLAVE_UNIVERSIDADES);
+    });
+
+    grupoRegion.append(labelRegion, selectRegion);
+
+    // Filtro 2: provincia / zona (depende de la región elegida)
+    const grupoZona = document.createElement("div");
+    grupoZona.className = "filtro-grupo";
+
+    const labelZona = document.createElement("label");
+    labelZona.htmlFor = "filtroZona";
+    labelZona.textContent = "Provincia / zona:";
+
+    const selectZona = document.createElement("select");
+    selectZona.id = "filtroZona";
+    selectZona.addEventListener("change", () => {
+        filtroZona = selectZona.value;
+        mostrarCategoria(CLAVE_UNIVERSIDADES);
+    });
+
+    grupoZona.append(labelZona, selectZona);
+
+    barra.append(grupoRegion, grupoZona);
+    return barra;
+}
+
+// Llena los selects con lo que realmente hay en los datos.
+function llenarFiltro(regiones) {
+    const selectRegion = barraFiltro.querySelector("#filtroRegion");
+    const selectZona = barraFiltro.querySelector("#filtroZona");
+
+    // Regiones: se llenan una sola vez (así el select no pierde el foco)
+    if (selectRegion.options.length === 0) {
+        selectRegion.append(new Option("Todas las regiones", ""));
+        [...regiones.entries()]
+            .sort((a, b) => ordenRegion(a[1].titulo) - ordenRegion(b[1].titulo))
+            .forEach(([clave, { titulo }]) => selectRegion.append(new Option(titulo, clave)));
+    }
+    selectRegion.value = filtroRegion;
+
+    // Provincias / zonas: se rearman según la región elegida
+    selectZona.replaceChildren(new Option("Todas", ""));
+
+    const region = regiones.get(filtroRegion);
+    if (region) {
+        [...region.contenido.entries()]
+            .filter(([, { titulo }]) => titulo) // salta las zonas sin nombre
+            .sort((a, b) => a[1].titulo.localeCompare(b[1].titulo, "es"))
+            .forEach(([clave, { titulo }]) => selectZona.append(new Option(titulo, clave)));
+    }
+
+    // Sin región elegida (o sin zonas para elegir) no hay nada que filtrar
+    selectZona.disabled = selectZona.options.length <= 1;
+    selectZona.value = filtroZona;
+}
+
+// Botón de flecha que lleva de nuevo al menú. Va al final del contenedor.
+function crearBotonSubir() {
+    const boton = document.createElement("button");
+    boton.type = "button";
+    boton.className = "boton-subir";
+    boton.setAttribute("aria-label", "Volver al menú");
+    boton.textContent = "↑";
+    boton.addEventListener("click", () => {
+        const destino =
+            (menuComenzaRecorrido && menuComenzaRecorrido.closest(".titulo-recorrido")) ||
+            menuComenzaRecorrido;
+        if (destino) destino.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    return boton;
+}
+
+// Los inserto en la página (solo si existen el menú y el contenedor).
+if (menuComenzaRecorrido && contenedorRecursos) {
+    barraFiltro = crearBarraFiltro();
+    menuComenzaRecorrido.after(barraFiltro);
+    contenedorRecursos.after(crearBotonSubir());
+}
+
+// =====================================================================
 // 6) UNIVERSIDADES
 // =====================================================================
 
-// Tarjeta desplegable: arriba se ve el nombre y la cantidad (por ejemplo
-// "12 carreras") y al hacer click se abre la lista. Usa la etiqueta
-// <details>, que ya trae el abrir/cerrar y funciona con el teclado.
-// Si no hay nada para listar (universidades sin carreras cargadas) devuelve
-// una tarjeta simple, solo con el nombre.
+// Tarjeta desplegable: arriba el nombre y la cantidad, al click se abre la lista.
 function crearTarjetaDesplegable(titulo, etiqueta, items) {
     if (items.length === 0) {
         const tarjeta = document.createElement("div");
@@ -225,7 +321,6 @@ function crearTarjetaDesplegable(titulo, etiqueta, items) {
     const tarjeta = document.createElement("details");
     tarjeta.className = "tarjeta-universidad";
 
-    // Parte siempre visible: nombre + cantidad
     const resumen = document.createElement("summary");
 
     const nombre = document.createElement("span");
@@ -238,7 +333,6 @@ function crearTarjetaDesplegable(titulo, etiqueta, items) {
 
     resumen.append(nombre, cantidad);
 
-    // Parte que se despliega: la lista
     const lista = document.createElement("ul");
     lista.append(...items);
 
@@ -246,10 +340,7 @@ function crearTarjetaDesplegable(titulo, etiqueta, items) {
     return tarjeta;
 }
 
-// Arma la tarjeta de una universidad con sus carreras. Cada carrera es un
-// link si tiene enlace válido, y si no, texto común. Si la carrera tiene
-// una aclaración (por ejemplo "requiere una tecnicatura previa") la
-// muestra debajo en letra más chica.
+// Arma la tarjeta de una universidad con sus carreras.
 function crearTarjetaUniversidad(universidad, carreras) {
     const items = carreras.map((carrera) => {
         const li = document.createElement("li");
@@ -274,8 +365,7 @@ function crearTarjetaUniversidad(universidad, carreras) {
     return crearTarjetaDesplegable(universidad, n === 1 ? "1 carrera" : `${n} carreras`, items);
 }
 
-// Arma el bloque con todas las tarjetas de universidades de una zona,
-// ordenadas alfabéticamente.
+// Bloque con todas las tarjetas de universidades de una zona, en orden alfabético.
 function construirGrupoUniversidades(unis) {
     const grupo = crearGrupoTarjetas();
 
@@ -292,9 +382,7 @@ function construirGrupoUniversidades(unis) {
 // 7) CENTROS DE FORMACIÓN PROFESIONAL (CFP) Y LABORAL (CFL)
 // =====================================================================
 
-// Saca la localidad de un centro. Los CFL traen un campo "localidad". Los
-// CFP la traen escrita adentro de la descripción ("Distrito: X. Localidad:
-// Y."). Si un CFP no tiene localidad, uso el distrito.
+// Saca la localidad de un centro (campo "localidad" o dentro de la descripción).
 function extraerLocalidad(centro) {
     if (centro.localidad) return centro.localidad;
     const desc = centro.descripcion || "";
@@ -304,11 +392,8 @@ function extraerLocalidad(centro) {
     return dis ? dis[1].trim() : "Sin localidad";
 }
 
-// Dice a qué zona pertenece un centro. Usa el campo "provincia" del JSON,
-// que en los centros trae la misma zona que usan las universidades (por
-// ejemplo "GBA Zona Sur"). Si el campo está vacío, o solo dice "Buenos
-// Aires" (que no es una zona), lo manda a "sin zona asignada" y deja un
-// aviso en la consola del navegador para poder corregirlo en el JSON.
+// Zona de un centro, a partir del campo "provincia" del JSON. Si está vacío
+// o solo dice "Buenos Aires", va a "Sin zona asignada" y avisa en la consola.
 function obtenerZonaDeCentro(centro) {
     const zona = (centro.provincia || "").trim();
     if (!zona || normalizar(zona) === "buenos aires") {
@@ -318,15 +403,13 @@ function obtenerZonaDeCentro(centro) {
     return zona;
 }
 
-// Dice si un dato de contacto sirve para mostrarse. Descarta los vacíos y
-// los que dicen "sin datos" o "-".
+// Dice si un dato de contacto sirve para mostrarse.
 function tieneDato(valor) {
     const v = normalizar(valor);
     return v !== "" && v !== "-" && v !== "sin datos";
 }
 
-// Crea una línea chica de texto (domicilio, teléfono, mail). Si es un mail,
-// lo convierte en un link para escribir directamente.
+// Línea chica de texto (domicilio, teléfono, mail). Si es mail, es un link.
 function crearDetalle(texto, correo = false) {
     const span = document.createElement("span");
     span.className = "carrera-aclaracion";
@@ -341,9 +424,7 @@ function crearDetalle(texto, correo = false) {
     return span;
 }
 
-// Arma la fila de un centro dentro de la tarjeta de su localidad: el
-// nombre y, si los tiene, domicilio, teléfono y mail. Los CFL traen estos
-// datos de contacto y los CFP no.
+// Fila de un centro dentro de la tarjeta de su localidad.
 function crearItemCentro(centro) {
     const li = document.createElement("li");
     li.append(centro.nombre_completo || centro.nombre || "");
@@ -355,10 +436,7 @@ function crearItemCentro(centro) {
     return li;
 }
 
-// Arma el bloque de los centros de una zona: una tarjeta por localidad con
-// todos sus centros adentro, ordenadas alfabéticamente. Se le agrega la
-// clase "grupo-centros" para que el CSS los acomode en columnas (masonry),
-// con la lista siempre abierta.
+// Bloque de los centros de una zona: una tarjeta por localidad.
 function construirGrupoCentros(localidades) {
     const grupo = crearGrupoTarjetas();
     grupo.classList.add("grupo-centros");
@@ -386,14 +464,9 @@ function construirGrupoCentros(localidades) {
 
 // Junta universidades y centros en un solo árbol:
 //   región -> zona -> { universidades, centros por localidad }
-// Primero reparte las universidades según su categoría (región) y su campo
-// "provincia" (zona). Después reparte los centros: todos van a la Región
-// Pampeana, y la zona sale del campo "provincia" de cada centro.
 function construirArbol(universidades, cfp, cfl) {
     const regiones = new Map();
 
-    // Devuelve el espacio de una zona dentro de una región (lo crea si no
-    // existe). Cada zona guarda dos cosas: sus universidades y sus centros.
     const obtenerZona = (region, zona) => {
         const zonas = obtenerGrupo(regiones, region, () => new Map());
         return obtenerGrupo(zonas, zona, () => ({
@@ -402,11 +475,8 @@ function construirArbol(universidades, cfp, cfl) {
         }));
     };
 
-    // Universidades: cada fila del JSON es una carrera. Las agrupo por
-    // universidad y evito cargar dos veces la misma carrera. Si una fila
-    // no tiene nombre de carrera, la universidad igual se muestra, solo
-    // que sin lista.
-   universidades.filter((item) => item.universidad).forEach((item) => {
+    // Universidades: cada fila del JSON es una carrera.
+    universidades.filter((item) => item.universidad).forEach((item) => {
         const region = obtenerRegion(item.categoria);
         const esVirtual = normalizar(region).includes("virtuales");
         const zonaNombre = esVirtual ? "" : item.provincia;
@@ -423,11 +493,13 @@ function construirArbol(universidades, cfp, cfl) {
         }
     });
 
-    // Centros: primero los CFP y después los CFL. Los agrupo por localidad
-    // dentro de la zona que les corresponde. Los CFP van primero para que
-    // el nombre de la localidad quede escrito como lo puso el CFP (con tildes).
+    // Centros: CFP primero y después CFL. Si el centro tiene "categoria" en
+    // el JSON, va a esa región; si no, cae en la Pampeana.
     [...cfp, ...cfl].forEach((centro) => {
-        const zona = obtenerZona(REGION_DE_LOS_CENTROS, obtenerZonaDeCentro(centro));
+        const region = centro.categoria
+            ? obtenerRegion(centro.categoria)
+            : REGION_DE_LOS_CENTROS;
+        const zona = obtenerZona(region, obtenerZonaDeCentro(centro));
         const centros = obtenerGrupo(zona.localidades, extraerLocalidad(centro), () => []);
         centros.push(centro);
     });
@@ -435,43 +507,37 @@ function construirArbol(universidades, cfp, cfl) {
     return regiones;
 }
 
-// Convierte el árbol en elementos HTML, en este orden:
-//   título de región
-//     título de zona
-//       (etiqueta "Universidades" solo si la zona tiene los dos tipos)
-//       tarjetas de universidades
-//       etiqueta "Centros de Formación Profesional y Laboral"
-//       tarjetas de centros por localidad
-function construirPaginaUniversidades(universidades, cfp, cfl) {
-    const regiones = construirArbol(universidades, cfp, cfl);
+// Convierte el árbol en elementos HTML, aplicando los filtros de región
+// y de provincia/zona.
+function construirPaginaUniversidades(regiones) {
     const elementos = [];
 
-    [...regiones.values()]
-        .sort((a, b) => ordenRegion(a.titulo) - ordenRegion(b.titulo))
-        .forEach(({ titulo: region, contenido: zonas }) => {
+    [...regiones.entries()]
+        .filter(([clave]) => !filtroRegion || clave === filtroRegion)
+        .sort((a, b) => ordenRegion(a[1].titulo) - ordenRegion(b[1].titulo))
+        .forEach(([, { titulo: region, contenido: zonas }]) => {
             elementos.push(crearTitulo("subtitulo-categoria", region));
 
-            zonas.forEach(({ titulo: zona, contenido: { unis, localidades } }) => {
-                // Si la zona no tiene nombre (dato vacío en el JSON), no se muestra título
-                if (zona) elementos.push(crearTitulo("subtitulo-zona", zona));
+            [...zonas.entries()]
+                .filter(([claveZona]) => !filtroZona || claveZona === filtroZona)
+                .forEach(([, { titulo: zona, contenido: { unis, localidades } }]) => {
+                    if (zona) elementos.push(crearTitulo("subtitulo-zona", zona));
 
-                const hayUnis = unis.size > 0;
-                const hayCentros = localidades.size > 0;
+                    const hayUnis = unis.size > 0;
+                    const hayCentros = localidades.size > 0;
 
-                if (hayUnis) {
-                    // La etiqueta "Universidades" solo hace falta cuando
-                    // la zona también tiene centros; si no, sería ruido.
-                    if (hayCentros) elementos.push(crearTitulo("subtitulo-tipo", "Universidades"));
-                    elementos.push(construirGrupoUniversidades(unis));
-                }
+                    if (hayUnis) {
+                        if (hayCentros) elementos.push(crearTitulo("subtitulo-tipo", "Universidades"));
+                        elementos.push(construirGrupoUniversidades(unis));
+                    }
 
-                if (hayCentros) {
-                    elementos.push(
-                        crearTitulo("subtitulo-tipo", "Centros de Formación Profesional y Laboral")
-                    );
-                    elementos.push(construirGrupoCentros(localidades));
-                }
-            });
+                    if (hayCentros) {
+                        elementos.push(
+                            crearTitulo("subtitulo-tipo", "Centros de Formación Profesional y Laboral")
+                        );
+                        elementos.push(construirGrupoCentros(localidades));
+                    }
+                });
         });
 
     return elementos;
@@ -481,29 +547,52 @@ function construirPaginaUniversidades(universidades, cfp, cfl) {
 // 9) MOSTRAR UNA CATEGORÍA Y MENÚ
 // =====================================================================
 
-// Dibuja en la página la categoría elegida en el menú.
-//  - Para universidades (y centros) arma la jerarquía región > zona.
-//  - Para cursos y recursos arma tarjetas simples, solo con los que
-//    tienen un link válido.
 function mostrarCategoria(clave) {
     if (!contenedorRecursos) return;
 
-    // Esta clase le avisa al CSS que estamos en el modo "universidades"
-    // para que use los estilos de tarjetas desplegables y de títulos.
     const esUniversidades = clave === CLAVE_UNIVERSIDADES;
     contenedorRecursos.classList.toggle("modo-universidades", esUniversidades);
 
+    // Los filtros solo se ven en universidades
+    if (barraFiltro) barraFiltro.hidden = !esUniversidades;
+
+    // --- Universidades y centros (con filtros) ---
     if (esUniversidades) {
-        const elementos = construirPaginaUniversidades(
+        const regiones = construirArbol(
             datos.universidades_gratuitas || [],
             datos.centros_formacion_profesional || [],
             datos.centro_formacion_laboral || []
         );
+        if (barraFiltro) llenarFiltro(regiones);
+
+        contenedorRecursos.replaceChildren(...construirPaginaUniversidades(regiones));
+        return;
+    }
+
+    // --- Categorías con varias listas (cursos) ---
+    const grupos = CATEGORIAS_COMPUESTAS[clave];
+    if (grupos) {
+        const elementos = [];
+
+        grupos.forEach(({ clave: claveLista, titulo }) => {
+            const lista = Array.isArray(datos[claveLista]) ? datos[claveLista] : [];
+            const items = quitarRepetidos(lista.filter((item) => esEnlaceSeguro(item.enlace)));
+            if (items.length === 0) return;
+
+            elementos.push(crearTitulo("subtitulo-categoria", titulo));
+            elementos.push(...items.map(crearTarjeta));
+        });
+
+        if (elementos.length === 0) {
+            mostrarMensaje("Todavía no hay recursos en esta categoría.");
+            return;
+        }
+
         contenedorRecursos.replaceChildren(...elementos);
         return;
     }
 
-    // Cursos y recursos: me quedo solo con los que tienen enlace válido.
+    // --- Resto de categorías (recursos simples) ---
     const lista = Array.isArray(datos[clave]) ? datos[clave] : [];
     const items = lista.filter((item) => esEnlaceSeguro(item.enlace));
 
@@ -515,8 +604,7 @@ function mostrarCategoria(clave) {
     contenedorRecursos.replaceChildren(...items.map(crearTarjeta));
 }
 
-// Marca como "apretado" solo el botón de la categoría activa. El CSS usa
-// ese estado para subrayarlo.
+// Marca como "apretado" solo el botón de la categoría activa.
 function activarBoton(clave) {
     if (!menuComenzaRecorrido) return;
     menuComenzaRecorrido.querySelectorAll("button").forEach((boton) => {
@@ -524,8 +612,7 @@ function activarBoton(clave) {
     });
 }
 
-// Un solo listener para todo el menú: cuando se hace click en un botón,
-// lo marco como activo y muestro su categoría.
+// Un solo listener para todo el menú.
 if (menuComenzaRecorrido) {
     menuComenzaRecorrido.addEventListener("click", (evento) => {
         const boton = evento.target.closest("button[data-categoria]");
@@ -540,9 +627,6 @@ if (menuComenzaRecorrido) {
 // 10) CARGA INICIAL
 // =====================================================================
 
-// Descarga el JSON (solo si esta página tiene el contenedor de recursos),
-// lo guarda en "datos" y muestra la categoría inicial. Si falla la
-// descarga, muestra un mensaje de error.
 if (contenedorRecursos) {
     fetch("../document.json")
         .then((response) => {

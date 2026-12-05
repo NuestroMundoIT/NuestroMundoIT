@@ -815,6 +815,8 @@ footer {
 
 /* ---------- Estilo de tarjetas simples (cursos, recursos, etc.) ---------- */
 .contenedor-recursos:not(.modo-universidades) > div {
+  height: auto; /* crece con el texto (ej: "Destinatarios" largos) */
+  min-height: 150px;
   border: 1px solid transparent;
   border-radius: 14px;
   background: var(--color-surface);
@@ -839,4 +841,89 @@ footer {
 
 .contenedor-recursos:not(.modo-universidades) > div:hover a {
   color: var(--color-accent);
+}
+
+/* Subtítulos de las listas de cursos (mismo look que las regiones) */
+.contenedor-recursos:not(.modo-universidades) .subtitulo-categoria {
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--color-surface);
+  font-size: 1.1rem;
+  font-weight: 600;
+  opacity: 1;
+  color: var(--color-accent);
+}
+
+/* ---------- Filtros de región y provincia/zona ---------- */
+.filtro-regiones {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  padding: 10px 20px;
+}
+
+.filtro-regiones[hidden] {
+  display: none;
+}
+
+.filtro-grupo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filtro-regiones select {
+  padding: 8px 14px;
+  border: 1px solid var(--color-surface);
+  border-radius: 10px;
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+  font-family: var(--font-body);
+  font-size: inherit;
+  cursor: pointer;
+}
+
+.filtro-regiones select option {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.filtro-regiones select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* en celu cada filtro ocupa su propia línea */
+@media (max-width: 600px) {
+  .filtro-grupo {
+    flex-direction: column;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .filtro-grupo select {
+    width: 100%;
+  }
+}
+
+/* ---------- Flecha para volver al menú ---------- */
+.boton-subir {
+  display: block;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 50px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.boton-subir:hover,
+.boton-subir:focus-visible {
+  border-color: var(--color-accent);
 }

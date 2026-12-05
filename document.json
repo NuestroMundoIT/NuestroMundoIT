@@ -1,129 +1,196 @@
 {
-    "cursos_virtuales": [
+    "cursos_autoasistidos": [
         {
             "plataforma": "Codigo Facilito",
             "enlace": "https://codigofacilito.com/cursos?search[access]=free&search[order]=highlight",
-            "aclaracion":"El enlace redirige a los cursos filtrados como gratuitos unicamente."
+            "aclaracion": "El enlace redirige a los cursos filtrados como gratuitos unicamente."
         },
         {
             "plataforma": "Alison",
             "enlace": "https://alison.com/es",
-            "aclaracion":"Todos los cursos son gratuitos"
+            "aclaracion": "Todos los cursos son gratuitos"
         },
         {
             "plataforma": "Desafio Latam",
             "enlace": "https://desafiolatam.com/cursos_gratuitos/",
-            "aclaracion":"El enlace redirige a los cursos gratuitos unicamente, los bootcamps son de pago."
+            "aclaracion": "El enlace redirige a los cursos gratuitos unicamente, los bootcamps son de pago."
         },
         {
             "plataforma": "Santander Open Academy",
             "enlace": "https://app.santanderopenacademy.com/es/program/search?resourceType=SOA_COURSE&resourceType=LMS_COURSE&status=OPEN&mode=ONLINE&countries=AR",
-            "aclaracion":"El enlace redirige a los cursos filtrados como virtuales y con inscripción abierta disponibles en Argentina"
+            "aclaracion": "El enlace redirige a los cursos filtrados como virtuales y con inscripción abierta disponibles en Argentina"
         },
         {
             "plataforma": "Plataforma Capacitar",
             "enlace": "https://www.argentina.gob.ar/economia/capacitar/oferta-formativa",
-            "aclaracion":"Al desplazarse hacia abajo de la página podrán ver todas las capacitaciones disponibles y filtrar acorde a sus intereses. Todos los cursos son gratuitos"
+            "aclaracion": "Al desplazarse hacia abajo de la página podrán ver todas las capacitaciones disponibles y filtrar acorde a sus intereses. Todos los cursos son gratuitos"
         },
         {
             "plataforma": "Edutin",
             "enlace": "https://edutin.com/cursos-gratis",
-            "aclaracion":"Se puede cursar de forma gratuita, se debe abonar para obtener los certificados "
+            "aclaracion": "Se puede cursar de forma gratuita, se debe abonar para obtener los certificados "
         },
         {
             "plataforma": "edX",
             "enlace": "https://www.edx.org/courses?q=free+online+courses",
-            "aclaracion":"El enlace redirige a los cursos gratuitos unicamente, fuera de este filtro se encuentran los cursos de pago."
+            "aclaracion": "El enlace redirige a los cursos gratuitos unicamente, fuera de este filtro se encuentran los cursos de pago."
         },
         {
             "plataforma": "Khan Academy",
             "enlace": "https://es.khanacademy.org/",
-            "aclaracion":"Todos los cursos son gratuitos"
+            "aclaracion": "Todos los cursos son gratuitos"
         },
         {
             "plataforma": "Google Skillshop",
             "enlace": "https://skillshop.withgoogle.com/intl/es-419_ALL/",
-            "aclaracion":"Todos los cursos son gratuitos"
+            "aclaracion": "Todos los cursos son gratuitos"
         },
         {
             "plataforma": "Microsoft Learn",
             "enlace": "https://learn.microsoft.com/es-es/training/browse/",
-            "aclaracion":"Todos los cursos son gratuitos pero los exámenes de certificación oficial se deben abonar."
+            "aclaracion": "Todos los cursos son gratuitos pero los exámenes de certificación oficial se deben abonar."
         },
         {
             "plataforma": "IBM SkillBuild",
             "enlace": "https://skillsbuild.org/es/learning-catalog/university-catalog",
-            "aclaracion":"Todos los cursos son gratuitos"
+            "aclaracion": "Todos los cursos son gratuitos"
         },
         {
             "plataforma": "Meta Blueprint",
             "enlace": "https://trainingworkshops.facebookblueprint.com/student/catalog",
-            "aclaracion":"Todos los cursos son gratuitos pero los exámenes de certificación oficial se deben abonar."
+            "aclaracion": "Todos los cursos son gratuitos pero los exámenes de certificación oficial se deben abonar."
         },
         {
             "plataforma": "freeCodeCamp",
             "enlace": "https://www.freecodecamp.org/espanol/",
-            "aclaracion":"Todos los cursos son gratuitos"
+            "aclaracion": "Todos los cursos son gratuitos"
         },
         {
             "plataforma": "The Odin Project",
             "enlace": "https://www.theodinproject.com/",
-            "aclaracion":"Todos los cursos son gratuitos pero solo en inglés"
+            "aclaracion": "Todos los cursos son gratuitos pero solo en inglés"
         },
         {
             "plataforma": "Canva Desing School",
             "enlace": "https://www.canva.com/design-school/courses/",
-            "aclaracion":"Todos los cursos son gratuitos"
+            "aclaracion": "Todos los cursos son gratuitos"
         },
         {
             "plataforma": "CS50 Harvard",
             "enlace": "https://pll.harvard.edu/catalog?topics%5B702%5D=702&price%5B1%5D=1&max_price=&date%5B1%5D=1&available_anytime=1&start_date=&modality%5BBlended%5D=Blended&modality%5BOnline%5D=Online&modality%5BOnlineLive%5D=OnlineLive&keywords=&url=",
-            "aclaracion":"El enlace redirige a los cursos gratuitos unicamente, fuera de este filtro se encuentran los cursos de pago."
+            "aclaracion": "El enlace redirige a los cursos gratuitos unicamente, fuera de este filtro se encuentran los cursos de pago."
         },
         {
             "plataforma": "Google Career Certificates",
             "enlace": "https://grow.google/intl/es/courses-and-tools/?category=career&certificate=free-of-charge",
-            "aclaracion":"El enlace redirige a los cursos gratuitos unicamente, fuera de este filtro se encuentran los cursos de pago."
+            "aclaracion": "El enlace redirige a los cursos gratuitos unicamente, fuera de este filtro se encuentran los cursos de pago."
         },
         {
             "plataforma": "MIT OpenCourseWare",
             "enlace": "https://ocw.mit.edu/",
-            "aclaracion":"Todos los cursos son gratuitos, solo en Inglés"
+            "aclaracion": "Todos los cursos son gratuitos, solo en Inglés"
         },
         {
             "plataforma": "Stanford Online",
             "enlace": "https://online.stanford.edu/free-courses",
-            "aclaracion":"Todos los cursos son gratuitos, solo en Inglés"
+            "aclaracion": "Todos los cursos son gratuitos, solo en Inglés"
         },
         {
             "plataforma": "Academia Digitalers",
             "enlace": "https://academiadigitalers.personal.com.ar/",
-            "aclaracion":"Todos los cursos son gratuitos"
+            "aclaracion": "Todos los cursos son gratuitos"
         },
         {
             "plataforma": "Fundación YPF",
             "enlace": "https://lab.fundacionypf.org/tec",
-            "aclaracion":"Todos los cursos son gratuitos"
+            "aclaracion": "Todos los cursos son gratuitos"
         },
         {
             "plataforma": "Todo Code",
             "enlace": "https://todocodeacademy.com/cursos/",
-            "aclaracion":"Algunos cursos son gratuitos"
+            "aclaracion": "Algunos cursos son gratuitos"
         },
         {
             "plataforma": "Conectar Igualdad",
             "enlace": "https://formacion.conectarigualdad.edu.ar/cursos",
-            "aclaracion":"Todos los cursos son gratuitos"
+            "aclaracion": "Todos los cursos son gratuitos"
         },
         {
             "plataforma": "Empretec Argentina",
             "enlace": "https://www.empretec.org.ar/escuela",
-            "aclaracion":"Capacitaciones gratuitas orientadas a negocios"
+            "aclaracion": "Capacitaciones gratuitas orientadas a negocios"
         },
         {
             "plataforma": "Talento tech",
             "enlace": "https://talentotech.bue.edu.ar/home#ticmas",
-            "aclaracion":"Todos los cursos son gratuitos"
+            "aclaracion": "Todos los cursos autoasistidos son gratuitos"
+        }
+    ],
+    "cursos_presenciales_o_virtuales_sincronicos": [
+        {
+            "plataforma": "Nodo Tecnológico Catamarca",
+            "enlace": "https://nodo.cc.gob.ar/index.html",
+            "aclaracion": "Destinatarios: a nivel nacional"
+        },
+        {
+            "plataforma": "Talento tech",
+            "enlace": "https://talentotech.bue.edu.ar/home#ticmas",
+            "aclaracion": "Destinatarios: Para CABA y AMBA."
+        },
+        {
+            "plataforma": "Talento tech",
+            "enlace": "https://talentotech.bue.edu.ar/home#ticmas",
+            "aclaracion": "Destinatarios: Para CABA y AMBA."
+        },
+        {
+            "plataforma": "Programa Empujar",
+            "enlace": "https://fundacionempujar.org/",
+            "aclaracion": "Destinatarios: Para CABA y  Provincia de Buenos Aires: Avellaneda, Almirante Brown, Berazategui, Berisso, Ensenada, Escobar, Esteban Etcheverría, Florencio Varela, General Rodríguez, General San Martín, Hurlingham, Ituzaingó, José C. Paz, La Matanza, La Plata, Lanús, Lomas de Zamora, Malvinas Argentinas, Merlo, Moreno, Morón, Pilar, Quilmes, San Fernando, San Isidro, San Miguel, Tigre y Tres de Febrero."
+        },
+        {
+            "plataforma": "Agencia de habilidades para el futuro",
+            "enlace": "https://formacionesagencia.bue.edu.ar/buscar",
+            "aclaracion": "Destinatarios: Para CABA y AMBA"
+        },
+        {
+            "plataforma": "Semillero digital",
+            "enlace": "https://semillerodigital.org/que-hacemos/",
+            "aclaracion": "Destinatarios: a nivel nacional"
+        },
+        {
+            "plataforma": "Fundacion Forge",
+            "enlace": "https://fforge.org/",
+            "aclaracion": "Destinatarios: Depende del programa"
+        },
+        {
+            "plataforma": "Puerta 18",
+            "enlace": "https://www.puerta18.org.ar/",
+            "aclaracion": "Destinatarios: CABA, Zelaya 3118"
+        },
+        {
+            "plataforma": "Fundacion integrar",
+            "enlace": "https://fpintegrar.org/nuestras-becas/",
+            "aclaracion": "Destinatarios: Para CABA y AMBA"
+        },
+        {
+            "plataforma": "fundacion pescar",
+            "enlace": "https://www.pescar.org.ar/",
+            "aclaracion": "Destinatarios: Depende del programa"
+        },
+        {
+            "plataforma": "Junior Achievement",
+            "enlace": "https://junior.org.ar/",
+            "aclaracion": "Destinatarios: Depende del programa"
+        },
+        {
+            "plataforma": "Potrero Digital",
+            "enlace": "https://www.potrerodigital.org/",
+            "aclaracion": "Destinatarios: A nivel nacional pero la admisión quedará sujeta a los cupos disponibles asignados a tu zona de residencia."
+        },
+        {
+            "plataforma": "Trabajadores Informaticos",
+            "enlace": "https://informaticos.ar/",
+            "aclaracion": "Destinatarios: A nivel nacional y semipresencial en CABA"
         }
     ],
     "universidades_gratuitas": [
@@ -182,7 +249,7 @@
             "enlace": "https://ulp.edu.ar/paginas/oferta_educativa/tecnicaturas/ict_tuds.php",
             "provincia": "San Luis",
             "aclaracion": "Deben ser nacidos en la Provincia de San Luis o acreditar 2 o más años de residencia en la misma. Adicionalmente, deberán poseer domicilio actualizado en la provincia de San Luis."
-        }, 
+        },
         {
             "categoria": "Universidades en Region Pampeana",
             "nombre": "Arquitectura",
@@ -583,7 +650,6 @@
             "provincia": "Tierra del Fuego",
             "aclaracion": ""
         },
-
         {
             "categoria": "Universidades en Region Pampeana",
             "nombre": "Licenciatura en Producción y Gestión de Medios",
@@ -793,7 +859,7 @@
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/institutos/incalin/182/incalin/industrial",
             "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion":"Dictado en Instituto de Calidad Industrial"
+            "aclaracion": "Dictado en Instituto de Calidad Industrial"
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -801,7 +867,7 @@
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/institutos/danbeninson/186/dan-beninson/aplicaciones-nucleares",
             "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion":"Dictado en Instituto Dan Beninson"
+            "aclaracion": "Dictado en Instituto Dan Beninson"
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -809,7 +875,7 @@
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/eayp/455/artes/animacion-3d-efectos-visuales",
             "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion":"Dictado en Escuela de Arte y Patrimonio"
+            "aclaracion": "Dictado en Escuela de Arte y Patrimonio"
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -817,7 +883,7 @@
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ehys/180/3ia/ambiental",
             "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion":"Dictado en Escuela de Hábitat y Sostenibilidad"
+            "aclaracion": "Dictado en Escuela de Hábitat y Sostenibilidad"
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -825,7 +891,7 @@
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ehys/370/transporte/transporte",
             "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion":"Dictado en Escuela de Hábitat y Sostenibilidad"
+            "aclaracion": "Dictado en Escuela de Hábitat y Sostenibilidad"
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -833,7 +899,7 @@
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ehys/573/transporte/Gestion-Tecnologia-Ferroviaria",
             "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion":"Dictado en Escuela de Hábitat y Sostenibilidad"
+            "aclaracion": "Dictado en Escuela de Hábitat y Sostenibilidad"
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -841,7 +907,7 @@
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ehys/325/ia/arquitectura",
             "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion":"Dictado en Escuela de Hábitat y Sostenibilidad"
+            "aclaracion": "Dictado en Escuela de Hábitat y Sostenibilidad"
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -849,7 +915,7 @@
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/institutos/sabato/30/sabato/materiales",
             "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion":"Dictado en Instituto de Tecnología Prof. Jorge Sabato"
+            "aclaracion": "Dictado en Instituto de Tecnología Prof. Jorge Sabato"
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -857,7 +923,7 @@
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/institutos/danbeninson/368/danbeninson/nuclear",
             "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion":"Dictado en Instituto Dan Beninson"
+            "aclaracion": "Dictado en Instituto Dan Beninson"
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -865,7 +931,7 @@
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/institutos/incalin/367/incalin/alimentos",
             "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion":"Dictado en Instituto de Calidad Industrial"
+            "aclaracion": "Dictado en Instituto de Calidad Industrial"
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -1151,7 +1217,7 @@
             "universidad": "Universidad Nacional de Avellaneda",
             "enlace": "https://undav.edu.ar/index.php?idcateg=13",
             "provincia": "GBA Zona Sur"
-        }, 
+        },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "CCC Licenciatura en Diseño Industrial",
@@ -1166,7 +1232,7 @@
             "universidad": "Universidad Nacional de Avellaneda",
             "enlace": "https://undav.edu.ar/index.php?idcateg=64",
             "provincia": "GBA Zona Sur"
-        }, 
+        },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Materiales",
@@ -2498,7 +2564,6 @@
             "aclaracion": ""
         },
         {
-        
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Diseño Industrial",
             "universidad": "Universidad Provincial de Sudoeste",
@@ -2714,7 +2779,6 @@
             "provincia": "Noroeste de la provincia de Buenos Aires",
             "aclaracion": ""
         }
-        
     ],
     "centros_formacion_profesional": [
         {
@@ -4985,7 +5049,6 @@
             "correo": "cfl410.lomasdezamora@gmail.com",
             "director": "José Edgardo Esquina",
             "provincia": "GBA Zona Sur"
-            
         },
         {
             "localidad": "Lomas de Zamora",
