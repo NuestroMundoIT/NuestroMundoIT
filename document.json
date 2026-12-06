@@ -252,15 +252,7 @@
         },
         {
             "categoria": "Universidades en Region Pampeana",
-            "nombre": "Arquitectura",
-            "universidad": "Universidad Nacional de Córdoba",
-            "enlace": "https://faud.unc.edu.ar/carrera-de-arquitectura/",
-            "provincia": "Córdoba",
-            "aclaracion": ""
-        },
-        {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "Diseño Industrial",
+            "nombre": "Licenciatura en Diseño Industrial",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://faud.unc.edu.ar/carrera-de-diseno-industrial/",
             "provincia": "Córdoba",
@@ -268,7 +260,7 @@
         },
         {
             "categoria": "Universidades en Region Pampeana",
-            "nombre": "Tecnicatura Universitaria en Sistemas de Expresión de Diseño Insdustrial",
+            "nombre": "Tecnicatura Universitaria en Sistemas de Expresión de Diseño Industrial",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://faud.unc.edu.ar/tecnicatura-universitaria-en-sistemas-de-expresion-de-diseno-industrial/",
             "provincia": "Córdoba",
@@ -284,7 +276,7 @@
         },
         {
             "categoria": "Universidades en Region Pampeana",
-            "nombre": " Ing. Agronómica",
+            "nombre": " Ingeniería Agronómica",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://agro.unc.edu.ar/estudios/carreras-de-grado/#g-ing-agronomica",
             "provincia": "Córdoba",
@@ -292,7 +284,7 @@
         },
         {
             "categoria": "Universidades en Region Pampeana",
-            "nombre": "Ing. Zootecnista",
+            "nombre": "Ingeniería Zootecnista",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://agro.unc.edu.ar/estudios/carreras-de-grado/#g-ing-zootecnista",
             "provincia": "Córdoba",
@@ -300,7 +292,7 @@
         },
         {
             "categoria": "Universidades en Region Pampeana",
-            "nombre": "Lic. Agroalimentos",
+            "nombre": "Licenciatura en Agroalimentos",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://agro.unc.edu.ar/estudios/carreras-de-grado/#g-lic-agroalimentos",
             "provincia": "Córdoba",
@@ -799,13 +791,6 @@
         },
         {
             "categoria": "Universidades en Region Pampeana",
-            "nombre": "Tecnicatura en Diagnóstico por Imágenes",
-            "universidad": "Universidad Nacional de San Martin",
-            "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/15/ciencia/diagnostico-imagenes",
-            "provincia": "GBA Zona Norte y Noroeste"
-        },
-        {
-            "categoria": "Universidades en Region Pampeana",
             "nombre": "Tecnicatura en Programación Informática",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/107/ciencia/programacion-informatica",
@@ -850,13 +835,6 @@
             "categoria": "Universidades en Region Pampeana",
             "nombre": "Ingeniería Industrial",
             "universidad": "Universidad Nacional de San Martin",
-            "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/175/ciencia/ingenieria-industrial",
-            "provincia": "GBA Zona Norte y Noroeste"
-        },
-        {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "Ingeniería Industrial",
-            "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/institutos/incalin/182/incalin/industrial",
             "provincia": "GBA Zona Norte y Noroeste",
             "aclaracion": "Dictado en Instituto de Calidad Industrial"
@@ -895,17 +873,9 @@
         },
         {
             "categoria": "Universidades en Region Pampeana",
-            "nombre": "Gestión y Tecnología Ferroviaria",
+            "nombre": "Licenciatura en Gestión y Tecnología Ferroviaria",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ehys/573/transporte/Gestion-Tecnologia-Ferroviaria",
-            "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion": "Dictado en Escuela de Hábitat y Sostenibilidad"
-        },
-        {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "Arquitectura",
-            "universidad": "Universidad Nacional de San Martin",
-            "enlace": "https://www.unsam.edu.ar/escuelas/ehys/325/ia/arquitectura",
             "provincia": "GBA Zona Norte y Noroeste",
             "aclaracion": "Dictado en Escuela de Hábitat y Sostenibilidad"
         },
@@ -949,20 +919,6 @@
         },
         {
             "categoria": "Universidades en Region Pampeana",
-            "nombre": "Ingeniería en Transporte",
-            "universidad": "Universidad Nacional de San Martin",
-            "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/617/ciencia/transporte",
-            "provincia": "GBA Zona Norte y Noroeste"
-        },
-        {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "Licenciatura en Biotecnología",
-            "universidad": "Universidad Nacional de San Martin",
-            "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/58/ciencia/biotecnologia",
-            "provincia": "GBA Zona Norte y Noroeste"
-        },
-        {
-            "categoria": "Universidades en Region Pampeana",
             "nombre": "Licenciatura en Desarrollo de Software",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/775/ecyt/desarrollo-software",
@@ -981,14 +937,6 @@
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/13/ciencia/fisica-medica",
             "provincia": "GBA Zona Norte y Noroeste"
-        },
-        {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "Licenciatura en Diagnóstico por Imágenes (CCC)",
-            "universidad": "Universidad Nacional de San Martin",
-            "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/14/ciencia/diagno-imagenes2",
-            "provincia": "GBA Zona Norte y Noroeste",
-            "aclaracion": "Ciclo de complementación curricular: requiere una tecnicatura o carrera de pregrado afín."
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -1021,13 +969,6 @@
             "enlace": "https://www.unsam.edu.ar/escuelas/ebyn/254/ebyn/agrobiotecnologia",
             "provincia": "GBA Zona Norte y Noroeste",
             "aclaracion": "Dictado en Escuela de Bio y Nanotecnologías"
-        },
-        {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "Tecnicatura Universitaria en Programación (arancelada)",
-            "universidad": "UTN Facultad Regional Pacheco",
-            "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
-            "provincia": "GBA Zona Norte y Noroeste"
         },
         {
             "categoria": "Universidades en Region Pampeana",
@@ -1069,13 +1010,6 @@
             "nombre": "Tecnicatura Universitaria en Informática Aplicada a la Salud",
             "universidad": "Universidad Nacional de José C. Paz",
             "enlace": "https://unpaz.edu.ar/informaticaaplicada",
-            "provincia": "GBA Zona Norte y Noroeste"
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Licenciatura en Producción de Bioimágenes",
-            "universidad": "Universidad Nacional de José C. Paz",
-            "enlace": "https://unpaz.edu.ar/bioimagenes",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
@@ -1178,13 +1112,6 @@
         },
         {
             "categoria": "Universidades en Región Pampeana",
-            "nombre": "Licenciatura en Administración y Desarrollo de Negocios",
-            "universidad": "Universidad Nacional Raúl Scalabrini Ortiz",
-            "enlace": "https://www.unso.edu.ar/carreras",
-            "provincia": "GBA Zona Norte y Noroeste"
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Desarrollo de Videojuegos",
             "universidad": "Universidad Nacional Raúl Scalabrini Ortiz",
             "enlace": "https://www.unso.edu.ar/carreras",
@@ -1251,280 +1178,357 @@
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Analista en Tecnologías de la Información y la Comunicación",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://www.info.unlp.edu.ar/analista-en-tic/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Analista Programador Universitario",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://www.info.unlp.edu.ar/analista-programador-universitario/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ciencia de Datos en Organizaciones",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://www.econo.unlp.edu.ar/cdo",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Informática",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://www.info.unlp.edu.ar/carreras-de-grado-lic-en-informatica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Sistemas",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://www.info.unlp.edu.ar/licenciatura-en-sistemas/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Computación",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://ic.info.unlp.edu.ar/alcances-del-titulo-y-competencias-profesionales-de-ingenieria-en-computacion/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Aeroespacial",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://ing.unlp.edu.ar/grado/carreras/ingenieria-aeroespacial/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Agronómica",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://www.agro.unlp.edu.ar/ensenanza/carreras/ingenieria-agronomica/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería en Agrimensura",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://ing.unlp.edu.ar/grado/carreras/ingenieria-agrimensura/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Forestal",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://www.agro.unlp.edu.ar/ensenanza/carreras/ingenieria-forestal/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Hidráulica",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://ing.unlp.edu.ar/grado/carreras/ingenieria-hidraulica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Electromecánica",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://ing.unlp.edu.ar/grado/carreras/ingenieria-electromecanica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Electrónica",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://ing.unlp.edu.ar/grado/carreras/ingenieria-electronica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Energía Eléctrica",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://ing.unlp.edu.ar/grado/carreras/ingenieria-energia_electrica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Materiales",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://ing.unlp.edu.ar/grado/carreras/ingenieria-materiales/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Telecomunicaciones",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://ing.unlp.edu.ar/grado/carreras/ingenieria-telecomunicaciones/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Industrial",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://ing.unlp.edu.ar/grado/carreras/ingenieria-industrial/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Mecánica",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://ing.unlp.edu.ar/grado/carreras/ingenieria-mecanica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Química",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
-            "provincia": "GBA Zona Sur"
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Licenciatura en Biotecnología y Biología Molecular",
-            "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://ing.unlp.edu.ar/grado/carreras/ingenieria-quimica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Microbiología",
             "universidad": "Universidad Nacional de La Plata",
-            "enlace": "https://unlp.edu.ar/?s=&post_type=carrera&tipobuscadorcgyp=all&facultadbuscadorcgyp=all&duracionbuscadorcgyp=all&areadisciplinarbuscadorcgyp=all",
+            "enlace": "https://www.fcv.unlp.edu.ar/index.php/carrera-de-microbiologia/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
-            "nombre": "Arquitectura Naval",
+            "nombre": "Licenciatura en Artes Audiovisuales or. Dirección de Fotografía",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://fba.unlp.edu.ar/licenciatura-en-artes-audiovisuales/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Artes Audiovisuales or. Realización",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://fba.unlp.edu.ar/licenciatura-en-artes-audiovisuales/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Biotecnología y Biología Molecular",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://www.exactas.unlp.edu.ar/licenciatura_en_biotecnologia_y_biologia_molecular",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Ciencia y Tecnología de Alimentos",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://www.exactas.unlp.edu.ar/alimentos",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Diseño Multimedial",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://fba.unlp.edu.ar/licenciatura-en-diseno-multimedial/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Física Médica",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://www.exactas.unlp.edu.ar/licenciatura_en_fisica_medica",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Meteorología y Ciencias de la Atmósfera ",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://www.fcaglp.unlp.edu.ar/index.php/carreras-grado/meteorologia/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Química y Tecnología Ambiental",
+            "universidad": "Universidad Nacional de La Plata",
+            "enlace": "https://www.exactas.unlp.edu.ar/licenciatura_en_quimica_y_tecnologia_ambiental",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Naval",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "enlace": "https://www.unq.edu.ar/carrera/arquitectura-naval/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Alimentos",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "enlace": "https://www.unq.edu.ar/carrera/18-ingenieria-en-alimentos/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Automatización y Control Industrial",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "enlace": "https://www.unq.edu.ar/carrera/19-ingenieria-en-automatizacion-y-control-industrial/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Bioinformática",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
-            "provincia": "GBA Zona Sur"
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Licenciatura en Biotecnología",
-            "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "enlace": "https://www.unq.edu.ar/carrera/73-licenciatura-en-bioinformatica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Informática",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "enlace": "https://www.unq.edu.ar/carrera/58-licenciatura-en-informatica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Biotecnología",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "enlace": "https://www.unq.edu.ar/carrera/84-tecnicatura-universitaria-en-biotecnologia/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Programación Informática",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "enlace": "https://www.unq.edu.ar/carrera/32-tecnicatura-universitaria-en-programacion-informatica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Tecnología Ambiental y Petroquímica",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/?s=&post_type=carreras&titulo_carrera=all&modalidad_carrera=all&nivel_carrera=all&departamento_carrera=ciencia-y-tecnologia",
+            "enlace": "https://www.unq.edu.ar/carrera/77-tecnicatura-universitaria-en-tecnologia-ambiental-y-petroquimica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Artes Digitales",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/carreras/",
+            "enlace": "https://www.unq.edu.ar/carrera/81-licenciatura-en-artes-digitales/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Composición con Medios Electroacústicos",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/carreras/",
+            "enlace": "https://www.unq.edu.ar/carrera/25-licenciatura-en-composicion-con-medios-electroacusticos/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Música y Tecnología",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/carreras/",
+            "enlace": "https://www.unq.edu.ar/carrera/27-licenciatura-en-musica-y-tecnologia/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Producción Musical y Nuevas Tecnologías",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/carreras/",
+            "enlace": "https://www.unq.edu.ar/carrera/101-tecnicatura-universitaria-en-produccion-musical-y-nuevas-tecnologias/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Producción Digital",
             "universidad": "Universidad Nacional de Quilmes",
-            "enlace": "https://www.unq.edu.ar/carreras/",
+            "enlace": "https://www.unq.edu.ar/carrera/69-tecnicatura-universitaria-en-produccion-digital/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Informática",
             "universidad": "Universidad Nacional de Avellaneda",
-            "enlace": "https://undav.edu.ar/index.php",
+            "enlace": "https://undav.edu.ar/index.php?idcateg=64",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Materiales",
             "universidad": "Universidad Nacional de Avellaneda",
-            "enlace": "https://undav.edu.ar/index.php",
+            "enlace": "https://undav.edu.ar/index.php?idcateg=256",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
-            "nombre": "Licenciatura en Gerencia de Empresas",
+            "nombre": "Licenciatura en Artes Audiovisuales",
             "universidad": "Universidad Nacional de Avellaneda",
-            "enlace": "https://undav.edu.ar/index.php",
+            "enlace": "https://undav.edu.ar/index.php?idcateg=63",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Mantenimiento Industrial del Sector Automotriz",
             "universidad": "Universidad Nacional de Avellaneda",
-            "enlace": "https://undav.edu.ar/index.php",
+            "enlace": "https://undav.edu.ar/index.php?idcateg=304",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Seguridad e Higiene de la Industria Mecánico-Automotriz",
             "universidad": "Universidad Nacional de Avellaneda",
-            "enlace": "https://undav.edu.ar/index.php",
+            "enlace": "https://undav.edu.ar/index.php?idcateg=180",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Sistemas",
             "universidad": "Universidad Nacional de Lanús",
-            "enlace": "https://www.unla.edu.ar/departamentos/desarrollo-productivo-y-tecnologico",
+            "enlace": "https://www.unla.edu.ar/carreras/grado/licenciaturas/sistemas",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Audiovisión",
             "universidad": "Universidad Nacional de Lanús",
-            "enlace": "https://www.unla.edu.ar/departamentos/desarrollo-productivo-y-tecnologico",
+            "enlace": "https://www.unla.edu.ar/carreras/grado/licenciaturas/audiovision",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
-            "nombre": "Licenciatura en Diseño Industrial",
+            "nombre": "/ Licenciatura en Ciencia y Tecnología de los Alimentos",
             "universidad": "Universidad Nacional de Lanús",
-            "enlace": "https://www.unla.edu.ar/departamentos/desarrollo-productivo-y-tecnologico",
+            "enlace": "https://www.unla.edu.ar/carreras/grado/licenciaturas/ciencia-y-tecnologia-de-los-alimentos",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": " Ingeniería Ferroviaria",
+            "universidad": "Universidad Nacional de Lanús",
+            "enlace": "https://www.unla.edu.ar/carreras/grado/ingenierias/ferroviaria",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Tecnologías Ferroviarias",
             "universidad": "Universidad Nacional de Lanús",
-            "enlace": "https://www.unla.edu.ar/departamentos/desarrollo-productivo-y-tecnologico",
+            "enlace": "https://www.unla.edu.ar/carreras/grado/licenciaturas/tecnologias-ferroviarias",
             "provincia": "GBA Zona Sur"
         },
         {
@@ -1538,28 +1542,28 @@
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Industrial",
             "universidad": "Universidad Nacional de Lomas de Zamora",
-            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/grado",
+            "enlace": "https://drive.google.com/drive/folders/1NGqVEriKhCClEZ-KGI-TMoyXzmE0opsR?usp=drive_link",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Mecatrónica",
             "universidad": "Universidad Nacional de Lomas de Zamora",
-            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/grado",
+            "enlace": "https://drive.google.com/drive/folders/18fZHaj8bcbHEew_6nekP9z7XSlPzdSOi?usp=drive_link",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Ferroviaria",
             "universidad": "Universidad Nacional de Lomas de Zamora",
-            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/grado",
+            "enlace": "https://drive.google.com/drive/folders/1_CEqjOIeZg4UV0J6WiEKSiZDcUu6FbeE?usp=drive_link",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Mecánica",
             "universidad": "Universidad Nacional de Lomas de Zamora",
-            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/grado",
+            "enlace": "https://drive.google.com/drive/folders/1tJFaMc2kLM9SRnmrpeDasDl9AIX9KTzl?usp=drive_link",
             "provincia": "GBA Zona Sur"
         },
         {
@@ -1567,55 +1571,65 @@
             "nombre": "Tecnicatura en Programación de Computadores",
             "universidad": "Universidad Nacional de Lomas de Zamora",
             "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/pre-grado",
-            "provincia": "GBA Zona Sur"
+            "provincia": "GBA Zona Sur",
+            "aclaracion": "Dictado en las sedes de Avellaneda | CABA"
         },
         {
             "categoria": "Universidades en Región Pampeana",
-            "nombre": "Tecnicatura en Implementación y Gestión Informática",
+            "nombre": "CCC Licenciatura en Gestión de la Información",
             "universidad": "Universidad Nacional de Lomas de Zamora",
-            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/pre-grado",
-            "provincia": "GBA Zona Sur"
+            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/grado/licenciatura-en-gestion-de-la-informacion.pdf",
+            "provincia": "GBA Zona Sur",
+            "aclaracion": "Dictado en la sede de CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "CCC Licenciatura en Gestión de Sistemas de Automatización y Robótica",
+            "universidad": "Universidad Nacional de Lomas de Zamora",
+            "enlace": "https://ingenieria.unlz.edu.ar/oferta-academica/grado/licenciatura-en-gestion-de-sistemas-de-automacion-y-robotica.pdf",
+            "provincia": "GBA Zona Sur",
+            "aclaracion": "Dictado en la sede de CABA"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Informática",
             "universidad": "Universidad Nacional Arturo Jauretche",
-            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/ingenieria-informatica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Bioingeniería",
             "universidad": "Universidad Nacional Arturo Jauretche",
-            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/bioingenieria/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Electromecánica",
             "universidad": "Universidad Nacional Arturo Jauretche",
-            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/ingenieria-electromecanica/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Petróleo",
             "universidad": "Universidad Nacional Arturo Jauretche",
-            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/ingenieria-en-petroleo/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Industrial",
             "universidad": "Universidad Nacional Arturo Jauretche",
-            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/ingenieria-industrial/",
             "provincia": "GBA Zona Sur"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Transporte",
             "universidad": "Universidad Nacional Arturo Jauretche",
-            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/#1719324761066-91525d4b-47c0",
+            "enlace": "https://www.unaj.edu.ar/carreras/ingenieria-y-agronomia/ingenieria-en-transporte/",
             "provincia": "GBA Zona Sur"
         },
         {
@@ -1707,6 +1721,34 @@
             "nombre": "Licenciatura en Ciencia de Datos",
             "universidad": "Universidad Nacional Guillermo Brown",
             "enlace": "https://www.unab.edu.ar/lic-ciencia-datos/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Programación",
+            "universidad": "Universidad Nacional Guillermo Brown",
+            "enlace": "https://www.unab.edu.ar/programacion/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Comunicación Digital",
+            "universidad": "Universidad Nacional Guillermo Brown",
+            "enlace": "https://www.unab.edu.ar/tec-comunicacion-digital/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Automatización y Control",
+            "universidad": "Universidad Nacional Guillermo Brown",
+            "enlace": "https://www.unab.edu.ar/automatizacion/",
+            "provincia": "GBA Zona Sur"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Diseño y Desarrollo de Productos",
+            "universidad": "Universidad Nacional Guillermo Brown",
+            "enlace": "https://www.unab.edu.ar/tec-desarrollo-producto/",
             "provincia": "GBA Zona Sur"
         },
         {
@@ -1813,7 +1855,7 @@
             "universidad": "Universidad Nacional de La Matanza",
             "enlace": "https://www.unlam.edu.ar/academicas/ingenieria-en-informatica/",
             "provincia": "GBA Zona Oeste",
-            "aclaracion": "La página con las carreras no funciona bien siempre"
+            "aclaracion": "La página con las carreras no siempre funciona bien "
         },
         {
             "categoria": "Universidades en Región Pampeana",
@@ -1950,16 +1992,16 @@
         },
         {
             "categoria": "Universidades en Región Pampeana",
-            "nombre": "Licenciatura en Biotecnología",
+            "nombre": "Licenciatura en Gestión Ambiental",
             "universidad": "Universidad Nacional de Moreno",
-            "enlace": "https://www.unm.edu.ar/?oferta-academica=licenciatura-en-biotecnologia-3",
+            "enlace": "https://www.unm.edu.ar/?oferta-academica=licenciatura-en-gestion-ambiental-3",
             "provincia": "GBA Zona Oeste"
         },
         {
             "categoria": "Universidades en Región Pampeana",
-            "nombre": "Diseño Multimedial",
+            "nombre": "Licenciatura en Biotecnología",
             "universidad": "Universidad Nacional de Moreno",
-            "enlace": "https://www.unm.edu.ar/?oferta-academica=diseno-multimedial",
+            "enlace": "https://www.unm.edu.ar/?oferta-academica=licenciatura-en-biotecnologia-3",
             "provincia": "GBA Zona Oeste"
         },
         {
@@ -1971,9 +2013,65 @@
         },
         {
             "categoria": "Universidades en Región Pampeana",
+            "nombre": "Diseño Multimedial",
+            "universidad": "Universidad Nacional de Moreno",
+            "enlace": "https://www.unm.edu.ar/?oferta-academica=diseno-multimedial",
+            "provincia": "GBA Zona Oeste"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Diseño en Comunicación Visual",
+            "universidad": "Universidad Nacional de Moreno",
+            "enlace": "https://www.unm.edu.ar/?oferta-academica=diseno-en-comunicacion-visual",
+            "provincia": "GBA Zona Oeste"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Producción Audiovisual",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "https://untref.edu.ar/carrera/licenciatura-en-produccion-audiovisual",
+            "provincia": "GBA Zona Oeste"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Artes Electrónicas",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "https://untref.edu.ar/carrera/artes-electronicas",
+            "provincia": "GBA Zona Oeste"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Sistemas de Información Geográfica",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "https://untref.edu.ar/carrera/sistemas-de-informacion-geografica",
+            "provincia": "GBA Zona Oeste"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Estadística y Ciencias de Datos",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "https://untref.edu.ar/carrera/estadistica",
+            "provincia": "GBA Zona Oeste"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería de Sonido",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "https://untref.edu.ar/carrera/ingenieria-de-sonido",
+            "provincia": "GBA Zona Oeste"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Computación",
             "universidad": "Universidad Nacional de Tres de Febrero",
             "enlace": "https://untref.edu.ar/carrera/ingenieria-en-computacion",
+            "provincia": "GBA Zona Oeste"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Ambiental",
+            "universidad": "Universidad Nacional de Tres de Febrero",
+            "enlace": "https://untref.edu.ar/carrera/ingenieria-ambiental",
             "provincia": "GBA Zona Oeste"
         },
         {
@@ -1988,41 +2086,6 @@
             "nombre": "Técnico Universitario en Desarrollo de Software",
             "universidad": "Universidad Nacional de Tres de Febrero",
             "enlace": "https://www.untref.edu.ar/carrera/ingenieria-en-computacion",
-            "provincia": "GBA Zona Oeste"
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Ingeniería de Sonido",
-            "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "https://untref.edu.ar/carrera/ingenieria-de-sonido",
-            "provincia": "GBA Zona Oeste"
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Ingeniería Ambiental",
-            "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "https://untref.edu.ar/carrera/ingenieria-ambiental",
-            "provincia": "GBA Zona Oeste"
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Licenciatura en Sistemas de Información Geográfica",
-            "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "https://untref.edu.ar/carrera/sistemas-de-informacion-geografica",
-            "provincia": "GBA Zona Oeste"
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Licenciatura en Estadística y Ciencia de Datos",
-            "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "https://untref.edu.ar/carrera/estadistica",
-            "provincia": "GBA Zona Oeste"
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Licenciatura en Artes Electrónicas",
-            "universidad": "Universidad Nacional de Tres de Febrero",
-            "enlace": "https://untref.edu.ar/carrera/artes-electronicas",
             "provincia": "GBA Zona Oeste"
         },
         {
@@ -2089,143 +2152,206 @@
             "provincia": "GBA Zona Oeste"
         },
         {
-            "categoria": "Universidades en CABA",
-            "nombre": "Bioingeniería",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Agronomía",
             "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://www.fi.uba.ar/grado/carreras/bioingenieria",
+            "enlace": "https://www.agro.uba.ar/carreras/agronomia",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
-            "nombre": "Ingeniería en Energía Eléctrica",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Gestión de Agroalimentos",
             "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-electricista",
+            "enlace": "https://www.agro.uba.ar/carreras/agroalimentos",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
-            "nombre": "Ingeniería Electrónica",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Diseño de Imagen y Sonido",
             "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-electronica",
+            "enlace": "https://www.fadu.uba.ar/diseno-de-imagen-y-sonido",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
-            "nombre": "Ingeniería Naval",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Diseño Gráfico",
             "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-naval",
+            "enlace": "https://www.fadu.uba.ar/diseno-grafico",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
-            "nombre": "Ingeniería en Petróleo",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Diseño Industrial",
             "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-petroleo",
+            "enlace": "https://www.fadu.uba.ar/nuevo-plan-de-estudios-de-diseno-industrial",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
-            "nombre": "Ingeniería Industrial",
-            "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-industrial",
-            "provincia": "CABA"
-        },
-        {
-            "categoria": "Universidades en CABA",
-            "nombre": "Ingeniería en Alimentos",
-            "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-alimentos",
-            "provincia": "CABA"
-        },
-        {
-            "categoria": "Universidades en CABA",
-            "nombre": "Ingeniería Civil",
-            "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-civil",
-            "provincia": "CABA"
-        },
-        {
-            "categoria": "Universidades en CABA",
-            "nombre": "Ingeniería Mecánica",
-            "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-mecanica",
-            "provincia": "CABA"
-        },
-        {
-            "categoria": "Universidades en CABA",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Sistemas de Información de las Organizaciones",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.economicas.uba.ar/alumnos/sistemas",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Gestión y Análisis de Datos en Organizaciones",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://share.google/X6S8mceJ7DkCRT0Tr",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
-            "nombre": "Licenciatura en Análisis de Sistemas",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Ciencias Biológicas",
             "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://www.fi.uba.ar/grado/carreras/lic-en-analisis-de-sistemas",
+            "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencias-biologicas",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
-            "nombre": "Ingeniería en Informática",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Ciencias de Datos",
             "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-informatica",
+            "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencias-de-datos/",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
-            "nombre": "Profesorado Universitario para la Educación Secundaria en Matemática y Computación",
-            "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-para-la-educacion-secundaria-en-matematica-y-computacion/",
-            "provincia": "CABA"
-        },
-        {
-            "categoria": "Universidades en CABA",
-            "nombre": "Profesorado Universitario para la Educación Secundaria en Computación y Física",
-            "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-para-la-educacion-secundaria-en-computacion-y-fisica/",
-            "provincia": "CABA"
-        },
-        {
-            "categoria": "Universidades en CABA",
-            "nombre": "Profesorado Universitario en Computación",
-            "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-en-computacion/",
-            "provincia": "CABA"
-        },
-        {
-            "categoria": "Universidades en CABA",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Ciencias de la Computación",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencias-de-la-computacion",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Ciencia y Tecnología de Alimentos",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencia-y-tecnologia-de-alimentos",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
-            "nombre": "Licenciatura en Ciencia de Datos",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Profesorado Universitario en Computación",
             "universidad": "Universidad de Buenos Aires",
-            "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencias-de-datos",
+            "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-en-computacion/",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en CABA",
-            "nombre": "Ingeniería en Sistemas de Información",
-            "universidad": "UTN Facultad Regional Buenos Aires",
-            "enlace": "https://frba.utn.edu.ar/ingreso/ingenieria-en-sistemas-de-informacion/",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Profesorado Universitario para la Educación Secundaria en Computación y Física",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-para-la-educacion-secundaria-en-computacion-y-fisica/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Profesorado Universitario para la Educación Secundaria en Matemática y Computación",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-para-la-educacion-secundaria-en-matematica-y-computacion/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Biotecnología",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.ffyb.uba.ar/licenciatura-en-biotecnologia/",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Bioquímica",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.ffyb.uba.ar/?page_id=5693",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Civil",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-civil",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería en Alimentos",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-alimentos",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería en Energía Eléctrica",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-electricista",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-electronica",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería en Agrimensura",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-agrimensura",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería en Informática",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-informatica",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería en Petróleo",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-petroleo",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-industrial",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-mecanica",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Naval",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-naval",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Química",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-quimica",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Análisis de Sistemas",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/licenciatura-en-analisis-de-sistemas",
+            "provincia": "CABA"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Bioingeniería",
+            "universidad": "Universidad de Buenos Aires",
+            "enlace": "https://www.fi.uba.ar/grado/carreras/bioingenieria",
             "provincia": "CABA"
         },
         {
@@ -2305,13 +2431,6 @@
             "nombre": "Tecnicatura Universitaria en Ciencia de Datos",
             "universidad": "Universidad Nacional de Mar del Plata ",
             "enlace": "https://exactas.mdp.edu.ar/estudiantes/tecnicatura-universitaria-en-ciencia-de-datos/",
-            "provincia": "Sudeste de la provincia de Buenos Aires"
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Tecnicatura Universitaria en Protección de Datos (TUPD)",
-            "universidad": "Universidad Nacional de Mar del Plata ",
-            "enlace": "https://derecho.mdp.edu.ar/index.php/2026/06/20/preinscripcion-a-tecnicatura-universitaria-en-proteccion-de-datos/",
             "provincia": "Sudeste de la provincia de Buenos Aires"
         },
         {
@@ -2440,14 +2559,6 @@
             "nombre": "Tecnicatura Universitaria en Electromedicina",
             "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
             "enlace": "https://www.unicen.edu.ar/carreras-grado/tecnicatura-universitaria-en-electromedicina/",
-            "provincia": "Sudeste de la provincia de Buenos Aires",
-            "aclaracion": "Olavarria"
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Tecnicatura Universitaria en Tecnología de los Alimentos",
-            "universidad": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
-            "enlace": "https://www.unicen.edu.ar/carreras-grado/tecnicatura-universitaria-en-tecnologia-de-los-alimentos-3/",
             "provincia": "Sudeste de la provincia de Buenos Aires",
             "aclaracion": "Olavarria"
         },
@@ -2589,14 +2700,6 @@
         },
         {
             "categoria": "Universidades en Región Pampeana",
-            "nombre": "Tecnicatura Universitaria en Desarrollo de Aplicaciones Web",
-            "universidad": "Universidad Provincial de Sudoeste",
-            "enlace": "https://www.upso.edu.ar/tecnicatura-universitaria-en-desarrollo-de-aplicaciones-web/",
-            "provincia": "Sudoeste de la provincia de Buenos Aires",
-            "aclaracion": ""
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Diseño Gráfico y Emprendimientos Visuales",
             "universidad": "Universidad Provincial de Sudoeste",
             "enlace": "https://www.upso.edu.ar/tecnicatura-universitaria-en-diseno-grafico-y-emprendimientos-visuales/",
@@ -2621,41 +2724,9 @@
         },
         {
             "categoria": "Universidades en Región Pampeana",
-            "nombre": "Tecnicatura Universitaria en Manejo y Comercialización de Granos",
-            "universidad": "Universidad Provincial de Sudoeste",
-            "enlace": "https://www.upso.edu.ar/tecnicatura-universitaria-en-manejo-y-comercializacion-de-granos/",
-            "provincia": "Sudoeste de la provincia de Buenos Aires",
-            "aclaracion": ""
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Marketing Digital y Comercio Electrónico",
             "universidad": "Universidad Provincial de Sudoeste",
             "enlace": "https://www.upso.edu.ar/tecnicatura-universitaria-en-marketing-digital-y-comercio-electronico/",
-            "provincia": "Sudoeste de la provincia de Buenos Aires",
-            "aclaracion": ""
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Tecnicatura Universitaria en Producción Agropecuaria Sostenible",
-            "universidad": "Universidad Provincial de Sudoeste",
-            "enlace": "https://www.upso.edu.ar/tecnicatura-universitaria-en-produccion-agropecuaria-sostenible/",
-            "provincia": "Sudoeste de la provincia de Buenos Aires",
-            "aclaracion": ""
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Tecnicatura Universitaria en Tecnologías de Programación",
-            "universidad": "Universidad Provincial de Sudoeste",
-            "enlace": "https://www.upso.edu.ar/tecnicatura-universitaria-en-tecnologias-de-programacion-3/",
-            "provincia": "Sudoeste de la provincia de Buenos Aires",
-            "aclaracion": ""
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Tecnicatura Universitaria en Tecnologías de Programación",
-            "universidad": "Universidad Provincial de Sudoeste",
-            "enlace": "https://www.upso.edu.ar/tecnicatura-universitaria-en-tecnologias-web-y-aplicaciones-interactivas/",
             "provincia": "Sudoeste de la provincia de Buenos Aires",
             "aclaracion": ""
         },
@@ -2678,14 +2749,6 @@
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Zootecnista",
-            "universidad": "Universidad Nacional de San Antonio de Areco",
-            "enlace": "https://www.unsada.edu.ar/academico/oferta-academica",
-            "provincia": "Norte de la provincia de Buenos Aires",
-            "aclaracion": ""
-        },
-        {
-            "categoria": "Universidades en Región Pampeana",
-            "nombre": "Tecnicatura Universitaria en Producción Agropecuaria",
             "universidad": "Universidad Nacional de San Antonio de Areco",
             "enlace": "https://www.unsada.edu.ar/academico/oferta-academica",
             "provincia": "Norte de la provincia de Buenos Aires",
