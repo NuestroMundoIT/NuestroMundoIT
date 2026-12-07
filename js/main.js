@@ -482,14 +482,22 @@ function construirGrupoUniversidades(unis) {
 // 7) CENTROS DE FORMACIÓN PROFESIONAL (CFP) Y LABORAL (CFL)
 // =====================================================================
 
-// Saca la localidad de un centro (campo "localidad" o dentro de la descripción).
-function extraerLocalidad(centro) {
-    if (centro.localidad) return centro.localidad;
+// Saca el distrito de un centro (campo "localidad" o dentro de la descripción).
+function extraerDistrito(centro) {
     const desc = centro.descripcion || "";
-    const loc = desc.match(/Localidad:\s*([^.]+)\./);
-    if (loc) return loc[1].trim();
-    const dis = desc.match(/Distrito:\s*([^.]+)\./);
-    return dis ? dis[1].trim() : "Sin localidad";
+    const dis = desc.match(/Distrito:\s*(.+?)\.(?:\s|$)/i);
+    if (dis) return dis[1].trim();
+    if (centro.distrito) return centro.distrito.trim();
+    if (centro.localidad) return centro.localidad.trim();
+    const loc = desc.match(/Localidad:\s*(.+?)\.(?:\s|$)/i);
+    return loc ? loc[1].trim() : "Sin distrito";
+}
+
+function extraerLocalidadPuntual(centro) {
+    if (centro.localidad) return centro.localidad.trim();
+    const desc = centro.descripcion || "";
+    const loc = desc.match(/Localidad:\s*(.+?)\.(?:\s|$)/i);
+    return loc ? loc[1].trim() : "";
 }
 
 // Zona de un centro, a partir del campo "provincia" del JSON. Si está vacío
@@ -528,6 +536,12 @@ function crearDetalle(texto, correo = false) {
 function crearItemCentro(centro) {
     const li = document.createElement("li");
     li.append(centro.nombre_completo || centro.nombre || "");
+
+    const distrito = extraerDistrito(centro);
+    const localidad = extraerLocalidadPuntual(centro);
+    if (localidad && normalizar(localidad) !== normalizar(distrito)) {
+        li.append(crearDetalle("Localidad: " + localidad));
+    }
 
     if (tieneDato(centro.domicilio)) li.append(crearDetalle(centro.domicilio));
     if (tieneDato(centro.telefono)) li.append(crearDetalle("Tel: " + centro.telefono));
@@ -593,14 +607,14 @@ function construirArbol(universidades, cfp, cfl) {
         }
     });
 
-    // Centros: CFP primero y después CFL. Si el centro tiene "categoria" en
+   // Centros: CFP primero y después CFL. Si el centro tiene "categoria" en
     // el JSON, va a esa región; si no, cae en la Pampeana.
     [...cfp, ...cfl].forEach((centro) => {
         const region = centro.categoria
             ? obtenerRegion(centro.categoria)
             : REGION_DE_LOS_CENTROS;
         const zona = obtenerZona(region, obtenerZonaDeCentro(centro));
-        const centros = obtenerGrupo(zona.localidades, extraerLocalidad(centro), () => []);
+        const centros = obtenerGrupo(zona.localidades, extraerDistrito(centro), () => []);
         centros.push(centro);
     });
 

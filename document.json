@@ -145,7 +145,7 @@
         {
             "plataforma": "Programa Empujar",
             "enlace": "https://fundacionempujar.org/",
-            "aclaracion": "Destinatarios: Para CABA y  Provincia de Buenos Aires: Avellaneda, Almirante Brown, Berazategui, Berisso, Ensenada, Escobar, Esteban Etcheverría, Florencio Varela, General Rodríguez, General San Martín, Hurlingham, Ituzaingó, José C. Paz, La Matanza, La Plata, Lanús, Lomas de Zamora, Malvinas Argentinas, Merlo, Moreno, Morón, Pilar, Quilmes, San Fernando, San Isidro, San Miguel, Tigre y Tres de Febrero."
+            "aclaracion": "Destinatarios: Para CABA y  Provincia de Buenos Aires: Avellaneda, Almirante Brown, Berazategui, Berisso, Ensenada, Escobar, Esteban Etcheverría, Florencio Varela, General Rodríguez, General San Martín, Hurlingham, Ituzaingó, José C Paz. Paz, La Matanza, La Plata, Lanús, Lomas de Zamora, Malvinas Argentinas, Merlo, Moreno, Morón, Pilar, Quilmes, San Fernando, San Isidro, San Miguel, Tigre y Tres de Febrero."
         },
         {
             "plataforma": "Agencia de habilidades para el futuro",
@@ -3199,9 +3199,9 @@
             "provincia": "GBA Zona Oeste"
         },
         {
-            "nombre": "C.F.P. N° 401 - José C. Paz",
+            "nombre": "C.F.P. N° 401 - José C Paz",
             "enlace": "",
-            "descripcion": "Distrito: José C. Paz. Localidad: José C. Paz.",
+            "descripcion": "Distrito: José C Paz. Localidad: José C Paz.",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
@@ -4476,9 +4476,9 @@
             "provincia": "GBA Zona Oeste"
         },
         {
-            "localidad": "Jose C. Paz",
+            "localidad": "José C Paz",
             "centro": "402",
-            "nombre_completo": "CFL 402 - Jose C. Paz",
+            "nombre_completo": "CFL 402 - José C Paz",
             "conveniante": "Municipalidad",
             "domicilio": "Leandro N. Alem N° 4593",
             "telefono": "(02320) 66 5082",
