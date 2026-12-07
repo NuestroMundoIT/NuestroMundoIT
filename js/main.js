@@ -161,10 +161,10 @@ function crearGrupoTarjetas() {
 }
 
 // =====================================================================
-// 5) REGIONES Y ZONAS
+// 5) RegiónES Y ZONAS
 // =====================================================================
 
-const REGIONES = [
+const RegiónES = [
     { clave: "pampeana", titulo: "Región Pampeana" },
     { clave: "cuyo", titulo: "Región de Cuyo" },
     { clave: "patagonic", titulo: "Región Patagónica" },
@@ -173,26 +173,26 @@ const REGIONES = [
 
 // Región donde caen los centros que NO tienen campo "categoria" en el JSON.
 // Hoy todos los centros son de Buenos Aires, así que van a la Pampeana.
-const REGION_DE_LOS_CENTROS = REGIONES[0].titulo;
+const Región_DE_LOS_CENTROS = RegiónES[0].titulo;
 
 // Zona donde caen los centros sin zona válida en el campo "provincia".
 const ZONA_SIN_ASIGNAR = "Sin zona asignada";
 
 // Convierte la categoría de una universidad (o centro) en el título de región.
-function obtenerRegion(categoria) {
+function obtenerRegión(categoria) {
     const norm = normalizar(categoria);
     if (norm.includes("100% virtuales") || norm.includes("virtuales y gratuitas")) {
         return "Carreras 100% virtuales y gratuitas";
     }
-    const conocida = REGIONES.find((r) => norm.includes(r.clave));
+    const conocida = RegiónES.find((r) => norm.includes(r.clave));
     if (conocida) return conocida.titulo;
     return String(categoria || "").replace(/^Universidades en\s+/i, "").trim() || "Otras";
 }
 
 // Posición de una región en el orden de la página.
-function ordenRegion(titulo) {
+function ordenRegión(titulo) {
     if (normalizar(titulo).includes("virtuales")) return -1;
-    const i = REGIONES.findIndex((r) => r.titulo === titulo);
+    const i = RegiónES.findIndex((r) => r.titulo === titulo);
     return i === -1 ? 99 : i;
 }
 
@@ -202,7 +202,7 @@ function ordenRegion(titulo) {
 
 // Valores elegidos en los filtros. "" = todos. Región y zona guardan la
 // clave normalizada (la misma que usan los Map del árbol).
-let filtroRegion = "";
+let filtroRegión = "";
 let filtroZona = "";
 let filtroGrado = "";
 let barraFiltro = null;
@@ -218,7 +218,7 @@ function guardarEstado() {
     try {
         sessionStorage.setItem(CLAVE_ESTADO, JSON.stringify({
             categoria: categoriaActual,
-            region: filtroRegion,
+            Región: filtroRegión,
             zona: filtroZona,
             grado: filtroGrado,
             scroll: window.scrollY
@@ -259,7 +259,7 @@ function obtenerGrado(nombre) {
 }
 
 // Acorta el título de una región para que entre bien en un chip.
-function textoChipRegion(titulo) {
+function textoChipRegión(titulo) {
     if (normalizar(titulo).includes("virtuales")) return "100% virtuales";
     return titulo.replace(/^Región\s+(del?\s+)?/i, "");
 }
@@ -312,7 +312,7 @@ function pintarChips(fila, opciones, valorActual, alElegir) {
 // oculta: solo se muestra en la categoría de universidades.
 function crearBarraFiltro() {
     const barra = document.createElement("div");
-    barra.className = "filtro-regiones";
+    barra.className = "filtro-Regiónes";
     barra.hidden = true;
 
     const resumen = document.createElement("p");
@@ -321,7 +321,7 @@ function crearBarraFiltro() {
     resumen.setAttribute("aria-live", "polite");
 
     barra.append(
-        crearFila("Región", "filaRegion"),
+        crearFila("Región", "filaRegión"),
         crearFila("Provincia / zona", "filaZona"),
         crearFila("Grado", "filaGrado"),
         resumen
@@ -330,28 +330,28 @@ function crearBarraFiltro() {
 }
 
 // Llena los chips con lo que realmente hay en los datos.
-function llenarFiltro(regiones) {
-    const filaRegion = barraFiltro.querySelector("#filaRegion");
+function llenarFiltro(Regiónes) {
+    const filaRegión = barraFiltro.querySelector("#filaRegión");
     const filaZona = barraFiltro.querySelector("#filaZona");
     const filaGrado = barraFiltro.querySelector("#filaGrado");
 
     // Región
-    const opcionesRegion = [{ valor: "", texto: "Todo el país" }].concat(
-        [...regiones.entries()]
-            .sort((a, b) => ordenRegion(a[1].titulo) - ordenRegion(b[1].titulo))
-            .map(([clave, { titulo }]) => ({ valor: clave, texto: textoChipRegion(titulo) }))
+    const opcionesRegión = [{ valor: "", texto: "Todo el país" }].concat(
+        [...Regiónes.entries()]
+            .sort((a, b) => ordenRegión(a[1].titulo) - ordenRegión(b[1].titulo))
+            .map(([clave, { titulo }]) => ({ valor: clave, texto: textoChipRegión(titulo) }))
     );
-    pintarChips(filaRegion, opcionesRegion, filtroRegion, (valor) => {
-        filtroRegion = valor;
+    pintarChips(filaRegión, opcionesRegión, filtroRegión, (valor) => {
+        filtroRegión = valor;
         filtroZona = ""; // al cambiar de región, se reinicia la provincia/zona
         mostrarCategoria(CLAVE_UNIVERSIDADES);
     });
 
     // Provincia / zona: solo aparece si hay una región elegida con zonas
-    const region = regiones.get(filtroRegion);
+    const Región = Regiónes.get(filtroRegión);
     const opcionesZona = [{ valor: "", texto: "Todas" }];
-    if (region) {
-        [...region.contenido.entries()]
+    if (Región) {
+        [...Región.contenido.entries()]
             .filter(([, { titulo }]) => titulo) // salta las zonas sin nombre
             .sort((a, b) => a[1].titulo.localeCompare(b[1].titulo, "es"))
             .forEach(([clave, { titulo }]) => opcionesZona.push({ valor: clave, texto: titulo }));
@@ -579,10 +579,10 @@ function construirGrupoCentros(localidades) {
 // Junta universidades y centros en un solo árbol:
 //   región -> zona -> { universidades, centros por localidad }
 function construirArbol(universidades, cfp, cfl) {
-    const regiones = new Map();
+    const Regiónes = new Map();
 
-    const obtenerZona = (region, zona) => {
-        const zonas = obtenerGrupo(regiones, region, () => new Map());
+    const obtenerZona = (Región, zona) => {
+        const zonas = obtenerGrupo(Regiónes, Región, () => new Map());
         return obtenerGrupo(zonas, zona, () => ({
             unis: new Map(),
             localidades: new Map()
@@ -591,34 +591,41 @@ function construirArbol(universidades, cfp, cfl) {
 
     // Universidades: cada fila del JSON es una carrera.
     universidades.filter((item) => item.universidad).forEach((item) => {
-        const region = obtenerRegion(item.categoria);
-        const esVirtual = normalizar(region).includes("virtuales");
+        const Región = obtenerRegión(item.categoria);
+        const esVirtual = normalizar(Región).includes("virtuales");
         const zonaNombre = esVirtual ? "" : item.provincia;
-        const zona = obtenerZona(region, zonaNombre);
+        const zona = obtenerZona(Región, zonaNombre);
         const carreras = obtenerGrupo(zona.unis, item.universidad, () => []);
 
         const nombre = (item.nombre || "").trim();
-        if (nombre && !carreras.some((c) => normalizar(c.nombre) === normalizar(nombre))) {
+        const aclaracion = (item.aclaracion || "").trim();
+        const esDuplicada = carreras.some(
+            (c) =>
+                normalizar(c.nombre) === normalizar(nombre) &&
+                normalizar(c.aclaracion) === normalizar(aclaracion)
+        );
+
+        if (nombre && !esDuplicada) {
             carreras.push({
                 nombre,
                 enlace: item.enlace,
-                aclaracion: item.aclaracion || ""
+                aclaracion
             });
         }
     });
 
-   // Centros: CFP primero y después CFL. Si el centro tiene "categoria" en
+    // Centros: CFP primero y después CFL. Si el centro tiene "categoria" en
     // el JSON, va a esa región; si no, cae en la Pampeana.
     [...cfp, ...cfl].forEach((centro) => {
-        const region = centro.categoria
-            ? obtenerRegion(centro.categoria)
-            : REGION_DE_LOS_CENTROS;
-        const zona = obtenerZona(region, obtenerZonaDeCentro(centro));
+        const Región = centro.categoria
+            ? obtenerRegión(centro.categoria)
+            : Región_DE_LOS_CENTROS;
+        const zona = obtenerZona(Región, obtenerZonaDeCentro(centro));
         const centros = obtenerGrupo(zona.localidades, extraerDistrito(centro), () => []);
         centros.push(centro);
     });
 
-    return regiones;
+    return Regiónes;
 }
 
 // Si hay un grado elegido, deja solo las carreras de ese grado y saca las
@@ -635,15 +642,15 @@ function filtrarPorGrado(unis) {
 
 // Convierte el árbol en elementos HTML, aplicando los filtros de región,
 // provincia/zona y grado. Devuelve también cuántos resultados hay.
-function construirPaginaUniversidades(regiones) {
+function construirPaginaUniversidades(Regiónes) {
     const elementos = [];
     let totalUnis = 0;
     let totalCentros = 0;
 
-    [...regiones.entries()]
-        .filter(([clave]) => !filtroRegion || clave === filtroRegion)
-        .sort((a, b) => ordenRegion(a[1].titulo) - ordenRegion(b[1].titulo))
-        .forEach(([, { titulo: region, contenido: zonas }]) => {
+    [...Regiónes.entries()]
+        .filter(([clave]) => !filtroRegión || clave === filtroRegión)
+        .sort((a, b) => ordenRegión(a[1].titulo) - ordenRegión(b[1].titulo))
+        .forEach(([, { titulo: Región, contenido: zonas }]) => {
             const bloque = [];
 
             [...zonas.entries()]
@@ -676,7 +683,7 @@ function construirPaginaUniversidades(regiones) {
                 });
 
             if (bloque.length === 0) return;
-            elementos.push(crearTitulo("subtitulo-categoria", region), ...bloque);
+            elementos.push(crearTitulo("subtitulo-categoria", Región), ...bloque);
         });
 
     return { elementos, totalUnis, totalCentros };
@@ -701,7 +708,7 @@ function mostrarCategoria(clave) {
 
     // --- Universidades y centros (con filtros) ---
     if (esUniversidades) {
-        const regiones = construirArbol(
+        const Regiónes = construirArbol(
             datos.universidades_gratuitas || [],
             datos.centros_formacion_profesional || [],
             datos.centro_formacion_laboral || []
@@ -709,21 +716,21 @@ function mostrarCategoria(clave) {
 
         // Si un filtro guardado ya no coincide con los datos, se limpia
         // (así no queda un filtro "fantasma" que muestre cero resultados)
-        if (filtroRegion && !regiones.has(filtroRegion)) {
-            filtroRegion = "";
+        if (filtroRegión && !Regiónes.has(filtroRegión)) {
+            filtroRegión = "";
             filtroZona = "";
         }
-        const regionElegida = regiones.get(filtroRegion);
-        if (filtroZona && (!regionElegida || !regionElegida.contenido.has(filtroZona))) {
+        const RegiónElegida = Regiónes.get(filtroRegión);
+        if (filtroZona && (!RegiónElegida || !RegiónElegida.contenido.has(filtroZona))) {
             filtroZona = "";
         }
         if (filtroGrado && !GRADOS.includes(filtroGrado)) {
             filtroGrado = "";
         }
 
-        if (barraFiltro) llenarFiltro(regiones);
+        if (barraFiltro) llenarFiltro(Regiónes);
 
-        const { elementos, totalUnis, totalCentros } = construirPaginaUniversidades(regiones);
+        const { elementos, totalUnis, totalCentros } = construirPaginaUniversidades(Regiónes);
         actualizarResumen(totalUnis, totalCentros);
 
         if (elementos.length === 0) {
@@ -813,7 +820,7 @@ if (contenedorRecursos) {
             let categoria = CATEGORIA_INICIAL;
 
             if (guardado) {
-                filtroRegion = typeof guardado.region === "string" ? guardado.region : "";
+                filtroRegión = typeof guardado.Región === "string" ? guardado.Región : "";
                 filtroZona = typeof guardado.zona === "string" ? guardado.zona : "";
                 filtroGrado = GRADOS.includes(guardado.grado) ? guardado.grado : "";
                 if (existeBoton(guardado.categoria)) categoria = guardado.categoria;

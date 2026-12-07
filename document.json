@@ -251,7 +251,7 @@
             "aclaracion": "Deben ser nacidos en la Provincia de San Luis o acreditar 2 o más años de residencia en la misma. Adicionalmente, deberán poseer domicilio actualizado en la provincia de San Luis."
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Diseño Industrial",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://faud.unc.edu.ar/carrera-de-diseno-industrial/",
@@ -259,7 +259,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Sistemas de Expresión de Diseño Industrial",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://faud.unc.edu.ar/tecnicatura-universitaria-en-sistemas-de-expresion-de-diseno-industrial/",
@@ -267,7 +267,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Diseño de Productos Digitales",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://faud.unc.edu.ar/tecnicatura-universitaria-en-diseno-de-productos-digitales/",
@@ -275,7 +275,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": " Ingeniería Agronómica",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://agro.unc.edu.ar/estudios/carreras-de-grado/#g-ing-agronomica",
@@ -283,7 +283,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Zootecnista",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://agro.unc.edu.ar/estudios/carreras-de-grado/#g-ing-zootecnista",
@@ -291,7 +291,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Agroalimentos",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://agro.unc.edu.ar/estudios/carreras-de-grado/#g-lic-agroalimentos",
@@ -299,7 +299,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Agroalimentos",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://agro.unc.edu.ar/estudios/carreras-de-pregrado/#c-agroalimentos",
@@ -307,7 +307,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Astronomía",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://www.famaf.unc.edu.ar/academica/grado/licenciatura-en-astronom%C3%ADa/",
@@ -315,7 +315,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Hidrometeorología",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://www.famaf.unc.edu.ar/academica/grado/licenciatura-en-hidrometeorolog%C3%ADa/",
@@ -323,7 +323,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Analista en Computación",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://www.famaf.unc.edu.ar/academica/grado/analista-en-computaci%C3%B3n/",
@@ -331,7 +331,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Astronomía",
             "universidad": "Universidad Nacional de Córdoba",
             "enlace": "https://www.famaf.unc.edu.ar/academica/grado/tecnicatura-universitaria-en-astronom%C3%ADa/",
@@ -339,87 +339,1641 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Agronómica",
             "universidad": "Universidad Nacional de Río Cuarto",
-            "enlace": "",
+            "enlace": "http://www.ayv.unrc.edu.ar/ingenieria-agronomica/",
             "provincia": "Córdoba",
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Analisto en Computación",
+            "universidad": "Universidad Nacional de Río Cuarto",
+            "enlace": "https://www.exa.unrc.edu.ar/analistaencomputacion/",
+            "provincia": "Córdoba",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Ciencias de la Computación",
+            "universidad": "Universidad Nacional de Río Cuarto",
+            "enlace": "https://www.exa.unrc.edu.ar/licenciaturacomputacion/",
+            "provincia": "Córdoba",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Profesorado en Ciencias de la Computación",
+            "universidad": "Universidad Nacional de Río Cuarto",
+            "enlace": "https://www.exa.unrc.edu.ar/profesoradocscomputacion/",
+            "provincia": "Córdoba",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Electricista",
+            "universidad": "Universidad Nacional de Río Cuarto",
+            "enlace": "https://www.ing.unrc.edu.ar/grado-electricista.php",
+            "provincia": "Córdoba"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería en Telecomunicaciones",
+            "universidad": "Universidad Nacional de Río Cuarto",
+            "enlace": "https://www.ing.unrc.edu.ar/grado-teleco.php",
+            "provincia": "Córdoba"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "Universidad Nacional de Río Cuarto",
+            "enlace": "https://www.ing.unrc.edu.ar/grado-mecanica.php",
+            "provincia": "Córdoba"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería Química",
+            "universidad": "Universidad Nacional de Río Cuarto",
+            "enlace": "https://www.ing.unrc.edu.ar/grado-quimica.php",
+            "provincia": "Córdoba"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería en Energías Renovables",
+            "universidad": "Universidad Nacional de Río Cuarto",
+            "enlace": "https://www.ing.unrc.edu.ar/grado-energias-renovables.php",
+            "provincia": "Córdoba"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Producción Audiovisual",
+            "universidad": "Universidad Nacional de Río Cuarto",
+            "enlace": "https://www.hum.unrc.edu.ar/carreras/grado/lic-en-diseno-produccion-y-realizacion-audiovisual/",
+            "provincia": "Córdoba"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Ingeniería en Alimentos",
             "universidad": "Universidad Nacional de Villa María",
-            "enlace": "",
+            "enlace": "http://basicas.unvm.edu.ar/Carreras/ingenieria-en-alimentos/",
             "provincia": "Córdoba",
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Ambiente y Energías Renovables",
+            "universidad": "Universidad Nacional de Villa María",
+            "enlace": "http://basicas.unvm.edu.ar/Carreras/licenciatura-en-ambiente-y-energias-renovables/",
+            "provincia": "Córdoba",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Diseño Industrial",
+            "universidad": "Universidad Nacional de Villa María",
+            "enlace": "http://basicas.unvm.edu.ar/Carreras/diseno-industrial/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede San Francisco"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura en Análisis de Datos e IA con Orientación en Ciencias Sociales",
+            "universidad": "Universidad Nacional de Villa María",
+            "enlace": "https://sociales.unvm.edu.ar/tecnicatura-en-analisis-de-datos-e-ia-con-orientacion-en-ciencias-sociales/",
+            "provincia": "Córdoba",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Diseño y Producción Audiovisual",
+            "universidad": "Universidad Nacional de Villa María",
+            "enlace": "https://humanas.unvm.edu.ar/carreras/arte/diseno-y-produccion-audiovisual/",
+            "provincia": "Córdoba",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Ciberseguridad",
             "universidad": "Universidad Provincial de Córdoba",
-            "enlace": "",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
             "provincia": "Córdoba",
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "",
-            "universidad": "Universidad Nacional de Rosario",
-            "enlace": "",
-            "provincia": "Santa Fe",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Ciencia de Datos e Inteligencia Artificial",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "",
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Programación Full Stack",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Organización Industrial c/ título intermedio Técnico/a Universitario/a en Procesos Industriales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Ciencia de Datos e Inteligencia Artificial",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Bell Ville \"Mariano Moreno\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Desarrollo y Producción de Videojuegos",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Bell Ville \"Mariano Moreno\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Geoinformación y Tecnologías Emergentes",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Bell Ville \"Mariano Moreno\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Bell Ville \"Mariano Moreno\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Tecnología de los Alimentos",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Bell Ville \"Mariano Moreno\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Organización Industrial con Título Intermedio Tecnicatura Universitaria en Procesos Industriales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Bell Ville \"Mariano Moreno\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Gestión y Mantenimiento Industrial",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Río Tercero \"Escuela Superior de Comercio\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Río Tercero \"Escuela Superior de Comercio\" (Comisión Hernando)"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Río Tercero \"Escuela Superior de Comercio\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Programación Full Stack",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Río Tercero \"Escuela Superior de Comercio\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Técnico Superior en Gestión y Mantenimiento Industrial",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Río Tercero \"Escuela Superior de Comercio\" - Carrera Superior No Universitaria"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Diseño con titulación intermedia Tecnicatura Universitaria en Tecnologías del Diseño",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Capilla del Monte \"Bernardo Houssay\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Ciberseguridad",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Capilla del Monte \"Bernardo Houssay\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Diseño Gráfico",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Capilla del Monte \"Bernardo Houssay\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Capilla del Monte \"Bernardo Houssay\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Programación Full Stack",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Capilla del Monte \"Bernardo Houssay\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Geoinformación y Tecnologías Emergentes",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Laboulaye \"Eduardo Lafebvre\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Laboulaye \"Eduardo Lafebvre\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Programación Full Stack",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Laboulaye \"Eduardo Lafebvre\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Organización Industrial c/ título intermedio Técnico/a Universitario/a en Procesos Industriales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Deán Funes \"Juan Bautista Alberdi\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Geoinformación y Tecnologías Emergentes",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Deán Funes \"Juan Bautista Alberdi\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Organización Industrial c/ título intermedio Técnico/a Universitario/a en Procesos Industriales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Morteros \"María Justa Moyano de Ezpeleta\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Ciencia de Datos e Inteligencia Artificial",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Morteros \"María Justa Moyano de Ezpeleta\" (Anexo Freyre)"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Ciencia de Datos e Inteligencia Artificial",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Morteros \"María Justa Moyano de Ezpeleta\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Morteros \"María Justa Moyano de Ezpeleta\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Programación Full Stack",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Morteros \"María Justa Moyano de Ezpeleta\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Tecnología de los Alimentos",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Morteros \"María Justa Moyano de Ezpeleta\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Tecnología de los Alimentos",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Morteros \"María Justa Moyano de Ezpeleta\" (Sede Arroyito)"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Superior en Tecnología y Biotecnología de los Alimentos",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Morteros \"María Justa Moyano de Ezpeleta\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Artes Visuales (Ciclo de Complementación Curricular)",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Villa Dolores \"Luis Tessandori\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Diseño Gráfico",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Villa Dolores \"Luis Tessandori\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Villa Dolores \"Luis Tessandori\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Cruz del Eje \"Arturo Capdevila\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Tecnología de los Alimentos",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Cruz del Eje \"Arturo Capdevila\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Superior en Tecnología y Biotecnología de los Alimentos",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Cruz del Eje \"Arturo Capdevila\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Mina Clavero"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Programación Full Stack",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Mina Clavero"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Ciencia de Datos e Inteligencia Artificial",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Marcos Juárez \"Bernardo Houssay\" (Extensión Áulica Cruz Alta)"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Ciencia de Datos e Inteligencia Artificial",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Marcos Juárez \"Bernardo Houssay\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Diseño Gráfico",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Marcos Juárez \"Bernardo Houssay\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Gestión y Mantenimiento Industrial",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Marcos Juárez \"Bernardo Houssay\" (Extensión Áulica Cruz Alta)"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Programación Full Stack",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Marcos Juárez \"Bernardo Houssay\" (Anexo Cruz Alta)"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Diseño Gráfico",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Las Varillas \"Dalmacio Vélez Sarsfield\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Las Varillas \"Dalmacio Vélez Sarsfield\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Programación Full Stack",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Las Varillas \"Dalmacio Vélez Sarsfield\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Licenciatura en Organización Industrial c/ título intermedio Técnico/a Universitario/a en Procesos Industriales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Las Varillas \"Dalmacio Vélez Sarsfield\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Diseño de Interiores",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Villa Carlos Paz \"Arturo Umberto Illia\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Marketing y Negocios Digitales",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Villa Carlos Paz \"Arturo Umberto Illia\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Programación Full Stack",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal Villa Carlos Paz \"Arturo Umberto Illia\""
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Ciberseguridad",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal San Francisco"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Desarrollo y Producción de Videojuegos",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal San Francisco"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Universitaria en Tecnología de los Alimentos",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal San Francisco"
+        },
+        {
+            "categoria": "Universidades en Región Pampeana",
+            "nombre": "Tecnicatura Superior en Maquinarias y Equipos Agropecuarios",
+            "universidad": "Universidad Provincial de Córdoba",
+            "enlace": "https://www.upc.edu.ar/carrerasupc/",
+            "provincia": "Córdoba",
+            "aclaracion": "Sede Regiónal San Francisco"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Arquitectura y Urbanismo",
             "universidad": "Universidad Nacional del Litoral",
-            "enlace": "",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ciclo de Licenciatura en Artes Visuales",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Diseño de la Comunicación Visual",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Diseño Industrial",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Bioquímica",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Biotecnología",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Ciencia y Tecnología de los Alimentos",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Agronómica",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Esperanza"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Ciencia y Tecnología de los Alimentos",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Esperanza"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Ciencia de Datos",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Analista Industrial",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Ambiental",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería en Alimentos",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería en Materiales",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Química",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Ciencia de Datos",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Ciencia y Tecnología de los Alimentos",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Perito Topocartógrafo",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnicatura en Diseño y Programación de Videojuegos",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnicatura Universitaria en Automatización y Robótica",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnicatura Universitaria en Informática aplicada a la Gráfica y Animación Digital",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnicatura Universitaria en Informática aplicada al Diseño Multimedia y de Sitios Web",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnicatura Universitaria en Informática de Gestión",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnicatura Universitaria en Software Libre",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Ambiental",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería en Agrimensura",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería en Informática",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería en Inteligencia Artificial",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería en Recursos Hídricos",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Ciencia de Datos",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Santa Fe"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Tecnologías para la Gestión de las Organizaciones",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Reconquista-Avellaneda"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnicatura Universitaria en Tecnología de Alimentos",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Reconquista-Avellaneda"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Ciencia y Tecnología de los Alimentos",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Reconquista-Avellaneda"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Trayecto Curricular Inicial de Ingeniería Agronómica",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Reconquista-Avellaneda"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Arquitectura",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
             "provincia": "Santa Fe",
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "",
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Diseño Industrial",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Diseño Gráfico",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Agronómica",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Bioquímica",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Biotecnología",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Ciencia y Tecnología de los Alimentos",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ciencia de Datos",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Agrimensura",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Civil",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Eléctrica",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Ciencias de la Computación",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Tecnologias Aplicadas al Arte Sonoro",
+            "universidad": "Universidad Nacional de Rosario",
+            "enlace": "https://unr.edu.ar/carreras-de-grado/",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Gestión de la Tecnología aplicada a Logística",
             "universidad": "Universidad Nacional de Rafaela",
-            "enlace": "",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria",
             "provincia": "Santa Fe",
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "",
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnología Ambiental y Energías Renovables",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Producción de Videojuegos",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Medios Audiovisuales y Digitales",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería en Computación",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Diseño Industrial",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Gestión de la Tecnología",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Administración y Gestión de la Información",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Agroinformática",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Bioinformática",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Industrias Creativas",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/licenciaturas-e-ingenieria",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Análisis de Datos",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/tecnicaturas",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Biotecnología",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/tecnicaturas",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Maquinaria Agrícola",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/tecnicaturas",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Mecatrónica",
+            "universidad": "Universidad Nacional de Rafaela",
+            "enlace": "https://www.unraf.edu.ar/que-estudio/tecnicaturas",
+            "provincia": "Santa Fe",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Ciencia de Datos",
             "universidad": "Universidad Nacional de Entre Ríos",
-            "enlace": "",
+            "enlace": "https://estudia.uner.edu.ar/",
             "provincia": "Entre Ríos",
-            "aclaracion": ""
+            "aclaracion": "Oro Verde"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
-            "nombre": "",
-            "universidad": "Universidad Autónoma de Entre Ríos",
-            "enlace": "",
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Sistemas",
+            "universidad": "Universidad Nacional de Entre Ríos",
+            "enlace": "https://estudia.uner.edu.ar/",
             "provincia": "Entre Ríos",
-            "aclaracion": ""
+            "aclaracion": "Concordia"
         },
         {
-            "categoria": "Universidades en Region de Cuyo",
-            "nombre": "",
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Bioquímica",
+            "universidad": "Universidad Nacional de Entre Ríos",
+            "enlace": "https://estudia.uner.edu.ar/",
+            "provincia": "Entre Ríos",
+            "aclaracion": "Gualeguaychú"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Licenciatura en Bioinformática",
+            "universidad": "Universidad Nacional de Entre Ríos",
+            "enlace": "https://estudia.uner.edu.ar/",
+            "provincia": "Entre Ríos",
+            "aclaracion": "Oro Verde"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Bioingeniería",
+            "universidad": "Universidad Nacional de Entre Ríos",
+            "enlace": "https://estudia.uner.edu.ar/",
+            "provincia": "Entre Ríos",
+            "aclaracion": "Oro Verde"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Agronómica",
+            "universidad": "Universidad Nacional de Entre Ríos",
+            "enlace": "https://estudia.uner.edu.ar/",
+            "provincia": "Entre Ríos",
+            "aclaracion": "Oro Verde"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería en Transporte",
+            "universidad": "Universidad Nacional de Entre Ríos",
+            "enlace": "https://estudia.uner.edu.ar/",
+            "provincia": "Entre Ríos",
+            "aclaracion": "Oro Verde"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería en Alimentos",
+            "universidad": "Universidad Nacional de Entre Ríos",
+            "enlace": "https://estudia.uner.edu.ar/",
+            "provincia": "Entre Ríos",
+            "aclaracion": "Concordia"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Ingeniería Mecatrónica",
+            "universidad": "Universidad Nacional de Entre Ríos",
+            "enlace": "https://estudia.uner.edu.ar/",
+            "provincia": "Entre Ríos",
+            "aclaracion": "Concordia"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnicatura Universitaria en Computación",
+            "universidad": "Universidad Nacional de Entre Ríos",
+            "enlace": "https://estudia.uner.edu.ar/propuestas/tecnicatura-universitaria-en-computacion/",
+            "provincia": "Entre Ríos",
+            "aclaracion": "Concordia"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnicatura Universitaria en Producción Editorial",
+            "universidad": "Universidad Nacional de Entre Ríos",
+            "enlace": "https://estudia.uner.edu.ar/propuestas/tecnicatura-en-produccion-editorial/",
+            "provincia": "Entre Ríos",
+            "aclaracion": "Paraná"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnicatura Universitaria en Mecatrónica",
+            "universidad": "Universidad Nacional de Entre Ríos",
+            "enlace": "https://estudia.uner.edu.ar/propuestas/tecnicatura-universitaria-en-mecatronica/",
+            "provincia": "Entre Ríos",
+            "aclaracion": "Concordia"
+        },
+        {
+            "categoria": "Universidades en Región del Litoral",
+            "nombre": "Tecnicatura Universitaria en Automatización y Robótica",
+            "universidad": "Universidad Nacional del Litoral",
+            "enlace": "https://www.unl.edu.ar/propuesta-academica/",
+            "provincia": "Santa Fe",
+            "aclaracion": "Rafaela"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Diseño Gráfico",
             "universidad": "Universidad Nacional de Cuyo",
-            "enlace": "",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
             "provincia": "Mendoza",
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region de Cuyo",
-            "nombre": "",
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Diseño Industrial",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Licenciatura en Gestión Tecnológica de las Organizaciones",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Agronómica",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Recursos Naturales Renovables",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería en Alimentos",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Química",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Operaciones Mineras",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Arquitectura",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Civil",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería en Mecatrónica",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería en Petróleo",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Licenciatura en Computación",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería en Telecomunicaciones",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": "Instituto Balseiro"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": "Instituto Balseiro"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Nuclear",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": "Instituto Balseiro"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ciencia de Datos",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Desarrollo de Software",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Electricidad y Sistemas de Control Industriales",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Mantenimiento e Instalaciones Industriales",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Marketing",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Producción Industrial y Automatización",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Redes y Telecomunicaciones",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Producción Audiovisual TUPA",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Geotecnologías",
+            "universidad": "Universidad Nacional de Cuyo",
+            "enlace": "https://www.uncuyo.edu.ar/estudios/grado#",
+            "provincia": "Mendoza",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Bioingeniería",
             "universidad": "Universidad Nacional de San Juan",
-            "enlace": "",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
             "provincia": "San Juan",
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region de Cuyo",
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Agronómica",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Civil",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería de Minas",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería en Energía Eléctrica",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Electromecánica",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería en Agrimensura",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería en Alimentos",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería en Metalurgia Extractiva",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Industrial",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Mecánica",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería Química",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Agroindustrias",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Licenciatura en Ciencias de la Computación",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Licenciatura en Sistemas de Información",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura Universitaria en Programación Web",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Licenciatura en Artes Visuales",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Profesorado de Tecnología",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura Universitaria en Sistemas de Información Geográfica",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": ""
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Operaciones de Minas",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": "Delegación Valles Sanjuaninos"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Procesamiento de Minerales",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": "Delegación Valles Sanjuaninos"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura en Exploración Geológica",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": "Delegación Valles Sanjuaninos"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura Universitaria en Inglés para los Servicios y la Industria",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": "Delegación Valles Sanjuaninos"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura Universitaria en Mantenimiento de Maquinaria Pesada",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": "Delegación Valles Sanjuaninos"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura Universitaria en Industria Alimentaria",
+            "universidad": "Universidad Nacional de San Juan",
+            "enlace": "https://www.unsj.edu.ar/facultades/facultadvalle",
+            "provincia": "San Juan",
+            "aclaracion": "Delegación Valles Sanjuaninos"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
             "nombre": "",
             "universidad": "Universidad Nacional de San Luis",
             "enlace": "",
@@ -427,7 +1981,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region de Cuyo",
+            "categoria": "Universidades en Región de Cuyo",
             "nombre": "",
             "universidad": "Universidad Nacional de Villa Mercedes",
             "enlace": "",
@@ -435,7 +1989,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region de Cuyo",
+            "categoria": "Universidades en Región de Cuyo",
             "nombre": "",
             "universidad": "Universidad Nacional de los Comechingones",
             "enlace": "",
@@ -443,7 +1997,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region de Cuyo",
+            "categoria": "Universidades en Región de Cuyo",
             "nombre": "",
             "universidad": "Universidad de La Punta",
             "enlace": "",
@@ -451,7 +2005,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noroeste",
+            "categoria": "Universidades en Región del Noroeste",
             "nombre": "",
             "universidad": "Universidad Nacional de Tucumán",
             "enlace": "",
@@ -459,7 +2013,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noroeste",
+            "categoria": "Universidades en Región del Noroeste",
             "nombre": "",
             "universidad": "Universidad Nacional de Salta",
             "enlace": "",
@@ -467,7 +2021,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noroeste",
+            "categoria": "Universidades en Región del Noroeste",
             "nombre": "",
             "universidad": "Universidad Nacional de Jujuy",
             "enlace": "",
@@ -475,7 +2029,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noroeste",
+            "categoria": "Universidades en Región del Noroeste",
             "nombre": "",
             "universidad": "Universidad Nacional de Catamarca",
             "enlace": "",
@@ -483,7 +2037,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noroeste",
+            "categoria": "Universidades en Región del Noroeste",
             "nombre": "",
             "universidad": "Universidad Nacional de La Rioja",
             "enlace": "",
@@ -491,7 +2045,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noroeste",
+            "categoria": "Universidades en Región del Noroeste",
             "nombre": "",
             "universidad": "Universidad Nacional de Chilecito ",
             "enlace": "",
@@ -499,7 +2053,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noroeste",
+            "categoria": "Universidades en Región del Noroeste",
             "nombre": "",
             "universidad": "Universidad Nacional de Santiago del Estero",
             "enlace": "",
@@ -507,7 +2061,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noreste",
+            "categoria": "Universidades en Región del Litoral",
             "nombre": "",
             "universidad": "Universidad Nacional del Nordeste",
             "enlace": "",
@@ -515,7 +2069,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noreste",
+            "categoria": "Universidades en Región del Litoral",
             "nombre": "",
             "universidad": "Universidad Nacional del Nordeste (Sede)",
             "enlace": "",
@@ -523,7 +2077,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noreste",
+            "categoria": "Universidades en Región del Litoral",
             "nombre": "",
             "universidad": "Universidad Nacional del Chaco Austral",
             "enlace": "",
@@ -531,7 +2085,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noreste",
+            "categoria": "Universidades en Región del Litoral",
             "nombre": "",
             "universidad": "Universidad Nacional de Misiones",
             "enlace": "",
@@ -539,7 +2093,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noreste",
+            "categoria": "Universidades en Región del Litoral",
             "nombre": "",
             "universidad": "Universidad Nacional del Alto Uruguay",
             "enlace": "",
@@ -547,7 +2101,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noreste",
+            "categoria": "Universidades en Región del Litoral",
             "nombre": "",
             "universidad": "Universidad Nacional de Formosa",
             "enlace": "",
@@ -555,7 +2109,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region del Noreste",
+            "categoria": "Universidades en Región del Litoral",
             "nombre": "",
             "universidad": "Universidad Provincial de Laguna Blanca",
             "enlace": "",
@@ -563,7 +2117,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Patagónica",
+            "categoria": "Universidades en Región Patagónica",
             "nombre": "",
             "universidad": " Universidad Nacional del Comahue",
             "enlace": "",
@@ -571,7 +2125,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Patagónica",
+            "categoria": "Universidades en Región Patagónica",
             "nombre": "",
             "universidad": "Universidad Nacional del Comahue (Sede)",
             "enlace": "",
@@ -579,7 +2133,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Patagónica",
+            "categoria": "Universidades en Región Patagónica",
             "nombre": "",
             "universidad": "Universidad Nacional de Río Negro",
             "enlace": "",
@@ -587,7 +2141,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Patagónica",
+            "categoria": "Universidades en Región Patagónica",
             "nombre": "",
             "universidad": "Instituto Balseiro (Bariloche)",
             "enlace": "",
@@ -595,7 +2149,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Patagónica",
+            "categoria": "Universidades en Región Patagónica",
             "nombre": "",
             "universidad": "Universidad Nacional de La Pampa",
             "enlace": "",
@@ -603,7 +2157,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Patagónica",
+            "categoria": "Universidades en Región Patagónica",
             "nombre": "",
             "universidad": "Universidad Nacional de la Patagonia San Juan Bosco",
             "enlace": "",
@@ -611,7 +2165,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Patagónica",
+            "categoria": "Universidades en Región Patagónica",
             "nombre": "",
             "universidad": "Universidad Nacional de la Patagonia Austral",
             "enlace": "",
@@ -619,7 +2173,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Patagónica",
+            "categoria": "Universidades en Región Patagónica",
             "nombre": "",
             "universidad": "Universidad Nacional de la Patagonia Austral (Sede)",
             "enlace": "",
@@ -627,7 +2181,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Patagónica",
+            "categoria": "Universidades en Región Patagónica",
             "nombre": "",
             "universidad": "Universidad Nacional de la Patagonia Austral (Sede)",
             "enlace": "",
@@ -635,7 +2189,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Patagónica",
+            "categoria": "Universidades en Región Patagónica",
             "nombre": "",
             "universidad": "Universidad Nacional de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
             "enlace": "",
@@ -643,196 +2197,196 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Producción y Gestión de Medios",
             "universidad": "Universidad Nacional del Delta",
             "enlace": "https://undelta.edu.ar/carreras/#licenciatura-en-produccion-y-gestion-de-medios",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Contenidos Digitales",
             "universidad": "Universidad Nacional del Delta",
             "enlace": "https://undelta.edu.ar/carreras/#tecnicatura-universitaria-en-contenidos-digitales",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Agua",
             "universidad": "Universidad Nacional del Delta",
             "enlace": "https://undelta.edu.ar/carreras/#licenciatura-en-agua",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Gestión del Agua",
             "universidad": "Universidad Nacional del Delta",
             "enlace": "https://undelta.edu.ar/carreras/#tecnicatura-universitaria-en-gestion-del-agua",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Analista en Gestión Naval",
             "universidad": "Universidad Nacional del Delta",
             "enlace": "https://undelta.edu.ar/carreras/#analista-en-gestion-naval",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Ciencia de Datos",
             "universidad": "Universidad Nacional del Delta",
             "enlace": "https://undelta.edu.ar/#carreras",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Ciencia de Datos",
             "universidad": "Universidad Nacional del Delta",
             "enlace": "https://undelta.edu.ar/#carreras",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Negocios y Economía Digital",
             "universidad": "Universidad Nacional del Delta",
             "enlace": "https://undelta.edu.ar/carreras/#licenciatura-en-negocios-y-economia-digital",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Negocios Digitales",
             "universidad": "Universidad Nacional del Delta",
             "enlace": "https://undelta.edu.ar/carreras/#tecnicatura-universitaria-en-negocios-digitales",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Gestión Ambiental",
             "universidad": "Universidad Nacional del Delta",
             "enlace": "https://undelta.edu.ar/carreras/#licenciatura-en-gestion-ambiental",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Gestión Ambienta",
             "universidad": "Universidad Nacional del Delta",
             "enlace": "https://undelta.edu.ar/carreras/#tecnicatura-universitaria-en-gestion-ambiental",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Sistemas de Información",
-            "universidad": "UTN Facultad Regional Delta",
+            "universidad": "UTN Facultad Regiónal Delta",
             "enlace": "https://www.frd.utn.edu.ar/wp/sistemas/",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Mecánica",
-            "universidad": "UTN Facultad Regional Delta",
+            "universidad": "UTN Facultad Regiónal Delta",
             "enlace": "https://www.frd.utn.edu.ar/wp/mecanica-2/",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Energía Eléctrica",
-            "universidad": "UTN Facultad Regional Delta",
+            "universidad": "UTN Facultad Regiónal Delta",
             "enlace": "https://www.frd.utn.edu.ar/wp/electrica-2/",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Química",
-            "universidad": "UTN Facultad Regional Delta",
+            "universidad": "UTN Facultad Regiónal Delta",
             "enlace": "https://www.frd.utn.edu.ar/wp/quimica-2/",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Mantenimiento Industrial",
-            "universidad": "UTN Facultad Regional Delta",
+            "universidad": "UTN Facultad Regiónal Delta",
             "enlace": "https://www.frd.utn.edu.ar/mant-industrial/",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Procesos Industriales",
-            "universidad": "UTN Facultad Regional Delta",
+            "universidad": "UTN Facultad Regiónal Delta",
             "enlace": "https://www.frd.utn.edu.ar/proc-industriales/",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Mecatrónica",
-            "universidad": "UTN Facultad Regional Delta",
+            "universidad": "UTN Facultad Regiónal Delta",
             "enlace": "https://www.frd.utn.edu.ar/tecnicatura-mecatronica/",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Programación",
-            "universidad": "UTN Facultad Regional Delta",
+            "universidad": "UTN Facultad Regiónal Delta",
             "enlace": "https://www.frd.utn.edu.ar/programacion/",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Operación y Mantenimiento de Redes Eléctricas",
-            "universidad": "UTN Facultad Regional Delta",
+            "universidad": "UTN Facultad Regiónal Delta",
             "enlace": "https://www.frd.utn.edu.ar/operacion-y-mantenimiento-de-redes-electricas/",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Gestión de la Insdustria Automotriz",
-            "universidad": "UTN Facultad Regional Delta",
+            "universidad": "UTN Facultad Regiónal Delta",
             "enlace": "https://www.frd.utn.edu.ar/tecnicatura-universitaria-engestion-de-la-industria-automotriz/",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura en Programación Informática",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/107/ciencia/programacion-informatica",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura en Redes Informáticas",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/109/ciencia/redes-informaticas",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Ambiental",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/171/ciencia/ingenieria-ambiental",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Biomédica",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/172/ciencia/ingenieria-biomedica",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Electrónica",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/estudiantes/guia/listado-carreras.php",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Energía",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/173/ciencia/ingenieria-energia",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Industrial",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/institutos/incalin/182/incalin/industrial",
@@ -840,7 +2394,7 @@
             "aclaracion": "Dictado en Instituto de Calidad Industrial"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura en Aplicaciones Nucleares",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/institutos/danbeninson/186/dan-beninson/aplicaciones-nucleares",
@@ -848,7 +2402,7 @@
             "aclaracion": "Dictado en Instituto Dan Beninson"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura en Animación 3D y Efectos Visuales",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/eayp/455/artes/animacion-3d-efectos-visuales",
@@ -856,7 +2410,7 @@
             "aclaracion": "Dictado en Escuela de Arte y Patrimonio"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingenieria Ambiental",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ehys/180/3ia/ambiental",
@@ -864,7 +2418,7 @@
             "aclaracion": "Dictado en Escuela de Hábitat y Sostenibilidad"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingenieria en Transporte",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ehys/370/transporte/transporte",
@@ -872,7 +2426,7 @@
             "aclaracion": "Dictado en Escuela de Hábitat y Sostenibilidad"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Gestión y Tecnología Ferroviaria",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ehys/573/transporte/Gestion-Tecnologia-Ferroviaria",
@@ -880,7 +2434,7 @@
             "aclaracion": "Dictado en Escuela de Hábitat y Sostenibilidad"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingenieria de Materiales",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/institutos/sabato/30/sabato/materiales",
@@ -888,7 +2442,7 @@
             "aclaracion": "Dictado en Instituto de Tecnología Prof. Jorge Sabato"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingenieria Nuclear con orientación en aplicaciones",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/institutos/danbeninson/368/danbeninson/nuclear",
@@ -896,7 +2450,7 @@
             "aclaracion": "Dictado en Instituto Dan Beninson"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Alimentos",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/institutos/incalin/367/incalin/alimentos",
@@ -904,42 +2458,42 @@
             "aclaracion": "Dictado en Instituto de Calidad Industrial"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Sistemas Espaciales",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/738/ecyt/sistemas-espaciales",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Telecomunicaciones",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/174/ciencia/ingenieria-telecomunicaciones",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Desarrollo de Software",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/775/ecyt/desarrollo-software",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Ciencia de Datos",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/661/ciencia/ciencia-de-datos",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Física Médica",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ecyt/13/ciencia/fisica-medica",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Comunicación Audiovisual",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/eh/9/humanidades/comunicacion-audiovisual",
@@ -947,7 +2501,7 @@
             "aclaracion": ""
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura en Laboratorio",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ebyn/102/ebyn/laboratorio",
@@ -955,7 +2509,7 @@
             "aclaracion": "Dictado en Escuela de Bio y Nanotecnologías"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Biotecnología",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ebyn/233/ebyn/biotecnologia",
@@ -963,7 +2517,7 @@
             "aclaracion": "Dictado en Escuela de Bio y Nanotecnologías"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingenieria en Agrobiotecnología",
             "universidad": "Universidad Nacional de San Martin",
             "enlace": "https://www.unsam.edu.ar/escuelas/ebyn/254/ebyn/agrobiotecnologia",
@@ -971,42 +2525,42 @@
             "aclaracion": "Dictado en Escuela de Bio y Nanotecnologías"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Energía Eléctrica",
-            "universidad": "UTN Facultad Regional Pacheco",
+            "universidad": "UTN Facultad Regiónal Pacheco",
             "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería en Industria Automotriz",
-            "universidad": "UTN Facultad Regional Pacheco",
+            "universidad": "UTN Facultad Regiónal Pacheco",
             "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Mecánica",
-            "universidad": "UTN Facultad Regional Pacheco",
+            "universidad": "UTN Facultad Regiónal Pacheco",
             "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Moldes, Matrices y Dispositivos",
-            "universidad": "UTN Facultad Regional Pacheco",
+            "universidad": "UTN Facultad Regiónal Pacheco",
             "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Organización Industrial",
-            "universidad": "UTN Facultad Regional Pacheco",
+            "universidad": "UTN Facultad Regiónal Pacheco",
             "enlace": "https://www.frgp.utn.edu.ar/propuesta_academica",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Informática Aplicada a la Salud",
             "universidad": "Universidad Nacional de José C. Paz",
             "enlace": "https://unpaz.edu.ar/informaticaaplicada",
@@ -1027,28 +2581,28 @@
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Producción y Desarrollo de Videojuegos",
             "universidad": "Universidad Nacional de José C. Paz",
             "enlace": "https://unpaz.edu.ar/desarrollovideojuegos",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingenieria en Informática",
             "universidad": "Universidad Nacional de José C. Paz",
             "enlace": "https://unpaz.edu.ar/informatica",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Biotecnología",
             "universidad": "Universidad Nacional de José C. Paz",
             "enlace": "https://unpaz.edu.ar/biotecnologia",
             "provincia": "GBA Zona Norte y Noroeste"
         },
         {
-            "categoria": "Universidades en Region Pampeana",
+            "categoria": "Universidades en Región Pampeana",
             "nombre": "Licenciatura en Gestión de Tecnologías de la Información",
             "universidad": "Universidad Nacional de José C. Paz",
             "enlace": "https://unpaz.edu.ar/gestiontecnologias",
@@ -2091,264 +3645,264 @@
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Aeronáutica / Aeroespacial",
-            "universidad": "UTN Facultad Regional Haedo",
+            "universidad": "UTN Facultad Regiónal Haedo",
             "enlace": "https://frh.utn.edu.ar/carreras/ingenieria-aeronautica-aeroespacial/",
             "provincia": "GBA Zona Oeste"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Bioingeniería",
-            "universidad": "UTN Facultad Regional Haedo",
+            "universidad": "UTN Facultad Regiónal Haedo",
             "enlace": "https://frh.utn.edu.ar/carreras/bioingenieria/",
             "provincia": "GBA Zona Oeste"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Electrónica",
-            "universidad": "UTN Facultad Regional Haedo",
+            "universidad": "UTN Facultad Regiónal Haedo",
             "enlace": "https://frh.utn.edu.ar/carreras/ingenieria-electronica/",
             "provincia": "GBA Zona Oeste"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Ferroviaria",
-            "universidad": "UTN Facultad Regional Haedo",
+            "universidad": "UTN Facultad Regiónal Haedo",
             "enlace": "https://frh.utn.edu.ar/carreras/ingenieria-ferroviaria/",
             "provincia": "GBA Zona Oeste"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Industrial",
-            "universidad": "UTN Facultad Regional Haedo",
+            "universidad": "UTN Facultad Regiónal Haedo",
             "enlace": "https://frh.utn.edu.ar/carreras/ingenieria-industrial/",
             "provincia": "GBA Zona Oeste"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Ingeniería Mecánica",
-            "universidad": "UTN Facultad Regional Haedo",
+            "universidad": "UTN Facultad Regiónal Haedo",
             "enlace": "https://frh.utn.edu.ar/carreras/ingenieria-mecanica/",
             "provincia": "GBA Zona Oeste"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Operación de Aeronaves",
-            "universidad": "UTN Facultad Regional Haedo",
+            "universidad": "UTN Facultad Regiónal Haedo",
             "enlace": "https://frh.utn.edu.ar/carreras/tec-universitaria-en-operacion-de-aeronaves/",
             "provincia": "GBA Zona Oeste"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Sistema Ferroviario",
-            "universidad": "UTN Facultad Regional Haedo",
+            "universidad": "UTN Facultad Regiónal Haedo",
             "enlace": "https://frh.utn.edu.ar/carreras/tecnicatura-universitaria-en-sistema-ferroviario/",
             "provincia": "GBA Zona Oeste"
         },
         {
             "categoria": "Universidades en Región Pampeana",
             "nombre": "Tecnicatura Universitaria en Material Rodante Ferroviario",
-            "universidad": "UTN Facultad Regional Haedo",
+            "universidad": "UTN Facultad Regiónal Haedo",
             "enlace": "https://frh.utn.edu.ar/carreras/tec-universitaria-en-material-rodante-ferroviario/",
             "provincia": "GBA Zona Oeste"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Agronomía",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.agro.uba.ar/carreras/agronomia",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Licenciatura en Gestión de Agroalimentos",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.agro.uba.ar/carreras/agroalimentos",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Diseño de Imagen y Sonido",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fadu.uba.ar/diseno-de-imagen-y-sonido",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Diseño Gráfico",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fadu.uba.ar/diseno-grafico",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Diseño Industrial",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fadu.uba.ar/nuevo-plan-de-estudios-de-diseno-industrial",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Licenciatura en Sistemas de Información de las Organizaciones",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.economicas.uba.ar/alumnos/sistemas",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Tecnicatura Universitaria en Gestión y Análisis de Datos en Organizaciones",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://share.google/X6S8mceJ7DkCRT0Tr",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Licenciatura en Ciencias Biológicas",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencias-biologicas",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Licenciatura en Ciencias de Datos",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencias-de-datos/",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Licenciatura en Ciencias de la Computación",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencias-de-la-computacion",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Licenciatura en Ciencia y Tecnología de Alimentos",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://exactas.uba.ar/ensenanza/carreras-de-grado/ciencia-y-tecnologia-de-alimentos",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Profesorado Universitario en Computación",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-en-computacion/",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Profesorado Universitario para la Educación Secundaria en Computación y Física",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-para-la-educacion-secundaria-en-computacion-y-fisica/",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Profesorado Universitario para la Educación Secundaria en Matemática y Computación",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://ccpems.exactas.uba.ar/profesorado-universitario-para-la-educacion-secundaria-en-matematica-y-computacion/",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Licenciatura en Biotecnología",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.ffyb.uba.ar/licenciatura-en-biotecnologia/",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Bioquímica",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.ffyb.uba.ar/?page_id=5693",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Ingeniería Civil",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-civil",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Ingeniería en Alimentos",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-alimentos",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Ingeniería en Energía Eléctrica",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-electricista",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Ingeniería Electrónica",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-electronica",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Ingeniería en Agrimensura",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-agrimensura",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Ingeniería en Informática",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-informatica",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Ingeniería en Petróleo",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-petroleo",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Ingeniería Industrial",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-industrial",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Ingeniería Mecánica",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-mecanica",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Ingeniería Naval",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-naval",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Ingeniería Química",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/ingenieria-quimica",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Licenciatura en Análisis de Sistemas",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/licenciatura-en-analisis-de-sistemas",
             "provincia": "CABA"
         },
         {
-            "categoria": "Universidades en Región Pampeana",
+            "categoria": "Universidades en CABA",
             "nombre": "Bioingeniería",
             "universidad": "Universidad de Buenos Aires",
             "enlace": "https://www.fi.uba.ar/grado/carreras/bioingenieria",
@@ -2357,35 +3911,35 @@
         {
             "categoria": "Universidades en CABA",
             "nombre": "Ingeniería Electrónica",
-            "universidad": "UTN Facultad Regional Buenos Aires",
+            "universidad": "UTN Facultad Regiónal Buenos Aires",
             "enlace": "https://www.frba.utn.edu.ar/ingreso/ingenieria-electronica/",
             "provincia": "CABA"
         },
         {
             "categoria": "Universidades en CABA",
             "nombre": "Ingeniería Industrial",
-            "universidad": "UTN Facultad Regional Buenos Aires",
+            "universidad": "UTN Facultad Regiónal Buenos Aires",
             "enlace": "https://frba.utn.edu.ar/ingreso/ingenieria-industrial/",
             "provincia": "CABA"
         },
         {
             "categoria": "Universidades en CABA",
             "nombre": "Ingeniería Eléctrica",
-            "universidad": "UTN Facultad Regional Buenos Aires",
+            "universidad": "UTN Facultad Regiónal Buenos Aires",
             "enlace": "https://frba.utn.edu.ar/ingreso/ingenieria-electrica/",
             "provincia": "CABA"
         },
         {
             "categoria": "Universidades en CABA",
             "nombre": "Ingeniería Naval",
-            "universidad": "UTN Facultad Regional Buenos Aires",
+            "universidad": "UTN Facultad Regiónal Buenos Aires",
             "enlace": "https://frba.utn.edu.ar/ingreso/ingenieria-naval/",
             "provincia": "CABA"
         },
         {
             "categoria": "Universidades en CABA",
             "nombre": "Ingeniería Mecánica",
-            "universidad": "UTN Facultad Regional Buenos Aires",
+            "universidad": "UTN Facultad Regiónal Buenos Aires",
             "enlace": "https://frba.utn.edu.ar/ingreso/ingenieria-mecanica/",
             "provincia": "CABA"
         },
@@ -5483,7 +7037,7 @@
             "conveniante": "UOCRA",
             "domicilio": "Martín Rodríguez N° 199",
             "telefono": "-",
-            "correo": "cfl413region4@gmail.com",
+            "correo": "cfl413Región4@gmail.com",
             "director": "Diego Javier Maza",
             "provincia": "GBA Zona Sur"
         },
