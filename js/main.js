@@ -8,6 +8,8 @@ const discordAnuncio = document.getElementById("discordAnuncio");
 
 // Categoría que se muestra apenas carga la página
 const CATEGORIA_INICIAL = "cursos_gratuitos";
+// Categorías cuyos ítems se agrupan por el campo "categoria" del JSON.
+const CATEGORIAS_AGRUPADAS = ["recursos_opensource"];
 
 // =====================================================================
 // 2) AVISOS (ventanitas de SweetAlert)
@@ -406,7 +408,7 @@ if (menuComenzaRecorrido && contenedorRecursos) {
 }
 
 // =====================================================================
-// 5.c) HERO DE CADA CATEGORÍA (los números salen del JSON)
+// 5.c) HERO o BANNNER DE CADA CATEGORÍA (los números salen del JSON)
 // =====================================================================
 
 // Cuenta los ítems válidos de una lista del JSON (sin repetidos).
@@ -861,6 +863,39 @@ function mostrarCategoria(clave) {
             mostrarMensaje("No hay resultados con estos filtros.");
             return;
         }
+
+        contenedorRecursos.replaceChildren(...elementos);
+        return;
+    }
+        // --- Recursos agrupados por "categoria" (bibliotecas, ONG, etc.) ---
+    if (CATEGORIAS_AGRUPADAS.includes(clave)) {
+        const lista = Array.isArray(datos[clave]) ? datos[clave] : [];
+        const items = quitarRepetidos(lista.filter((item) => esEnlaceSeguro(item.enlace)));
+
+        if (items.length === 0) {
+            mostrarMensaje("Todavía no hay recursos en esta categoría.");
+            return;
+        }
+
+        const grupos = new Map();
+        items.forEach((item) => {
+            const titulo = (item.categoria || "").trim() || "Otros";
+            obtenerGrupo(grupos, titulo, () => []).push(item);
+        });
+
+        const elementos = [];
+        [...grupos.values()]
+            .sort((a, b) => {
+                // "Otros" siempre al final, el resto alfabético
+                const aOtros = normalizar(a.titulo) === "otros";
+                const bOtros = normalizar(b.titulo) === "otros";
+                if (aOtros !== bOtros) return aOtros ? 1 : -1;
+                return a.titulo.localeCompare(b.titulo, "es");
+            })
+            .forEach(({ titulo, contenido }) => {
+                elementos.push(crearTitulo("subtitulo-categoria", titulo));
+                elementos.push(...contenido.map(crearTarjeta));
+            });
 
         contenedorRecursos.replaceChildren(...elementos);
         return;
