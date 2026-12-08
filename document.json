@@ -7536,7 +7536,8 @@
         {
             "nombre": "Internet Archive",
             "enlace": "https://archive.org/",
-            "aclaracion": "biblioteca sin fines de lucro que ofrece millones de textos, películas, software, música, sitios web gratuitos y mucho más."
+            "aclaracion": "biblioteca sin fines de lucro que ofrece millones de textos, películas, software, música, sitios web gratuitos y mucho más.",
+            "categoria":"Biblioteca"
         },
         {
             "nombre": "Biblioteca Científica Electrónica en Línea",
@@ -7564,7 +7565,8 @@
         {
             "nombre": "Proyecto Gutenberg",
             "enlace": "https://www.gutenberg.org/",
-            "aclaracion": "biblioteca de libros electrónicos gratuitos."
+            "aclaracion": "biblioteca de libros electrónicos gratuitos.",
+            "categoria":"Biblioteca"
         },
         {
             "nombre": "ebookfoundation",
@@ -7574,12 +7576,14 @@
         {
             "nombre": "OpenLibro",
             "enlace": "https://openlibro.com/",
-            "aclaracion": "biblioteca digital de libros gratuitos y legales en PDF, especializada en programación, informática, ciencia y tecnología. Todos los libros se distribuyen bajo licencias libres — Creative Commons, MIT, GPL, GFDL y otras — que permiten su descarga, lectura y uso legal."
+            "aclaracion": "biblioteca digital de libros gratuitos y legales en PDF, especializada en programación, informática, ciencia y tecnología. Todos los libros se distribuyen bajo licencias libres — Creative Commons, MIT, GPL, GFDL y otras — que permiten su descarga, lectura y uso legal.",
+            "categoria":"Biblioteca"
         },
         {
             "nombre": "Openverse",
             "enlace": "https://openverse.org/es/",
-            "aclaracion": "biblioteca de fotos, imágenes y audios gratuitos, disponible para uso gratuito"
+            "aclaracion": "biblioteca de fotos, imágenes y audios gratuitos, disponible para uso gratuito",
+            "categoria":"Biblioteca"
         },
         {
             "nombre": "UTNianos",
@@ -7599,7 +7603,8 @@
         {
             "nombre": "Open Textbook Library",
             "enlace": "https://open.umn.edu/opentextbooks/",
-            "aclaracion": "La Biblioteca de Libros de Texto Abiertos, que actualmente ofrece 1887 libros de texto abiertos, cuenta con el apoyo de la Red de Educación Abierta. Los libros de texto de acceso abierto son licenciados por autores y editores para su uso y adaptación gratuitos. Descárguelos, edítelos y distribúyalos sin costo alguno."
+            "aclaracion": "La Biblioteca de Libros de Texto Abiertos, que actualmente ofrece 1887 libros de texto abiertos, cuenta con el apoyo de la Red de Educación Abierta. Los libros de texto de acceso abierto son licenciados por autores y editores para su uso y adaptación gratuitos. Descárguelos, edítelos y distribúyalos sin costo alguno.",
+            "categoria":"Biblioteca"
         },
         {
             "nombre": "OAPEN Library",
@@ -7609,7 +7614,8 @@
         {
             "nombre": "Textos.info",
             "enlace": "https://www.textos.info/",
-            "aclaracion": "Biblioteca digital abierta, legal y gratuita para textos y libros en formato electrónico: online, PDF, ePub, Mobi."
+            "aclaracion": "Biblioteca digital abierta, legal y gratuita para textos y libros en formato electrónico: online, PDF, ePub, Mobi.",
+            "categoria":"Biblioteca"
         },
         {
             "nombre": "Facialix",
