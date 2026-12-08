@@ -406,6 +406,129 @@ if (menuComenzaRecorrido && contenedorRecursos) {
 }
 
 // =====================================================================
+// 5.c) HERO DE CADA CATEGORÍA (los números salen del JSON)
+// =====================================================================
+
+// Cuenta los ítems válidos de una lista del JSON (sin repetidos).
+function contar(lista) {
+    if (!Array.isArray(lista)) return 0;
+    return quitarRepetidos(lista.filter((i) => esEnlaceSeguro(i.enlace))).length;
+}
+
+// En "titulo", cada parte es [texto, color]: "" = blanco, "azul" o "amarillo".
+const HEROES = {
+    eventos: {
+        badges: ["Comunidad IT", "Eventos"],
+        titulo: [["Eventos para ", ""], ["conectar ", "azul"], ["y ", ""], ["crecer", "amarillo"]],
+        descripcion: "Encontrá eventos del mundo IT para aprender, conocer gente y seguir creciendo en tecnología.",
+        stats: (d) => [{ valor: contar(d.eventos) + "", etiqueta: "Eventos" }]
+    },
+    recursos_opensource: {
+        badges: ["Open source", "Recursos"],
+        titulo: [["Recursos ", ""], ["open source ", "azul"], ["para ", ""], ["aprender", "amarillo"]],
+        descripcion: "Herramientas, repositorios y sitios abiertos para estudiar y practicar por tu cuenta.",
+        stats: (d) => [
+            { valor: contar(d.recursos_opensource) + "", etiqueta: "Recursos" },
+            { valor: "100%", etiqueta: "Open source" }
+        ]
+    },
+    universidades_gratuitas: {
+        badges: ["Orgullo Federal", "100% Gratuito"],
+        titulo: [["Universidades Públicas: ", ""], ["De Ushuaia ", "azul"], ["a ", ""], ["La Quiaca", "amarillo"]],
+        descripcion: "Explorá carreras de grado, licenciaturas, ingenierías y tecnicaturas públicas y no arancelas en cada rincón de nuestra patria, además de centros de formación profesional y laboral.",
+        stats: (d) => {
+            const unis = (d.universidades_gratuitas || []).filter((i) => i.universidad);
+            const nombresUnis = new Set(unis.map((i) => normalizar(i.universidad)));
+            const centros = (d.centros_formacion_profesional || []).length +
+                            (d.centro_formacion_laboral || []).length;
+            return [
+                { valor: nombresUnis.size + "+", etiqueta: "Universidades" },
+                { valor: unis.length + "+", etiqueta: "Carreras" },
+                { valor: centros + "+", etiqueta: "Centros de formación" }
+            ];
+        }
+    },
+    peliculas_series: {
+        badges: ["Cine y series", "Recomendados"],
+        titulo: [["Películas y ", ""], ["series ", "azul"], ["para ", ""], ["ver", "amarillo"]],
+        descripcion: "Una selección de películas y series relacionadas con el mundo de la tecnología.",
+        stats: (d) => [{ valor: contar(d.peliculas_series) + "", etiqueta: "Títulos" }]
+    },
+    cursos_gratuitos: {
+        badges: ["100% Gratuito", "Cursos"],
+        titulo: [["Cursos ", ""], ["gratuitos ", "azul"], ["para ", ""], ["capacitarte", "amarillo"]],
+        descripcion: "Cursos virtuales autoasistidos y también presenciales o virtuales sincrónicos para formarte en tecnología sin pagar.",
+        stats: (d) => {
+            const auto = contar(d.cursos_autoasistidos);
+            const sinc = contar(d.cursos_presenciales_o_virtuales_sincronicos);
+            return [
+                { valor: (auto + sinc) + "+", etiqueta: "Cursos" },
+                { valor: auto + "", etiqueta: "Autoasistidos" },
+                { valor: sinc + "", etiqueta: "Presenciales o sincrónicos" }
+            ];
+        }
+    }
+};
+
+const heroCategoria = document.createElement("section");
+heroCategoria.className = "hero-categoria";
+heroCategoria.hidden = true;
+
+function pintarHero(clave) {
+    const config = HEROES[clave];
+    if (!config) {
+        heroCategoria.hidden = true;
+        return;
+    }
+
+    const badges = document.createElement("div");
+    badges.className = "hero-badges";
+    config.badges.forEach((texto, i) => {
+        const b = document.createElement("span");
+        b.className = i === 0 ? "hero-badge hero-badge-acento" : "hero-badge";
+        b.textContent = texto;
+        badges.append(b);
+    });
+
+    const titulo = document.createElement("h1");
+    titulo.className = "hero-titulo";
+    config.titulo.forEach(([texto, color]) => {
+        const s = document.createElement("span");
+        if (color) s.className = "hero-" + color;
+        s.textContent = texto;
+        titulo.append(s);
+    });
+
+    const descripcion = document.createElement("p");
+    descripcion.className = "hero-descripcion";
+    descripcion.textContent = config.descripcion;
+
+    const texto = document.createElement("div");
+    texto.className = "hero-texto";
+    texto.append(badges, titulo, descripcion);
+
+    const stats = document.createElement("div");
+    stats.className = "hero-stats";
+    config.stats(datos).forEach(({ valor, etiqueta }, i) => {
+        const card = document.createElement("div");
+        card.className = "hero-stat";
+        const v = document.createElement("strong");
+        v.textContent = valor;
+        if (i === 0) v.className = "hero-azul";
+        const e = document.createElement("span");
+        e.textContent = etiqueta;
+        card.append(v, e);
+        stats.append(card);
+    });
+
+    heroCategoria.replaceChildren(texto, stats);
+    heroCategoria.hidden = false;
+}
+
+// Va justo debajo del menú (arriba de los filtros)
+if (menuComenzaRecorrido) menuComenzaRecorrido.after(heroCategoria);
+
+// =====================================================================
 // 6) UNIVERSIDADES
 // =====================================================================
 
@@ -697,8 +820,9 @@ function mostrarCategoria(clave) {
     if (!contenedorRecursos) return;
 
     // Anoto en qué categoría está el usuario (para recordarla al recargar)
-    categoriaActual = clave;
+        categoriaActual = clave;
     guardarEstado();
+    pintarHero(clave); 
 
     const esUniversidades = clave === CLAVE_UNIVERSIDADES;
     contenedorRecursos.classList.toggle("modo-universidades", esUniversidades);
