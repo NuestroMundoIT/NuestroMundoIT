@@ -859,9 +859,9 @@ footer {
   flex-direction: column;
   gap: 12px;
   width: 100%;
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 10px 20px;
+  max-width: none;              
+  margin: 0;
+  padding: 10px clamp(20px, 4vw, 60px);
 }
 
 .filtro-Regiónes[hidden],
@@ -1068,9 +1068,9 @@ footer {
   align-items: center;
   gap: 40px;
   width: 100%;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 30px 20px;
+  max-width: none;              
+  margin: 0;
+  padding: 30px clamp(20px, 4vw, 60px);
   text-align: left;
 }
 
