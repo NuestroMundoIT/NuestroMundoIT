@@ -7531,7 +7531,7 @@
             "nombre": "Biblioteca Abierta",
             "enlace": "https://openlibrary.org/",
             "aclaracion": "proyecto de acceso abierto de la organización sin ánimo de lucro Archivo de Internet. Un catalogo para cada libro jamás publicado.",
-            "categoria":"Biblioteca universitaria"
+            "categoria":"Biblioteca"
         },
         {
             "nombre": "Internet Archive",
@@ -7541,7 +7541,8 @@
         {
             "nombre": "Biblioteca Científica Electrónica en Línea",
             "enlace": "https://www.scielo.org/es/",
-            "aclaracion": "Scientific Electronic Library Online es una biblioteca electrónica que conforma una red iberoamericana de colecciones de revistas científicas en texto completo y con acceso abierto, libre y gratuito."
+            "aclaracion": "Scientific Electronic Library Online es una biblioteca electrónica que conforma una red iberoamericana de colecciones de revistas científicas en texto completo y con acceso abierto, libre y gratuito.",
+            "categoria":"Biblioteca"
         },
         {
             "nombre": "educ.ar portal",
@@ -7552,12 +7553,13 @@
             "nombre": "Repositorio Digital Institucional de la Universidad de Buenos Aires",
             "enlace": "https://repositoriouba.sisbi.uba.ar/gsdl/cgi-bin/library.cgi?a=p&p=home&l=es&w=utf-8",
             "aclaracion": "El repositorio es libre y gratuito y los contenidos se ponen a disposición de los usuarios para uso privado o con fines de investigación y educativos.",
-            "categoria":"Biblioteca universitaria"
+            "categoria":"Biblioteca"
         },
         {
             "nombre": "Repositorio Digital de Acceso Abierto",
             "enlace": "https://repositorio.unahur.edu.ar/home",
-            "aclaracion": "Publicaciones científicas y académicas estén disponibles de forma gratuita y sin restricciones en internet para cualquier persona."
+            "aclaracion": "Publicaciones científicas y académicas estén disponibles de forma gratuita y sin restricciones en internet para cualquier persona.",
+            "categoria":"Biblioteca"
         },
         {
             "nombre": "Proyecto Gutenberg",
