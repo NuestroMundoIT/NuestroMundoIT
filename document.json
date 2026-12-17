@@ -8365,53 +8365,25 @@
     ],
     "peliculas_series": [
         {
-            "nombre": "The Social Network",
-            "enlace": "https://www.imdb.com/title/tt1285016/",
-            "aclaracion": "La historia de cómo nació Facebook en una habitación de universidad y los conflictos legales que surgieron con su crecimiento.",
-            "categoria": "Película",
-            "anio": "2010"
+            "nombre": "The Playlist",
+            "enlace": "https://www.imdb.com/find/?q=The+Playlist+2022",
+            "aclaracion": "Miniserie sobre cómo nació Spotify y los desafíos legales, técnicos y comerciales del streaming musical.",
+            "categoria": "Serie",
+            "anio": "2022"
         },
         {
-            "nombre": "The Imitation Game",
-            "enlace": "https://www.imdb.com/title/tt2084970/",
-            "aclaracion": "Biografía de Alan Turing y el equipo que logró descifrar el código Enigma durante la Segunda Guerra Mundial, clave para la computación moderna.",
-            "categoria": "Película",
-            "anio": "2014"
+            "nombre": "Mr. Robot",
+            "enlace": "https://www.imdb.com/title/tt4158110/",
+            "aclaracion": "Serie destacada por su realismo técnico en ciberseguridad, ingeniería social y hacking ético.",
+            "categoria": "Serie",
+            "anio": "2015–2019"
         },
         {
-            "nombre": "Pirates of Silicon Valley",
-            "enlace": "https://www.imdb.com/title/tt0168122/",
-            "aclaracion": "Clásico sobre la rivalidad histórica entre Steve Jobs (Apple) y Bill Gates (Microsoft) en los inicios de la informática personal.",
+            "nombre": "Volver al Futuro (Saga)",
+            "enlace": "https://www.imdb.com/find/?q=Back+to+the+Future",
+            "aclaracion": "Trilogía clásica de ciencia ficción y viajes en el tiempo protagonizada por Marty McFly y Doc Brown.",
             "categoria": "Película",
-            "anio": "1999"
-        },
-        {
-            "nombre": "Hidden Figures",
-            "enlace": "https://www.imdb.com/title/tt4846340/",
-            "aclaracion": "La historia real de las matemáticas afroamericanas que hicieron posible los primeros vuelos espaciales de la NASA.",
-            "categoria": "Película",
-            "anio": "2016"
-        },
-        {
-            "nombre": "Ex Machina",
-            "enlace": "https://www.imdb.com/title/tt0470752/",
-            "aclaracion": "Thriller de ciencia ficción centrado en el test de Turing, la inteligencia artificial y los límites éticos de la tecnología.",
-            "categoria": "Película",
-            "anio": "2014"
-        },
-        {
-            "nombre": "Her",
-            "enlace": "https://www.imdb.com/title/tt1798709/",
-            "aclaracion": "Reflexión sobre el vínculo humano con los asistentes de inteligencia artificial y la tecnología conversacional.",
-            "categoria": "Película",
-            "anio": "2013"
-        },
-        {
-            "nombre": "WarGames",
-            "enlace": "https://www.imdb.com/title/tt0086567/",
-            "aclaracion": "Un joven entusiasta de la informática accede por accidente a una supercomputadora militar y desata una crisis global.",
-            "categoria": "Película",
-            "anio": "1983"
+            "anio": "1985–1990"
         },
         {
             "nombre": "The Matrix",
@@ -8421,13 +8393,6 @@
             "anio": "1999"
         },
         {
-            "nombre": "Snowden",
-            "enlace": "https://www.imdb.com/title/tt3774114/",
-            "aclaracion": "Basada en hechos reales sobre el exanalista de la NSA que filtró documentos sobre vigilancia masiva digital.",
-            "categoria": "Película",
-            "anio": "2016"
-        },
-        {
             "nombre": "Jobs",
             "enlace": "https://www.imdb.com/title/tt2357129/",
             "aclaracion": "Recorrido por la vida y carrera de Steve Jobs desde el garaje hasta convertir a Apple en un gigante tecnológico.",
@@ -8435,11 +8400,277 @@
             "anio": "2013"
         },
         {
-            "nombre": "Mr. Robot",
-            "enlace": "https://www.imdb.com/title/tt4158110/",
-            "aclaracion": "Serie destacada por su realismo técnico en ciberseguridad, ingeniería social y hacking ético.",
-            "categoria": "Serie",
-            "anio": "2015–2019"
+            "nombre": "Blade Runner",
+            "enlace": "https://www.imdb.com/find/?q=Blade+Runner+1982",
+            "aclaracion": "Neo-noir de ciencia ficción sobre androides replicantes, identidad humana y tecnología en un futuro distópico.",
+            "categoria": "Película",
+            "anio": "1982"
+        },
+        {
+            "nombre": "Hackers",
+            "enlace": "https://www.imdb.com/find/?q=Hackers+1995",
+            "aclaracion": "Película noventosa de culto sobre adolescentes expertos en informática que descubren una conspiración corporativa.",
+            "categoria": "Película",
+            "anio": "1995"
+        },
+        {
+            "nombre": "Who Am I",
+            "enlace": "https://www.imdb.com/find/?q=Who+Am+I+2014",
+            "aclaracion": "Thriller alemán sobre un joven programador que se une a un grupo de hackers en busca de notoriedad mundial.",
+            "categoria": "Película",
+            "anio": "2014"
+        },
+        {
+            "nombre": "Snowden",
+            "enlace": "https://www.imdb.com/title/tt3774114/",
+            "aclaracion": "Basada en hechos reales sobre el exanalista de la NSA que filtró documentos sobre vigilancia masiva digital.",
+            "categoria": "Película",
+            "anio": "2016"
+        },
+        {
+            "nombre": "La red social",
+            "enlace": "https://www.imdb.com/title/tt1285016/",
+            "aclaracion": "La historia de cómo nació Facebook en una habitación de universidad y los conflictos legales que surgieron con su crecimiento.",
+            "categoria": "Película",
+            "anio": "2010"
+        },
+        {
+            "nombre": "Código Enigma",
+            "enlace": "https://www.imdb.com/title/tt2084970/",
+            "aclaracion": "Biografía de Alan Turing y el equipo que logró descifrar el código Enigma durante la Segunda Guerra Mundial.",
+            "categoria": "Película",
+            "anio": "2014"
+        },
+        {
+            "nombre": "Marvel y DC (Universos)",
+            "enlace": "https://www.imdb.com/find/?q=Marvel+DC",
+            "aclaracion": "Todas las películas y series de superhéroes de Marvel y DC, con fuerte presencia de tecnología, ingeniería y ciencia ficción.",
+            "categoria": "Película",
+            "anio": "Saga"
+        },
+        {
+            "nombre": "Star Wars (Saga)",
+            "enlace": "https://www.imdb.com/find/?q=Star+Wars",
+            "aclaracion": "Saga épica de ciencia ficción y fantasía espacial que marcó la cultura pop y los efectos visuales digitales.",
+            "categoria": "Película",
+            "anio": "Saga"
+        },
+        {
+            "nombre": "Número 9",
+            "enlace": "https://www.imdb.com/find/?q=9+2009+animation",
+            "aclaracion": "Película animada postapocalíptica en la que muñecos de trapo enfrentan a máquinas creadas por la humanidad.",
+            "categoria": "Película",
+            "anio": "2009"
+        },
+        {
+            "nombre": "Terminator (Saga)",
+            "enlace": "https://www.imdb.com/find/?q=The+Terminator",
+            "aclaracion": "Saga clásica sobre inteligencia artificial rebelde (Skynet), viajes en el tiempo y la lucha entre humanos y máquinas.",
+            "categoria": "Película",
+            "anio": "Saga"
+        },
+        {
+            "nombre": "Her",
+            "enlace": "https://www.imdb.com/title/tt1798709/",
+            "aclaracion": "Reflexión sobre el vínculo humano con los asistentes de inteligencia artificial y la tecnología conversacional.",
+            "categoria": "Película",
+            "anio": "2013"
+        },
+        {
+            "nombre": "Inteligencia artificial",
+            "enlace": "https://www.imdb.com/find/?q=A.I.+Artificial+Intelligence+2001",
+            "aclaracion": "Historia de un niño robótico diseñado para amar que busca convertirse en humano.",
+            "categoria": "Película",
+            "anio": "2001"
+        },
+        {
+            "nombre": "El hombre bicentenario",
+            "enlace": "https://www.imdb.com/find/?q=Bicentennial+Man+1999",
+            "aclaracion": "Un robot doméstico desarrolla emociones y curiosidad a lo largo de dos siglos buscando su lugar en la humanidad.",
+            "categoria": "Película",
+            "anio": "1999"
+        },
+        {
+            "nombre": "Madre/Androide",
+            "enlace": "https://www.imdb.com/find/?q=Mother+Android+2021",
+            "aclaracion": "Drama de supervivencia en un mundo donde los androides de compañía se rebelan contra los humanos.",
+            "categoria": "Película",
+            "anio": "2021"
+        },
+        {
+            "nombre": "Yo, robot",
+            "enlace": "https://www.imdb.com/find/?q=I+Robot+2004",
+            "aclaracion": "Un detective investiga un crimen aparentemente cometido por un robot, cuestionando las leyes de la robótica.",
+            "categoria": "Película",
+            "anio": "2004"
+        },
+        {
+            "nombre": "Lucy",
+            "enlace": "https://www.imdb.com/find/?q=Lucy+2014",
+            "aclaracion": "Acción y ciencia ficción sobre el potencial cerebral, el procesamiento de información y la conciencia humana.",
+            "categoria": "Película",
+            "anio": "2014"
+        },
+        {
+            "nombre": "M3GAN",
+            "enlace": "https://www.imdb.com/find/?q=M3GAN+2022",
+            "aclaracion": "Una ingeniera crea una muñeca con inteligencia artificial avanzada que lleva su instinto de protección al extremo.",
+            "categoria": "Película",
+            "anio": "2022"
+        },
+        {
+            "nombre": "El efecto mariposa",
+            "enlace": "https://www.imdb.com/find/?q=The+Butterfly+Effect+2004",
+            "aclaracion": "Un joven descubre que puede alterar recuerdos del pasado, desencadenando consecuencias inesperadas en el presente.",
+            "categoria": "Película",
+            "anio": "2004"
+        },
+        {
+            "nombre": "Primer",
+            "enlace": "https://www.imdb.com/find/?q=Primer+2004",
+            "aclaracion": "Thriller independiente de ciencia ficción sobre dos ingenieros que construyen por accidente una máquina del tiempo.",
+            "categoria": "Película",
+            "anio": "2004"
+        },
+        {
+            "nombre": "Coherence",
+            "enlace": "https://www.imdb.com/find/?q=Coherence+2013",
+            "aclaracion": "Durante el paso de un cometa, un grupo de amigos en una cena empieza a experimentar realidades paralelas.",
+            "categoria": "Película",
+            "anio": "2013"
+        },
+        {
+            "nombre": "Proyecto Almanaque",
+            "enlace": "https://www.imdb.com/find/?q=Project+Almanac+2015",
+            "aclaracion": "Un grupo de adolescentes encuentra planos para construir una máquina del tiempo y enfrenta las consecuencias de usarla.",
+            "categoria": "Película",
+            "anio": "2015"
+        },
+        {
+            "nombre": "Déjà Vu",
+            "enlace": "https://www.imdb.com/find/?q=Deja+Vu+2006",
+            "aclaracion": "Un agente federal utiliza una tecnología experimental de vigilancia temporal para intentar evitar un atentado.",
+            "categoria": "Película",
+            "anio": "2006"
+        },
+        {
+            "nombre": "Ghost in the Shell",
+            "enlace": "https://www.imdb.com/find/?q=Ghost+in+the+Shell",
+            "aclaracion": "Obra fundamental del cyberpunk sobre cíborgs, hackers de la mente y la frontera entre conciencia y software.",
+            "categoria": "Película",
+            "anio": "1995"
+        },
+        {
+            "nombre": "Paprika",
+            "enlace": "https://www.imdb.com/find/?q=Paprika+2006",
+            "aclaracion": "Anime de ciencia ficción en el que un dispositivo permite entrar a los sueños de las personas para realizar terapias.",
+            "categoria": "Película",
+            "anio": "2006"
+        },
+        {
+            "nombre": "El quinto poder",
+            "enlace": "https://www.imdb.com/find/?q=The+Fifth+Estate+2013",
+            "aclaracion": "Drama sobre los inicios de WikiLeaks, las filtraciones digitales y el debate sobre la privacidad y la información.",
+            "categoria": "Película",
+            "anio": "2013"
+        },
+        {
+            "nombre": "Piso 13",
+            "enlace": "https://www.imdb.com/find/?q=The+Thirteenth+Floor+1999",
+            "aclaracion": "Un desarrollador de realidad virtual investiga un asesinato que pone en duda si su propio mundo es una simulación.",
+            "categoria": "Película",
+            "anio": "1999"
+        },
+        {
+            "nombre": "Ready Player One: Comienza el juego",
+            "enlace": "https://www.imdb.com/find/?q=Ready+Player+One+2018",
+            "aclaracion": "Aventura futurista dentro de un enorme mundo de realidad virtual repleto de cultura gamer y tecnología.",
+            "categoria": "Película",
+            "anio": "2018"
+        },
+        {
+            "nombre": "Avalon",
+            "enlace": "https://www.imdb.com/find/?q=Avalon+2001",
+            "aclaracion": "Thriller de ciencia ficción centrado en un videojuego clandestino de realidad virtual y sus efectos en los jugadores.",
+            "categoria": "Película",
+            "anio": "2001"
+        },
+        {
+            "nombre": "Código fuente",
+            "enlace": "https://www.imdb.com/find/?q=Source+Code+2011",
+            "aclaracion": "Un soldado revive los últimos minutos de otra persona en una simulación para evitar un atentado en un tren.",
+            "categoria": "Película",
+            "anio": "2011"
+        },
+        {
+            "nombre": "El juego de Ender",
+            "enlace": "https://www.imdb.com/find/?q=Enders+Game+2013",
+            "aclaracion": "Jóvenes brillantes entrenan con simulaciones tácticas avanzadas para defender a la Tierra de una invasión.",
+            "categoria": "Película",
+            "anio": "2013"
+        },
+        {
+            "nombre": "eXistenZ",
+            "enlace": "https://www.imdb.com/find/?q=eXistenZ+1999",
+            "aclaracion": "Thriller de David Cronenberg sobre un videojuego inmersivo que borra el límite entre realidad y simulación.",
+            "categoria": "Película",
+            "anio": "1999"
+        },
+        {
+            "nombre": "Tron: El legado",
+            "enlace": "https://www.imdb.com/find/?q=Tron+Legacy+2010",
+            "aclaracion": "Un joven entra al universo digital creado por su padre para rescatarlo de un sistema informático hostil.",
+            "categoria": "Película",
+            "anio": "2010"
+        },
+        {
+            "nombre": "Abre los ojos",
+            "enlace": "https://www.imdb.com/find/?q=Abre+los+ojos+1997",
+            "aclaracion": "Thriller español de Alejandro Amenábar sobre percepción, memoria y realidad simulada.",
+            "categoria": "Película",
+            "anio": "1997"
+        },
+        {
+            "nombre": "Vanilla Sky",
+            "enlace": "https://www.imdb.com/find/?q=Vanilla+Sky+2001",
+            "aclaracion": "Remake estadounidense de Abre los ojos sobre identidad, recuerdos y experiencias virtuales inducidas.",
+            "categoria": "Película",
+            "anio": "2001"
+        },
+        {
+            "nombre": "Serenity",
+            "enlace": "https://www.imdb.com/find/?q=Serenity+2005",
+            "aclaracion": "Película de ciencia ficción espacial basada en la serie Firefly, con acción, conspiraciones y tecnología futurista.",
+            "categoria": "Película",
+            "anio": "2005"
+        },
+        {
+            "nombre": "Nerve: Un juego sin reglas",
+            "enlace": "https://www.imdb.com/find/?q=Nerve+2016",
+            "aclaracion": "Un peligroso juego en línea de retos en vivo muestra el lado oscuro de las redes sociales y el anonimato.",
+            "categoria": "Película",
+            "anio": "2016"
+        },
+        {
+            "nombre": "Gamer: Juego de terror",
+            "enlace": "https://www.imdb.com/find/?q=Gamer+2009",
+            "aclaracion": "En un futuro cercano, jugadores controlan mentalmente a personas reales dentro de un juego multijugador.",
+            "categoria": "Película",
+            "anio": "2009"
+        },
+        {
+            "nombre": "Miniespías 3-D: Game Over",
+            "enlace": "https://www.imdb.com/find/?q=Spy+Kids+3+Game+Over+2003",
+            "aclaracion": "Aventura familiar donde los protagonistas deben ingresar a un videojuego de realidad virtual para salvar el día.",
+            "categoria": "Película",
+            "anio": "2003"
+        },
+        {
+            "nombre": "Free Guy: Tomando el control",
+            "enlace": "https://www.imdb.com/find/?q=Free+Guy+2021",
+            "aclaracion": "Comedia de acción sobre un personaje secundario de un videojuego que descubre su propia conciencia.",
+            "categoria": "Película",
+            "anio": "2021"
         },
         {
             "nombre": "Silicon Valley",
@@ -8456,6 +8687,153 @@
             "anio": "2014–2017"
         },
         {
+            "nombre": "Devs",
+            "enlace": "https://www.imdb.com/title/tt8134186/",
+            "aclaracion": "Miniserie de suspenso enfocada en una división secreta de computación cuántica dentro de una empresa tecnológica.",
+            "categoria": "Serie",
+            "anio": "2020"
+        },
+        {
+            "nombre": "Blackhat: Amenaza en la red",
+            "enlace": "https://www.imdb.com/find/?q=Blackhat+2015",
+            "aclaracion": "Un ciberdelincuente es liberado temporalmente para colaborar en la búsqueda de una red global de hackers.",
+            "categoria": "Película",
+            "anio": "2015"
+        },
+        {
+            "nombre": "Citizenfour",
+            "enlace": "https://www.imdb.com/find/?q=Citizenfour+2014",
+            "aclaracion": "Documental ganador del Oscar que registra en tiempo real las revelaciones de Edward Snowden sobre espionaje digital.",
+            "categoria": "Película",
+            "anio": "2014"
+        },
+        {
+            "nombre": "Dark City",
+            "enlace": "https://www.imdb.com/find/?q=Dark+City+1998",
+            "aclaracion": "Clásico de ciencia ficción oscura sobre una ciudad donde los recuerdos y la realidad se alteran cada noche.",
+            "categoria": "Película",
+            "anio": "1998"
+        },
+        {
+            "nombre": "Elysium",
+            "enlace": "https://www.imdb.com/find/?q=Elysium+2013",
+            "aclaracion": "Distopía de ciencia ficción sobre desigualdad social, biotecnología y sistemas de seguridad futuristas.",
+            "categoria": "Película",
+            "anio": "2013"
+        },
+        {
+            "nombre": "Robot salvaje",
+            "enlace": "https://www.imdb.com/find/?q=The+Wild+Robot+2024",
+            "aclaracion": "Historia animada de una unidad robótica que aprende a sobrevivir y convivir con la naturaleza en una isla.",
+            "categoria": "Película",
+            "anio": "2024"
+        },
+        {
+            "nombre": "El gigante de hierro",
+            "enlace": "https://www.imdb.com/find/?q=The+Iron+Giant+1999",
+            "aclaracion": "Clásico animado sobre la amistad entre un niño y un robot gigante proveniente del espacio.",
+            "categoria": "Película",
+            "anio": "1999"
+        },
+        {
+            "nombre": "WALL-E",
+            "enlace": "https://www.imdb.com/find/?q=WALL-E+2008",
+            "aclaracion": "Un pequeño robot recolector de residuos descubre la esperanza para una Tierra abandonada y una humanidad hiperdependiente de la tecnología.",
+            "categoria": "Película",
+            "anio": "2008"
+        },
+        {
+            "nombre": "Descubriendo a los Robinsons",
+            "enlace": "https://www.imdb.com/find/?q=Meet+the+Robinsons+2007",
+            "aclaracion": "Comedia animada sobre inventores, creatividad, ciencia y viajes al futuro.",
+            "categoria": "Película",
+            "anio": "2007"
+        },
+        {
+            "nombre": "Ron da error",
+            "enlace": "https://www.imdb.com/find/?q=Rons+Gone+Wrong+2021",
+            "aclaracion": "Sátira animada sobre redes sociales, algoritmos de amistad y un robot compañero que funciona distinto.",
+            "categoria": "Película",
+            "anio": "2021"
+        },
+        {
+            "nombre": "Atlantis: El imperio perdido",
+            "enlace": "https://www.imdb.com/find/?q=Atlantis+The+Lost+Empire+2001",
+            "aclaracion": "Aventura animada que combina exploración científica, lingüística e ingeniería en busca de una civilización perdida.",
+            "categoria": "Película",
+            "anio": "2001"
+        },
+        {
+            "nombre": "El planeta del tesoro",
+            "enlace": "https://www.imdb.com/find/?q=Treasure+Planet+2002",
+            "aclaracion": "Reimaginación espacial del clásico literario con naves, robótica y tecnología retrofuturista.",
+            "categoria": "Película",
+            "anio": "2002"
+        },
+        {
+            "nombre": "Lightyear",
+            "enlace": "https://www.imdb.com/find/?q=Lightyear+2022",
+            "aclaracion": "Aventura espacial centrada en exploración, dilatación temporal y tecnología de vuelo interestelar.",
+            "categoria": "Película",
+            "anio": "2022"
+        },
+        {
+            "nombre": "Love, Death & Robots",
+            "enlace": "https://www.imdb.com/find/?q=Love+Death+and+Robots",
+            "aclaracion": "Antología animada para adultos con cortos de ciencia ficción, inteligencia artificial, cibernética y futuros posibles.",
+            "categoria": "Serie",
+            "anio": "2019–presente"
+        },
+        {
+            "nombre": "Tech Billionaires",
+            "enlace": "https://www.imdb.com/find/?q=Tech+Billionaires",
+            "aclaracion": "Documental centrado en los grandes referentes y empresas que transformaron la industria tecnológica global.",
+            "categoria": "Película",
+            "anio": "Doc"
+        },
+        {
+            "nombre": "iBoy",
+            "enlace": "https://www.imdb.com/find/?q=iBoy+2017",
+            "aclaracion": "Un adolescente adquiere habilidades para interactuar con dispositivos digitales tras un accidente con su teléfono.",
+            "categoria": "Película",
+            "anio": "2017"
+        },
+        {
+            "nombre": "Sin rastros",
+            "enlace": "https://www.imdb.com/find/?q=Untraceable+2008",
+            "aclaracion": "Thriller policial sobre la investigación de delitos transmitidos en vivo a través de internet.",
+            "categoria": "Película",
+            "anio": "2008"
+        },
+        {
+            "nombre": "Criptoboy",
+            "enlace": "https://www.imdb.com/find/?q=Crypto+Boy+2023",
+            "aclaracion": "Un joven repartidor se sumerge en el mundo de las criptomonedas buscando un futuro financiero distinto.",
+            "categoria": "Película",
+            "anio": "2023"
+        },
+        {
+            "nombre": "Cyberbunker",
+            "enlace": "https://www.imdb.com/find/?q=Cyberbunker+2023",
+            "aclaracion": "Documental sobre el grupo que montó un centro de servidores subterráneo para alojar sitios de la web oscura.",
+            "categoria": "Película",
+            "anio": "2023"
+        },
+        {
+            "nombre": "Biohackers",
+            "enlace": "https://www.imdb.com/find/?q=Biohackers+2020",
+            "aclaracion": "Serie alemana sobre biotecnología, manipulación genética y ética científica dentro de una universidad.",
+            "categoria": "Serie",
+            "anio": "2020–2021"
+        },
+        {
+            "nombre": "Control Z",
+            "enlace": "https://www.imdb.com/find/?q=Control+Z+2020",
+            "aclaracion": "Serie juvenil mexicana donde un hacker anónimo expone secretos de estudiantes a través de sus dispositivos.",
+            "categoria": "Serie",
+            "anio": "2020–2022"
+        },
+        {
             "nombre": "Black Mirror",
             "enlace": "https://www.imdb.com/title/tt2085059/",
             "aclaracion": "Antología que explora el impacto social, psicológico y ético de la tecnología moderna y futura.",
@@ -8463,18 +8841,102 @@
             "anio": "2011–presente"
         },
         {
-            "nombre": "The IT Crowd",
-            "enlace": "https://www.imdb.com/title/tt0487831/",
-            "aclaracion": "Comedia británica sobre el día a día de un equipo de soporte técnico encerrado en el sótano de una empresa.",
+            "nombre": "El arte del espionaje",
+            "enlace": "https://www.imdb.com/find/?q=Spycraft+2021",
+            "aclaracion": "Docuserie sobre la evolución tecnológica de las herramientas y técnicas de espionaje a lo largo de la historia.",
             "categoria": "Serie",
-            "anio": "2006–2013"
+            "anio": "2021"
         },
         {
-            "nombre": "Devs",
-            "enlace": "https://www.imdb.com/title/tt8134186/",
-            "aclaracion": "Miniserie de suspenso enfocada en una división secreta de computación cuántica dentro de una empresa tecnológica.",
+            "nombre": "Día Cero",
+            "enlace": "https://www.imdb.com/find/?q=Zero+Day+2025",
+            "aclaracion": "Thriller político centrado en la investigación de un ciberataque devastador contra infraestructuras críticas.",
             "categoria": "Serie",
-            "anio": "2020"
+            "anio": "2025"
+        },
+        {
+            "nombre": "Una película de Minecraft",
+            "enlace": "https://www.imdb.com/find/?q=A+Minecraft+Movie+2025",
+            "aclaracion": "Aventura basada en el popular videojuego sandbox de construcción, programación redstone y exploración.",
+            "categoria": "Película",
+            "anio": "2025"
+        },
+        {
+            "nombre": "Resistencia",
+            "enlace": "https://www.imdb.com/find/?q=The+Creator+2023",
+            "aclaracion": "Ciencia ficción sobre un conflicto futuro entre la humanidad y las fuerzas de la inteligencia artificial.",
+            "categoria": "Película",
+            "anio": "2023"
+        },
+        {
+            "nombre": "Estado Eléctrico",
+            "enlace": "https://www.imdb.com/find/?q=The+Electric+State+2025",
+            "aclaracion": "Aventura retrofuturista sobre una joven y un robot que recorren un mundo marcado por una rebelión de máquinas.",
+            "categoria": "Película",
+            "anio": "2025"
+        },
+        {
+            "nombre": "Robot 7723",
+            "enlace": "https://www.imdb.com/find/?q=Next+Gen+2018",
+            "aclaracion": "Película animada donde una niña solitaria forma un vínculo con un robot avanzado de última generación.",
+            "categoria": "Película",
+            "anio": "2018"
+        },
+        {
+            "nombre": "La familia Mitchell vs. las máquinas",
+            "enlace": "https://www.imdb.com/find/?q=The+Mitchells+vs+the+Machines+2021",
+            "aclaracion": "Comedia animada sobre una familia que intenta salvar al mundo durante un levantamiento global de dispositivos inteligentes.",
+            "categoria": "Película",
+            "anio": "2021"
+        },
+        {
+            "nombre": "Edén",
+            "enlace": "https://www.imdb.com/find/?q=Eden+2021+anime",
+            "aclaracion": "Serie animada en la que dos robots crían a una niña humana en un mundo donde la humanidad desapareció.",
+            "categoria": "Serie",
+            "anio": "2021"
+        },
+        {
+            "nombre": "Bigbug",
+            "enlace": "https://www.imdb.com/find/?q=Bigbug+2022",
+            "aclaracion": "Comedia francesa de ciencia ficción donde unos robots domésticos encierran a sus dueños para protegerlos.",
+            "categoria": "Película",
+            "anio": "2022"
+        },
+        {
+            "nombre": "Chappie",
+            "enlace": "https://www.imdb.com/find/?q=Chappie+2015",
+            "aclaracion": "Un robot policial reprogramado desarrolla conciencia propia y capacidad de aprender como un ser humano.",
+            "categoria": "Película",
+            "anio": "2015"
+        },
+        {
+            "nombre": "Nos vemos ayer",
+            "enlace": "https://www.imdb.com/find/?q=See+You+Yesterday+2019",
+            "aclaracion": "Dos jóvenes genios científicos construyen mochilas para viajar en el tiempo e intentar evitar una tragedia.",
+            "categoria": "Película",
+            "anio": "2019"
+        },
+        {
+            "nombre": "Star Trek",
+            "enlace": "https://www.imdb.com/find/?q=Star+Trek",
+            "aclaracion": "Franquicia icónica de ciencia ficción y exploración espacial que inspiró innumerables avances tecnológicos reales.",
+            "categoria": "Serie",
+            "anio": "Saga"
+        },
+        {
+            "nombre": "Ex Machina",
+            "enlace": "https://www.imdb.com/title/tt0470752/",
+            "aclaracion": "Thriller de ciencia ficción centrado en el test de Turing, la inteligencia artificial y los límites éticos de la tecnología.",
+            "categoria": "Película",
+            "anio": "2014"
+        },
+        {
+            "nombre": "2001: Odisea del espacio",
+            "enlace": "https://www.imdb.com/find/?q=2001+A+Space+Odyssey+1968",
+            "aclaracion": "Obra maestra de Stanley Kubrick sobre evolución humana, exploración espacial y la emblemática IA HAL 9000.",
+            "categoria": "Película",
+            "anio": "1968"
         }
     ]
 }
