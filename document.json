@@ -7947,7 +7947,8 @@
         {
             "nombre": "educ.ar portal",
             "enlace": "https://www.educ.ar/recursos",
-            "aclaracion": "portal educativo de la Secretaría de Educación dependiente del Ministerio de Capital Humano y se propone proveer a toda la comunidad educativa de recursos digitales seleccionados y especializados para mejorar los procesos pedagógicos"
+            "aclaracion": "portal educativo de la Secretaría de Educación dependiente del Ministerio de Capital Humano y se propone proveer a toda la comunidad educativa de recursos digitales seleccionados y especializados para mejorar los procesos pedagógicos",
+            "categoria": "Educacion"
         },
         {
             "nombre": "Repositorio Digital Institucional de la Universidad de Buenos Aires",
@@ -7970,7 +7971,8 @@
         {
             "nombre": "ebookfoundation",
             "enlace": "https://ebookfoundation.github.io/free-programming-books/books/free-programming-books-es.html",
-            "aclaracion": ""
+            "aclaracion": "Colección colaborativa y de código abierto de libros y recursos gratuitos sobre programación en español.",
+            "categoria": "Programacion"
         },
         {
             "nombre": "OpenLibro",
@@ -7987,28 +7989,32 @@
         {
             "nombre": "UTNianos",
             "enlace": "https://utnianos.com.ar/",
-            "aclaracion": " es una comunidad y un foro de discusión en línea (utnianos.com.ar) creado por y para estudiantes, docentes y colaboradores de la Universidad Tecnológica Nacional (UTN) de Argentina"
+            "aclaracion": "es una comunidad y un foro de discusión en línea (utnianos.com.ar) creado por y para estudiantes, docentes y colaboradores de la Universidad Tecnológica Nacional (UTN) de Argentina",
+            "categoria": "Comunidad"
         },
         {
             "nombre": "JSTOR",
             "enlace": "https://www.jstor.org/",
-            "aclaracion": "JSTOR reúne revistas revisadas por pares, libros electrónicos académicos, fuentes primarias y millones de imágenes en una plataforma segura. Como socio sin fines de lucro de bibliotecas, museos y editoriales, seleccionamos y preservamos el contenido para que los enlaces se mantengan estables y las citas sean fiables. "
+            "aclaracion": "JSTOR reúne revistas revisadas por pares, libros electrónicos académicos, fuentes primarias y millones de imágenes en una plataforma segura. Como socio sin fines de lucro de bibliotecas, museos y editoriales, seleccionamos y preservamos el contenido para que los enlaces se mantengan estables y las citas sean fiables.",
+            "categoria": "Biblioteca"
         },
         {
             "nombre": "Standard Ebooks",
             "enlace": "https://standardebooks.org/",
-            "aclaracion": "Libros electrónicos gratuitos y sin restricciones, cuidadosamente elaborados para el verdadero amante de la lectura."
+            "aclaracion": "Libros electrónicos gratuitos y sin restricciones, cuidadosamente elaborados para el verdadero amante de la lectura.",
+            "categoria": "Biblioteca"
         },
         {
             "nombre": "Open Textbook Library",
             "enlace": "https://open.umn.edu/opentextbooks/",
-            "aclaracion": "La Biblioteca de Libros de Texto Abiertos, que actualmente ofrece 1887 libros de texto abiertos, cuenta con el apoyo de la Red de Educación Abierta. Los libros de texto de acceso abierto son licenciados por autores y editores para su uso y adaptación gratuitos. Descárguelos, edítelos y distribúyalos sin costo alguno.",
+            "aclaracion": "La Biblioteca de Libros de Texto Abiertos, que ofrece libros de texto abiertos, cuenta con el apoyo de la Red de Educación Abierta. Los libros de texto de acceso abierto son licenciados por autores y editores para su uso y adaptación gratuitos. Descárguelos, edítelos y distribúyalos sin costo alguno.",
             "categoria": "Biblioteca"
         },
         {
             "nombre": "OAPEN Library",
             "enlace": "https://www.oapen.org/",
-            "aclaracion": "OAPEN conecta a bibliotecas  , editores  , investigadores  y financiadores  con una infraestructura global para libros de acceso abierto revisados ​​por pares, con el fin de impulsar la investigación y el bien público."
+            "aclaracion": "OAPEN conecta a bibliotecas, editores, investigadores y financiadores con una infraestructura global para libros de acceso abierto revisados por pares, con el fin de impulsar la investigación y el bien público.",
+            "categoria": "Biblioteca"
         },
         {
             "nombre": "Textos.info",
@@ -8019,12 +8025,92 @@
         {
             "nombre": "Facialix",
             "enlace": "https://facialix.com/",
-            "aclaracion": "Facialix es un sitio de noticias especializado en ciencia, tecnología y oportunidades educativas como cursos gratuitos y certificaciones."
+            "aclaracion": "Facialix es un sitio de noticias especializado en ciencia, tecnología y oportunidades educativas como cursos gratuitos y certificaciones.",
+            "categoria": "Educacion"
         },
         {
-            "nombre": "",
-            "enlace": "",
-            "aclaracion": ""
+            "nombre": "Repositorio Institucional CONICET Digital",
+            "enlace": "https://ri.conicet.gov.ar/",
+            "aclaracion": "Repositorio institucional de acceso abierto del CONICET con artículos de revistas, ponencias de congresos y tesis científico-tecnológicas de Argentina.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "SEDICI (UNLP)",
+            "enlace": "https://sedici.unlp.edu.ar/",
+            "aclaracion": "Repositorio institucional libre y gratuito de la Universidad Nacional de La Plata con tesis, revistas científicas, libros digitalizados, conjuntos de datos y recursos educativos abiertos.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "Redalyc",
+            "enlace": "https://www.redalyc.org/",
+            "aclaracion": "Sistema de indización y plataforma de revistas científicas de acceso abierto sin fines de lucro de América Latina, el Caribe, España y Portugal.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "Dialnet",
+            "enlace": "https://dialnet.unirioja.es/",
+            "aclaracion": "Portal bibliográfico y hemeroteca virtual de literatura científica hispana con acceso a miles de artículos, tesis y libros en texto completo.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "DOAJ (Directory of Open Access Journals)",
+            "enlace": "https://doaj.org/",
+            "aclaracion": "Directorio independiente que indexa y da acceso gratuito a revistas académicas de acceso abierto y revisadas por pares de todo el mundo.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "DOAB (Directory of Open Access Books)",
+            "enlace": "https://www.doabooks.org/",
+            "aclaracion": "Directorio de descubrimiento para libros académicos revisados por pares publicados bajo licencias de acceso abierto.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "arXiv",
+            "enlace": "https://arxiv.org/",
+            "aclaracion": "Archivo digital gratuito de artículos científicos (preprints) en física, matemáticas, ciencias de la computación, estadística, economía y biología cuantitativa.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "Biblioteca Virtual Miguel de Cervantes",
+            "enlace": "https://www.cervantesvirtual.com/",
+            "aclaracion": "Biblioteca digital de acceso libre especializada en obras clásicas, literatura, historia y cultura en lengua española.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "OpenStax",
+            "enlace": "https://openstax.org/",
+            "aclaracion": "Plataforma sin fines de lucro de la Universidad Rice que ofrece libros de texto universitarios gratuitos, revisados por pares y con licencia abierta.",
+            "categoria": "Educacion"
+        },
+        {
+            "nombre": "MIT OpenCourseWare",
+            "enlace": "https://ocw.mit.edu/",
+            "aclaracion": "Publicación web abierta y gratuita de casi todo el contenido de los cursos del MIT: programas, apuntes, clases en video y exámenes.",
+            "categoria": "Educacion"
+        },
+        {
+            "nombre": "Wikisource",
+            "enlace": "https://es.wikisource.org/",
+            "aclaracion": "Biblioteca digital libre y colaborativa con textos originales en español que están en dominio público o bajo licencias abiertas.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "LibriVox",
+            "enlace": "https://librivox.org/",
+            "aclaracion": "Proyecto de dominio público que ofrece audiolibros gratuitos leídos por voluntarios de todo el mundo, incluyendo obras en español.",
+            "categoria": "Multimedia"
+        },
+        {
+            "nombre": "Wikimedia Commons",
+            "enlace": "https://commons.wikimedia.org/",
+            "aclaracion": "Mediateca en línea gratuita con millones de imágenes, archivos de audio y videos de uso libre reutilizables.",
+            "categoria": "Multimedia"
+        },
+        {
+            "nombre": "The Odin Project",
+            "enlace": "https://www.theodinproject.com/",
+            "aclaracion": "Currículo gratuito y de código abierto mantenido por la comunidad para aprender desarrollo web full-stack desde cero.",
+            "categoria": "Programacion"
         }
     ]
 }
