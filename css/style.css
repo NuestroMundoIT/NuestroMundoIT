@@ -619,9 +619,9 @@ footer {
 .filtro-regiones {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 22px;
   width: 100%;
-  padding: 10px clamp(20px, 4vw, 60px);
+  padding: 20px clamp(20px, 4vw, 60px);
 }
 
 .filtro-regiones[hidden],
@@ -1123,9 +1123,14 @@ footer {
 }
 
 @media (max-width: 600px) {
-  .nav-header {
+  .filtro-regiones {
+    gap: 20px;
+  }
+
+  .filtro-fila {
     flex-direction: column;
-    text-align: center;
+    align-items: flex-start;
+    gap: 8px;
   }
 
   .logo,
