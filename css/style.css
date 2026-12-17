@@ -1206,3 +1206,16 @@ footer {
 .btn-limpiar-filtros:hover {
     border-color: #d2d2d3;
 }
+
+.badge-idioma {
+    display: inline-block;
+    padding: 0.1rem 0.45rem;
+    margin-left: 0.35rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    border-radius: 4px;
+    border: 1px solid #4a5568;
+    color: #cbd5e1;
+    vertical-align: middle;
+}

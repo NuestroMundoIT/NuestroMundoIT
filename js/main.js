@@ -84,6 +84,12 @@ function crearTarjeta(element) {
 
     const p = document.createElement("p");
     p.textContent = texto;
+    if (element.idioma && element.idioma.trim() !== "") {
+        const badge = document.createElement("span");
+        badge.className = "badge-idioma";
+        badge.textContent = element.idioma.trim().toUpperCase();
+        p.append(" ", badge);
+    }
     enlace.append(p);
 
     if (element.aclaracion && element.aclaracion.trim() !== "") {

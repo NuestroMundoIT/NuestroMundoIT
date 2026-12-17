@@ -7936,7 +7936,8 @@
             "nombre": "Internet Archive",
             "enlace": "https://archive.org/",
             "aclaracion": "Biblioteca sin fines de lucro que ofrece millones de textos, películas, software, música, sitios web gratuitos y mucho más.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Biblioteca Científica Electrónica en Línea",
@@ -7966,7 +7967,8 @@
             "nombre": "Proyecto Gutenberg",
             "enlace": "https://www.gutenberg.org/",
             "aclaracion": "Biblioteca de libros electrónicos gratuitos.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "ebookfoundation",
@@ -7996,25 +7998,29 @@
             "nombre": "JSTOR",
             "enlace": "https://www.jstor.org/",
             "aclaracion": "JSTOR reúne revistas revisadas por pares, libros electrónicos académicos, fuentes primarias y millones de imágenes en una plataforma segura. Como socio sin fines de lucro de Bibliotecas, museos y editoriales, seleccionamos y preservamos el contenido para que los enlaces se mantengan estables y las citas sean fiables.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Standard Ebooks",
             "enlace": "https://standardebooks.org/",
             "aclaracion": "Libros electrónicos gratuitos y sin restricciones, cuidadosamente elaborados para el verdadero amante de la lectura.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Open Textbook Library",
             "enlace": "https://open.umn.edu/opentextbooks/",
             "aclaracion": "La Biblioteca de Libros de Texto Abiertos, que ofrece libros de texto abiertos, cuenta con el apoyo de la Red de Educación Abierta. Los libros de texto de acceso abierto son licenciados por autores y editores para su uso y adaptación gratuitos. Descárguelos, edítelos y distribúyalos sin costo alguno.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "OAPEN Library",
             "enlace": "https://www.oapen.org/",
             "aclaracion": "OAPEN conecta a Bibliotecas, editores, investigadores y financiadores con una infraestructura global para libros de acceso abierto revisados por pares, con el fin de impulsar la investigación y el bien público.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Textos.info",
@@ -8056,19 +8062,22 @@
             "nombre": "DOAJ (Directory of Open Access Journals)",
             "enlace": "https://doaj.org/",
             "aclaracion": "Directorio independiente que indexa y da acceso gratuito a revistas académicas de acceso abierto y revisadas por pares de todo el mundo.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "DOAB (Directory of Open Access Books)",
             "enlace": "https://www.doabooks.org/",
             "aclaracion": "Directorio de descubrimiento para libros académicos revisados por pares publicados bajo licencias de acceso abierto.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "arXiv",
             "enlace": "https://arxiv.org/",
             "aclaracion": "Archivo digital gratuito de artículos científicos (preprints) en física, matemáticas, ciencias de la computación, estadística, economía y biología cuantitativa.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Biblioteca Virtual Miguel de Cervantes",
@@ -8080,13 +8089,15 @@
             "nombre": "OpenStax",
             "enlace": "https://openstax.org/",
             "aclaracion": "Plataforma sin fines de lucro de la Universidad Rice que ofrece libros de texto universitarios gratuitos, revisados por pares y con licencia abierta.",
-            "categoria": "Educacion"
+            "categoria": "Educacion",
+            "idioma": "Ingles"
         },
         {
             "nombre": "MIT OpenCourseWare",
             "enlace": "https://ocw.mit.edu/",
             "aclaracion": "Publicación web abierta y gratuita de casi todo el contenido de los cursos del MIT: programas, apuntes, clases en video y exámenes.",
-            "categoria": "Educacion"
+            "categoria": "Educacion",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Wikisource",
@@ -8110,61 +8121,71 @@
             "nombre": "The Odin Project",
             "enlace": "https://www.theodinproject.com/",
             "aclaracion": "Currículo gratuito y de código abierto mantenido por la comunidad para aprender desarrollo web full-stack desde cero.",
-            "categoria": "Programacion"
+            "categoria": "Programacion",
+            "idioma": "Ingles"
         },
         {
             "nombre": "OpenAlex",
             "enlace": "https://openalex.org/",
             "aclaracion": "Catálogo gratuito y de código abierto de la investigación científica mundial, con datos reutilizables bajo licencia abierta y acceso mediante web o API.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Zenodo",
             "enlace": "https://zenodo.org/",
             "aclaracion": "Repositorio abierto mantenido por el CERN que permite buscar y descargar gratis publicaciones, conjuntos de datos, software y otros materiales de investigación.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "CORE",
             "enlace": "https://core.ac.uk/",
             "aclaracion": "Agregador global que reúne y facilita el acceso gratuito y sin límite a artículos científicos de acceso abierto de repositorios y revistas de todo el mundo.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "BASE (Bielefeld Academic Search Engine)",
             "enlace": "https://www.base-search.net/",
             "aclaracion": "Buscador académico especializado en recursos web de acceso abierto, con acceso a textos completos de múltiples disciplinas.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "OpenAIRE",
             "enlace": "https://www.openaire.eu/",
             "aclaracion": "Infraestructura europea de ciencia abierta que ofrece acceso libre y gratuito a publicaciones, datos y resultados de investigación.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Paperity",
             "enlace": "https://paperity.org/",
             "aclaracion": "Agregador multidisciplinario de revistas y artículos académicos de acceso abierto que abarca desde ciencias y tecnología hasta humanidades y artes.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "PubMed Central",
             "enlace": "https://pmc.ncbi.nlm.nih.gov/",
             "aclaracion": "Archivo digital gratuito de artículos científicos a texto completo en el área de biomedicina y ciencias de la vida.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "PLOS",
             "enlace": "https://plos.org/",
             "aclaracion": "Editorial científica sin fines de lucro que publica revistas revisadas por pares de ciencia y medicina bajo acceso abierto.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "bioRxiv",
             "enlace": "https://www.biorxiv.org/",
             "aclaracion": "Servidor gratuito de archivo y distribución en línea para preimpresiones inéditas en ciencias de la vida, operado sin fines de lucro.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "La Referencia",
@@ -8188,7 +8209,8 @@
             "nombre": "HathiTrust Digital Library",
             "enlace": "https://www.hathitrust.org/",
             "aclaracion": "Biblioteca digital sin fines de lucro que permite leer en línea gratis obras en dominio público y materiales con licencia de acceso abierto.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Wikilibros",
@@ -8212,7 +8234,8 @@
             "nombre": "roadmap.sh",
             "enlace": "https://roadmap.sh/",
             "aclaracion": "Hojas de ruta interactivas, guías y rutas de aprendizaje gratuitas y de código abierto creadas por la comunidad de desarrollo.",
-            "categoria": "Programacion"
+            "categoria": "Programacion",
+            "idioma": "Ingles"
         },
         {
             "nombre": "JavaScript.info",
@@ -8224,13 +8247,15 @@
             "nombre": "Freesound",
             "enlace": "https://freesound.org/",
             "aclaracion": "Base de datos colaborativa y gratuita de sonidos, muestras y efectos de audio publicados bajo licencias Creative Commons.",
-            "categoria": "Multimedia"
+            "categoria": "Multimedia",
+            "idioma": "Ingles"
         },
         {
             "nombre": "OpenGameArt",
             "enlace": "https://opengameart.org/",
             "aclaracion": "Portal gratuito de recursos para videojuegos bajo licencias libres, incluyendo arte gráfico, música y efectos de sonido.",
-            "categoria": "Multimedia"
+            "categoria": "Multimedia",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Penpot",
@@ -8266,7 +8291,8 @@
             "nombre": "Open Source Design",
             "enlace": "https://opensourcedesign.net/",
             "aclaracion": "Comunidad y portal que reúne herramientas, recursos, guías y proyectos de diseño de código abierto.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Google Fonts",
@@ -8284,49 +8310,57 @@
             "nombre": "The League of Moveable Type",
             "enlace": "https://www.theleagueofmoveabletype.com/",
             "aclaracion": "Fundición colaborativa pionera que ofrece familias tipográficas de alta calidad gratuitas y de código abierto para uso comercial y personal.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Collletttivo",
             "enlace": "https://www.collletttivo.it/",
             "aclaracion": "Fundición tipográfica de código abierto que distribuye fuentes libres bajo licencia SIL OFL para proyectos personales y comerciales.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Lucide",
             "enlace": "https://lucide.dev/",
             "aclaracion": "Biblioteca gratuita y de código abierto de íconos vectoriales SVG consistentes, livianos y personalizables mantenida por la comunidad.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Tabler Icons",
             "enlace": "https://tabler.io/icons",
             "aclaracion": "Colección gratuita y de código abierto de íconos vectoriales bajo licencia MIT listos para usar en interfaces web, apps y herramientas de diseño.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Phosphor Icons",
             "enlace": "https://phosphoricons.com/",
             "aclaracion": "Familia flexible de íconos de código abierto bajo licencia MIT disponible en varios pesos y estilos para interfaces y marketing.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Heroicons",
             "enlace": "https://heroicons.com/",
             "aclaracion": "Conjunto de íconos vectoriales gratuitos y de código abierto bajo licencia MIT creado por el equipo de Tailwind CSS.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "idioma": "Ingles"
         },
         {
             "nombre": "unDraw",
             "enlace": "https://undraw.co/",
             "aclaracion": "Galería de ilustraciones SVG de código abierto que permiten personalizar el color principal y descargar gratis sin atribución obligatoria.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "idioma": "Ingles"
         },
         {
             "nombre": "Open Doodles",
             "enlace": "https://www.opendoodles.com/",
             "aclaracion": "Colección gratuita y de código abierto de ilustraciones dibujadas a mano pensadas para sitios web, presentaciones y productos digitales.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "idioma": "Ingles"
         }
     ]
 }
