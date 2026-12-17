@@ -207,6 +207,7 @@ function ordenRegión(titulo) {
 let filtroRegión = "";
 let filtroZona = "";
 let filtroGrado = "";
+let filtroLocalidad = "";
 let barraFiltro = null;
 
 // --- Recordar dónde estaba el usuario al recargar la página ---
@@ -223,6 +224,7 @@ function guardarEstado() {
             Región: filtroRegión,
             zona: filtroZona,
             grado: filtroGrado,
+            localidad: filtroLocalidad,
             scroll: window.scrollY
         }));
     } catch {
@@ -283,6 +285,20 @@ function crearFila(etiqueta, id) {
     return fila;
 }
 
+// Una fila del filtro que utiliza un select en lugar de chips.
+function crearFilaSelect(etiqueta, id) {
+    const fila = crearFila(etiqueta, id);
+
+    const select = document.createElement("select");
+    select.className = "filtro-select";
+    select.setAttribute("aria-label", etiqueta);
+
+    fila.querySelector(".filtro-chips").append(select);
+
+    return fila;
+}
+
+
 // Dibuja los chips de una fila. Si el chip que tenía el foco se vuelve a
 // dibujar, le devuelve el foco (así se puede navegar con teclado).
 function pintarChips(fila, opciones, valorActual, alElegir) {
@@ -325,6 +341,7 @@ function crearBarraFiltro() {
     barra.append(
         crearFila("Región", "filaRegión"),
         crearFila("Provincia / zona", "filaZona"),
+        crearFilaSelect("Localidad (CFP / CFL)", "filaLocalidad"),
         crearFila("Grado", "filaGrado"),
         resumen
     );
@@ -335,6 +352,7 @@ function crearBarraFiltro() {
 function llenarFiltro(Regiónes) {
     const filaRegión = barraFiltro.querySelector("#filaRegión");
     const filaZona = barraFiltro.querySelector("#filaZona");
+    const filaLocalidad = barraFiltro.querySelector("#filaLocalidad");
     const filaGrado = barraFiltro.querySelector("#filaGrado");
 
     // Región
@@ -345,24 +363,43 @@ function llenarFiltro(Regiónes) {
     );
     pintarChips(filaRegión, opcionesRegión, filtroRegión, (valor) => {
         filtroRegión = valor;
-        filtroZona = ""; // al cambiar de región, se reinicia la provincia/zona
+        filtroZona = "";
+        filtroLocalidad = "";
         mostrarCategoria(CLAVE_UNIVERSIDADES);
     });
 
-    // Provincia / zona: solo aparece si hay una región elegida con zonas
+    // Provincia / zona
     const Región = Regiónes.get(filtroRegión);
     const opcionesZona = [{ valor: "", texto: "Todas" }];
     if (Región) {
         [...Región.contenido.entries()]
-            .filter(([, { titulo }]) => titulo) // salta las zonas sin nombre
+            .filter(([, { titulo }]) => titulo)
             .sort((a, b) => a[1].titulo.localeCompare(b[1].titulo, "es"))
             .forEach(([clave, { titulo }]) => opcionesZona.push({ valor: clave, texto: titulo }));
     }
     filaZona.hidden = opcionesZona.length <= 1;
     pintarChips(filaZona, opcionesZona, filtroZona, (valor) => {
         filtroZona = valor;
+        filtroLocalidad = "";
         mostrarCategoria(CLAVE_UNIVERSIDADES);
     });
+
+    // Localidad: solo las que existen en la región y zona elegidas
+    const localidades = localidadesDisponibles(Regiónes);
+    const select = filaLocalidad.querySelector("select");
+    select.replaceChildren(
+        new Option("Todas", ""),
+        ...[...localidades]
+            .sort((a, b) => a[1].localeCompare(b[1], "es"))
+            .map(([clave, titulo]) => new Option(titulo, clave))
+    );
+    select.value = filtroLocalidad;
+    select.onchange = () => {
+        filtroLocalidad = select.value;
+        if (filtroLocalidad) filtroGrado = "";
+        mostrarCategoria(CLAVE_UNIVERSIDADES);
+    };
+    filaLocalidad.hidden = localidades.size === 0;
 
     // Grado
     const opcionesGrado = [{ valor: "", texto: "Todos" }].concat(
@@ -370,8 +407,24 @@ function llenarFiltro(Regiónes) {
     );
     pintarChips(filaGrado, opcionesGrado, filtroGrado, (valor) => {
         filtroGrado = valor;
+        if (valor) filtroLocalidad = "";
         mostrarCategoria(CLAVE_UNIVERSIDADES);
     });
+}
+
+// Map de clave -> nombre de las localidades según región y zona elegidas
+function localidadesDisponibles(Regiónes) {
+    const resultado = new Map();
+    Regiónes.forEach((Región, claveRegión) => {
+        if (filtroRegión && claveRegión !== filtroRegión) return;
+        Región.contenido.forEach((zona, claveZona) => {
+            if (filtroZona && claveZona !== filtroZona) return;
+            zona.contenido.localidades.forEach(({ titulo }, clave) => {
+                resultado.set(clave, titulo);
+            });
+        });
+    });
+    return resultado;
 }
 
 // Texto chico que dice cuántos resultados se están mostrando.
@@ -442,7 +495,7 @@ const HEROES = {
             const unis = (d.universidades_gratuitas || []).filter((i) => i.universidad);
             const nombresUnis = new Set(unis.map((i) => normalizar(i.universidad)));
             const centros = (d.centros_formacion_profesional || []).length +
-                            (d.centro_formacion_laboral || []).length;
+                (d.centro_formacion_laboral || []).length;
             return [
                 { valor: nombresUnis.size + "+", etiqueta: "Universidades" },
                 { valor: unis.length + "+", etiqueta: "Carreras" },
@@ -781,11 +834,13 @@ function construirPaginaUniversidades(Regiónes) {
             [...zonas.entries()]
                 .filter(([claveZona]) => !filtroZona || claveZona === filtroZona)
                 .forEach(([, { titulo: zona, contenido: { unis, localidades } }]) => {
-                    const unisFiltradas = filtrarPorGrado(unis);
+                    // Las universidades no tienen localidad: si se elige una, se ocultan
+                    const unisFiltradas = filtroLocalidad ? new Map() : filtrarPorGrado(unis);
+                    const centrosFiltrados = filtroLocalidad
+                        ? new Map([...localidades].filter(([clave]) => clave === filtroLocalidad))
+                        : localidades;
                     const hayUnis = unisFiltradas.size > 0;
-                    // Los centros de formación no son carreras de grado:
-                    // si hay un grado elegido, no se muestran.
-                    const hayCentros = !filtroGrado && localidades.size > 0;
+                    const hayCentros = !filtroGrado && centrosFiltrados.size > 0;
                     if (!hayUnis && !hayCentros) return;
 
                     if (zona) bloque.push(crearTitulo("subtitulo-zona", zona));
@@ -800,8 +855,8 @@ function construirPaginaUniversidades(Regiónes) {
                         bloque.push(
                             crearTitulo("subtitulo-tipo", "Centros de Formación Profesional y Laboral")
                         );
-                        bloque.push(construirGrupoCentros(localidades));
-                        totalCentros += [...localidades.values()].reduce(
+                        bloque.push(construirGrupoCentros(centrosFiltrados));
+                        totalCentros += [...centrosFiltrados.values()].reduce(
                             (suma, loc) => suma + loc.contenido.length, 0
                         );
                     }
@@ -822,9 +877,9 @@ function mostrarCategoria(clave) {
     if (!contenedorRecursos) return;
 
     // Anoto en qué categoría está el usuario (para recordarla al recargar)
-        categoriaActual = clave;
+    categoriaActual = clave;
     guardarEstado();
-    pintarHero(clave); 
+    pintarHero(clave);
 
     const esUniversidades = clave === CLAVE_UNIVERSIDADES;
     contenedorRecursos.classList.toggle("modo-universidades", esUniversidades);
@@ -853,7 +908,9 @@ function mostrarCategoria(clave) {
         if (filtroGrado && !GRADOS.includes(filtroGrado)) {
             filtroGrado = "";
         }
-
+        if (filtroLocalidad && !localidadesDisponibles(Regiónes).has(filtroLocalidad)) {
+            filtroLocalidad = "";
+        }
         if (barraFiltro) llenarFiltro(Regiónes);
 
         const { elementos, totalUnis, totalCentros } = construirPaginaUniversidades(Regiónes);
@@ -867,7 +924,7 @@ function mostrarCategoria(clave) {
         contenedorRecursos.replaceChildren(...elementos);
         return;
     }
-        // --- Recursos agrupados por "categoria" (bibliotecas, ONG, etc.) ---
+    // --- Recursos agrupados por "categoria" (bibliotecas, ONG, etc.) ---
     if (CATEGORIAS_AGRUPADAS.includes(clave)) {
         const lista = Array.isArray(datos[clave]) ? datos[clave] : [];
         const items = quitarRepetidos(lista.filter((item) => esEnlaceSeguro(item.enlace)));
@@ -982,6 +1039,7 @@ if (contenedorRecursos) {
                 filtroRegión = typeof guardado.Región === "string" ? guardado.Región : "";
                 filtroZona = typeof guardado.zona === "string" ? guardado.zona : "";
                 filtroGrado = GRADOS.includes(guardado.grado) ? guardado.grado : "";
+                filtroLocalidad = typeof guardado.localidad === "string" ? guardado.localidad : "";
                 if (existeBoton(guardado.categoria)) categoria = guardado.categoria;
             }
 

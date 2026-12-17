@@ -1165,3 +1165,13 @@ footer {
     flex: none;
   }
 }
+
+.filtro-select {
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
+    border: 1px solid #555;
+    background: #1d212e;
+    color: #d2d2d3;
+    font: inherit;
+    max-width: 100%;
+}
