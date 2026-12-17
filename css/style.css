@@ -1175,3 +1175,34 @@ footer {
     font: inherit;
     max-width: 100%;
 }
+
+.barra-buscador {
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+    margin: 1rem 0;
+}
+
+.input-buscador {
+    flex: 1;
+    padding: 0.6rem 0.9rem;
+    border-radius: 8px;
+    border: 1px solid #3a4052;
+    background: #1d212e;
+    color: #d2d2d3;
+    font-size: 0.95rem;
+}
+
+.btn-limpiar-filtros {
+    padding: 0.45rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid #5a627a;
+    background: transparent;
+    color: #d2d2d3;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.btn-limpiar-filtros:hover {
+    border-color: #d2d2d3;
+}

@@ -209,6 +209,8 @@ let filtroZona = "";
 let filtroGrado = "";
 let filtroLocalidad = "";
 let filtroRecurso = "";
+let filtroBusqueda = "";
+let barraBuscador = null;
 let barraFiltroRecursos = null;
 let barraFiltro = null;
 
@@ -220,19 +222,37 @@ const CLAVE_ESTADO = "nmit_estado";
 let categoriaActual = CATEGORIA_INICIAL;
 
 function guardarEstado() {
+    const estado = {
+        categoria: categoriaActual,
+        Región: filtroRegión,
+        zona: filtroZona,
+        grado: filtroGrado,
+        localidad: filtroLocalidad,
+        recurso: filtroRecurso,
+        q: filtroBusqueda,
+        scroll: window.scrollY
+    };
+
     try {
-        sessionStorage.setItem(CLAVE_ESTADO, JSON.stringify({
-            categoria: categoriaActual,
-            Región: filtroRegión,
-            zona: filtroZona,
-            grado: filtroGrado,
-            localidad: filtroLocalidad,
-            recurso: filtroRecurso,
-            scroll: window.scrollY
-        }));
+        sessionStorage.setItem(CLAVE_ESTADO, JSON.stringify(estado));
     } catch {
         // si el navegador bloquea el storage, simplemente no se guarda
     }
+
+    // Actualiza la barra de direcciones sin llenar el historial al escribir
+    const params = new URLSearchParams();
+    if (categoriaActual) params.set("cat", categoriaActual);
+    if (filtroRegión) params.set("reg", filtroRegión);
+    if (filtroZona) params.set("zona", filtroZona);
+    if (filtroLocalidad) params.set("loc", filtroLocalidad);
+    if (filtroGrado) params.set("grado", filtroGrado);
+    if (filtroRecurso) params.set("sub", filtroRecurso);
+    if (filtroBusqueda) params.set("q", filtroBusqueda);
+
+    const nuevaUrl = params.toString()
+        ? `${location.pathname}?${params.toString()}`
+        : location.pathname;
+    history.replaceState(null, "", nuevaUrl);
 }
 
 function leerEstado() {
@@ -341,11 +361,15 @@ function crearBarraFiltro() {
     resumen.id = "filtroResumen";
     resumen.setAttribute("aria-live", "polite");
 
+    const btnLimpiar = crearBotonLimpiar(limpiarFiltrosUniversidades);
+    btnLimpiar.id = "btnLimpiarUnis";
+
     barra.append(
         crearFila("Región", "filaRegión"),
         crearFila("Provincia / zona", "filaZona"),
         crearFilaSelect("Localidad (CFP / CFL)", "filaLocalidad"),
         crearFila("Grado", "filaGrado"),
+        btnLimpiar,
         resumen
     );
     return barra;
@@ -365,7 +389,112 @@ function crearBarraFiltroRecursos() {
         crearFila("Categoría", "filaCategoriaRecurso"),
         resumen
     );
+
+    const btnLimpiar = crearBotonLimpiar(() => limpiarFiltrosRecursos(categoriaActual));
+    btnLimpiar.id = "btnLimpiarRecursos";
+
+    barra.append(
+        crearFila("Categoría", "filaCategoriaRecurso"),
+        btnLimpiar,
+        resumen
+    );
+
     return barra;
+}
+
+// Diccionario de siglas y sinónimos ocultos para el buscador.
+// Podés sumar todas las que necesites (siempre en minúsculas y sin tildes).
+const ALIAS_BUSQUEDA = {
+    uba: ["universidad de buenos aires"],
+    utn: ["universidad tecnologica nacional"],
+    unlp: ["universidad nacional de la plata", "sedici"],
+    unlam: ["universidad nacional de la matanza"],
+    unsam: ["universidad nacional de san martin"],
+    unahur: ["universidad nacional de hurlingham"],
+    unq: ["universidad nacional de quilmes"],
+    ungs: ["universidad nacional de general sarmiento"],
+    untref: ["universidad nacional de tres de febrero"],
+    unpaz: ["universidad nacional de jose c. paz", "jose c paz"],
+    unlz: ["universidad nacional de lomas de zamora"],
+    undav: ["universidad nacional de avellaneda"],
+    unaj: ["universidad nacional arturo jauretche"],
+    unc: ["universidad nacional de cordoba"],
+    unr: ["universidad nacional de rosario"],
+    unl: ["universidad nacional del litoral"],
+    uncuyo: ["universidad nacional de cuyo"],
+    conicet: ["consejo nacional de investigaciones cientificas"],
+    cfp: ["centro de formacion profesional"],
+    cfl: ["centro de formacion laboral"],
+    js: ["javascript"],
+    py: ["python"],
+    ia: ["inteligencia artificial"]
+};
+
+function coincideBusqueda(...textos) {
+    const q = normalizar(filtroBusqueda);
+    if (!q) return true;
+
+    const contenido = normalizar(textos.filter(Boolean).join(" "));
+    if (contenido.includes(q)) return true;
+
+    // Si lo buscado es una sigla conocida, busca también por su nombre completo
+    const sinonimos = ALIAS_BUSQUEDA[q];
+    if (sinonimos) {
+        return sinonimos.some((s) => contenido.includes(normalizar(s)));
+    }
+
+    return false;
+}
+
+function crearBotonLimpiar(alLimpiar) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "btn-limpiar-filtros";
+    btn.textContent = "Limpiar filtros";
+    btn.hidden = true;
+    btn.addEventListener("click", alLimpiar);
+    return btn;
+}
+
+function crearBarraBuscador() {
+    const wrap = document.createElement("div");
+    wrap.className = "barra-buscador";
+
+    const input = document.createElement("input");
+    input.type = "search";
+    input.id = "buscadorGlobal";
+    input.className = "input-buscador";
+    input.placeholder = "Buscar por nombre, tecnología, ciudad...";
+    input.setAttribute("aria-label", "Buscar recursos");
+
+    input.addEventListener("input", () => {
+        filtroBusqueda = input.value.trim();
+        mostrarCategoria(categoriaActual);
+    });
+
+    const btnLimpiar = crearBotonLimpiar(() => {
+        filtroBusqueda = "";
+        input.value = "";
+        mostrarCategoria(categoriaActual);
+        input.focus();
+    });
+    btnLimpiar.id = "btnLimpiarBusqueda";
+
+    wrap.append(input, btnLimpiar);
+    return wrap;
+}
+
+function limpiarFiltrosUniversidades() {
+    filtroRegión = "";
+    filtroZona = "";
+    filtroLocalidad = "";
+    filtroGrado = "";
+    mostrarCategoria(CLAVE_UNIVERSIDADES);
+}
+
+function limpiarFiltrosRecursos(clave) {
+    filtroRecurso = "";
+    mostrarCategoria(clave);
 }
 
 // Llena los chips con lo que realmente hay en los datos.
@@ -475,15 +604,11 @@ function crearBotonSubir() {
 
 // Los inserto en la página (solo si existen el menú y el contenedor).
 if (menuComenzaRecorrido && contenedorRecursos) {
-    barraFiltro = crearBarraFiltro();
-    menuComenzaRecorrido.after(barraFiltro);
-    contenedorRecursos.after(crearBotonSubir());
-    if (menuComenzaRecorrido && contenedorRecursos) {
+    barraBuscador = crearBarraBuscador();
     barraFiltro = crearBarraFiltro();
     barraFiltroRecursos = crearBarraFiltroRecursos();
-    menuComenzaRecorrido.after(barraFiltro, barraFiltroRecursos);
+    menuComenzaRecorrido.after(barraBuscador, barraFiltro, barraFiltroRecursos);
     contenedorRecursos.after(crearBotonSubir());
-}
 }
 
 // =====================================================================
@@ -516,7 +641,7 @@ const HEROES = {
     universidades_gratuitas: {
         badges: ["Federal", "100% Gratuito"],
         titulo: [["Universidades Públicas: ", ""], ["De Ushuaia ", "azul"], ["a ", ""], ["La Quiaca", "amarillo"]],
-        descripcion: "Explorá carreras de grado, licenciaturas, ingenierías y tecnicaturas públicas y no arancelas en cada rincón de nuestra pais, además de centros de formación profesional y laboral.",
+        descripcion: "Explorá carreras de grado, licenciaturas, ingenierías y tecnicaturas públicas y no aranceladas en cada rincón de nuestra pais, además de centros de formación profesional y laboral.",
         stats: (d) => {
             const unis = (d.universidades_gratuitas || []).filter((i) => i.universidad);
             const nombresUnis = new Set(unis.map((i) => normalizar(i.universidad)));
@@ -857,14 +982,40 @@ function construirPaginaUniversidades(Regiónes) {
         .forEach(([, { titulo: Región, contenido: zonas }]) => {
             const bloque = [];
 
+
             [...zonas.entries()]
                 .filter(([claveZona]) => !filtroZona || claveZona === filtroZona)
                 .forEach(([, { titulo: zona, contenido: { unis, localidades } }]) => {
-                    // Las universidades no tienen localidad: si se elige una, se ocultan
-                    const unisFiltradas = filtroLocalidad ? new Map() : filtrarPorGrado(unis);
-                    const centrosFiltrados = filtroLocalidad
+                    let unisFiltradas = filtroLocalidad ? new Map() : filtrarPorGrado(unis);
+                    if (filtroBusqueda) {
+                        const tmp = new Map();
+                        unisFiltradas.forEach((uni, k) => {
+                            const carreras = uni.contenido.filter((c) =>
+                                coincideBusqueda(Región, zona, uni.titulo, c.nombre, c.aclaracion)
+                            );
+                            if (carreras.length) tmp.set(k, { titulo: uni.titulo, contenido: carreras });
+                        });
+                        unisFiltradas = tmp;
+                    }
+
+                    let centrosFiltrados = filtroLocalidad
                         ? new Map([...localidades].filter(([clave]) => clave === filtroLocalidad))
                         : localidades;
+                    if (filtroBusqueda) {
+                        const tmp = new Map();
+                        centrosFiltrados.forEach((loc, k) => {
+                            const centros = loc.contenido.filter((c) =>
+                                coincideBusqueda(
+                                    Región, zona, loc.titulo,
+                                    c.nombre_completo, c.nombre,
+                                    c.domicilio, c.localidad, c.distrito,
+                                    c.provincia, c.descripcion
+                                )
+                            );
+                            if (centros.length) tmp.set(k, { titulo: loc.titulo, contenido: centros });
+                        });
+                        centrosFiltrados = tmp;
+                    }
                     const hayUnis = unisFiltradas.size > 0;
                     const hayCentros = !filtroGrado && centrosFiltrados.size > 0;
                     if (!hayUnis && !hayCentros) return;
@@ -915,6 +1066,21 @@ function mostrarCategoria(clave) {
     if (barraFiltro) barraFiltro.hidden = !esUniversidades;
     if (barraFiltroRecursos) barraFiltroRecursos.hidden = !esAgrupada;
 
+    if (barraBuscador) {
+        const input = barraBuscador.querySelector("#buscadorGlobal");
+        if (input && input.value !== filtroBusqueda) input.value = filtroBusqueda;
+        const btn = barraBuscador.querySelector("#btnLimpiarBusqueda");
+        if (btn) btn.hidden = !filtroBusqueda;
+    }
+    if (barraFiltro) {
+        const btn = barraFiltro.querySelector("#btnLimpiarUnis");
+        if (btn) btn.hidden = !(filtroRegión || filtroZona || filtroLocalidad || filtroGrado);
+    }
+    if (barraFiltroRecursos) {
+        const btn = barraFiltroRecursos.querySelector("#btnLimpiarRecursos");
+        if (btn) btn.hidden = !filtroRecurso;
+    }
+
     // --- Universidades y centros (con filtros) ---
     if (esUniversidades) {
         const Regiónes = construirArbol(
@@ -955,8 +1121,8 @@ function mostrarCategoria(clave) {
     // --- Recursos agrupados por "categoria" (Bibliotecas, Diseño, etc.) ---
     if (esAgrupada) {
         const lista = Array.isArray(datos[clave]) ? datos[clave] : [];
-        const items = quitarRepetidos(lista.filter((item) => esEnlaceSeguro(item.enlace)));
-
+        const items = quitarRepetidos(lista.filter((item) => esEnlaceSeguro(item.enlace)))
+            .filter((item) => coincideBusqueda(item.nombre, item.plataforma, item.aclaracion, item.categoria));
         if (items.length === 0) {
             if (barraFiltroRecursos) barraFiltroRecursos.hidden = true;
             mostrarMensaje("Todavía no hay recursos en esta categoría.");
@@ -1021,7 +1187,9 @@ function mostrarCategoria(clave) {
 
         grupos.forEach(({ clave: claveLista, titulo }) => {
             const lista = Array.isArray(datos[claveLista]) ? datos[claveLista] : [];
-            const items = quitarRepetidos(lista.filter((item) => esEnlaceSeguro(item.enlace)));
+            const items = quitarRepetidos(lista.filter((item) => esEnlaceSeguro(item.enlace)))
+                .filter((item) => coincideBusqueda(item.nombre, item.plataforma, item.aclaracion, titulo));
+
             if (items.length === 0) return;
 
             elementos.push(crearTitulo("subtitulo-categoria", titulo));
@@ -1037,9 +1205,9 @@ function mostrarCategoria(clave) {
         return;
     }
 
-    // --- Resto de categorías (recursos simples) ---
-    const lista = Array.isArray(datos[clave]) ? datos[clave] : [];
-    const items = lista.filter((item) => esEnlaceSeguro(item.enlace));
+    const items = lista
+        .filter((item) => esEnlaceSeguro(item.enlace))
+        .filter((item) => coincideBusqueda(item.nombre, item.plataforma, item.aclaracion));
 
     if (items.length === 0) {
         mostrarMensaje("Todavía no hay recursos en esta categoría.");
@@ -1087,18 +1255,29 @@ if (contenedorRecursos) {
         .then((data) => {
             datos = data;
 
-            // Recupero lo que había antes de recargar (si hay algo guardado)
+            const params = new URLSearchParams(location.search);
+            const hayUrl = params.size > 0;
             const guardado = leerEstado();
             let categoria = CATEGORIA_INICIAL;
 
-            if (guardado) {
+            if (hayUrl) {
+                const catUrl = params.get("cat") || "";
+                if (existeBoton(catUrl)) categoria = catUrl;
+                filtroRegión = params.get("reg") || "";
+                filtroZona = params.get("zona") || "";
+                filtroLocalidad = params.get("loc") || "";
+                const gradoUrl = params.get("grado") || "";
+                filtroGrado = GRADOS.includes(gradoUrl) ? gradoUrl : "";
+                filtroRecurso = params.get("sub") || "";
+                filtroBusqueda = (params.get("q") || "").trim();
+            } else if (guardado) {
                 filtroRegión = typeof guardado.Región === "string" ? guardado.Región : "";
                 filtroZona = typeof guardado.zona === "string" ? guardado.zona : "";
                 filtroGrado = GRADOS.includes(guardado.grado) ? guardado.grado : "";
                 filtroLocalidad = typeof guardado.localidad === "string" ? guardado.localidad : "";
                 filtroRecurso = typeof guardado.recurso === "string" ? guardado.recurso : "";
+                filtroBusqueda = typeof guardado.q === "string" ? guardado.q : "";
                 if (existeBoton(guardado.categoria)) categoria = guardado.categoria;
-                
             }
 
             activarBoton(categoria);
