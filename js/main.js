@@ -721,7 +721,7 @@ const HEROES = {
     universidades_gratuitas: {
         badges: ["Federal", "100% Gratuito"],
         titulo: [["Universidades Públicas: ", ""], ["De Ushuaia ", "azul"], ["a ", ""], ["La Quiaca", "amarillo"]],
-        descripcion: "Explorá carreras de grado, licenciaturas, ingenierías y tecnicaturas públicas y no aranceladas en cada rincón de nuestra pais, además de centros de formación profesional y laboral.",
+        descripcion: "Explorá carreras de grado, licenciaturas, ingenierías y tecnicaturas públicas y no aranceladas en cada rincón de nuestro país, además de centros de formación profesional y laboral.",
         stats: (d) => {
             const unis = (d.universidades_gratuitas || []).filter((i) => i.universidad);
             const nombresUnis = new Set(unis.map((i) => normalizar(i.universidad)));
