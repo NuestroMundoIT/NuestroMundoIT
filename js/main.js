@@ -741,7 +741,7 @@ const HEROES = {
         }
     },
     peliculas_series: {
-        badges: ["Cine y series", "STEAM"],
+        badges: ["Peliculas y series"],
         titulo: [["Películas y ", ""], ["series ", "azul"], ["para ", ""], ["ver", "amarillo"]],
         descripcion: "Una selección de películas y series que acercan la ciencia, la tecnología, la ingeniería, y el arte a través del lenguaje audiovisual.",
         stats: (d) => [{
