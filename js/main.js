@@ -1149,7 +1149,7 @@ const PAGINAS_RECOMENDADAS_MEDIA = [
     {
         nombre: "CINE.AR Play",
         descripcion: "Plataforma gratuita de video a demanda de contenidos audiovisuales argentinos: películas, series, documentales y cortos.",
-        enlace: "https://play.cine.ar/bienvenida/"
+        enlace: "https://play.cine.ar/bienvenida/#dondequieras"
     }
 ];
 
