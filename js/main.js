@@ -743,7 +743,7 @@ const HEROES = {
     peliculas_series: {
         badges: ["Cine y series", "STEAM"],
         titulo: [["Películas y ", ""], ["series ", "azul"], ["para ", ""], ["ver", "amarillo"]],
-        descripcion: "Una selección de películas y series que acercan la ciencia, la tecnología, la ingeniería, el arte y las matemáticas a través del lenguaje audiovisual.",
+        descripcion: "Una selección de películas y series que acercan la ciencia, la tecnología, la ingeniería, y el arte a través del lenguaje audiovisual.",
         stats: (d) => [{
             valor: (d.peliculas_series || []).length + "",
             etiqueta: "Títulos"
