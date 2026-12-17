@@ -4,24 +4,35 @@
   --color-text: #efeaff;
   --color-accent: #74c0fc;
   --color-surface: #2b303f6c;
+  --color-surface-solid: #1d212e;
+  --color-border-accent: rgba(116, 192, 252, 0.35);
+  --color-muted: #9aa3b2;
 
   --font-heading: "Plus Jakarta Sans", sans-serif;
   --font-body: "Inter", sans-serif;
 }
 
-/*global*/
+/* Global */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 * {
-  /* Elimina el espacio por defecto alrededor del <body> y de los elementos */
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
 }
 
 body {
   background-color: var(--color-bg);
   font-family: var(--font-body);
   color: var(--color-text);
-  height: 100%;
+  min-height: 100dvh;
 }
 
 h1,
@@ -56,7 +67,7 @@ a {
   font-style: normal;
 }
 
-/* Header y nav*/
+/* Header y nav */
 header {
   display: flex;
   justify-content: space-evenly;
@@ -95,21 +106,18 @@ header {
   color: var(--color-accent);
 }
 
-/* ul */
 .menu {
   display: flex;
   justify-content: center;
   align-items: center;
-  /* gap separa cada li */
   gap: 10px;
   width: auto;
   height: 100%;
   list-style: none;
 }
 
-/* Alinea los elementos del menú. */
 .menu li,
-.footer li {
+footer li {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -120,26 +128,24 @@ header {
 /* Footer */
 footer {
   display: flex;
-  flex: 1 1 90px;
   justify-content: space-around;
   align-items: center;
   width: 100%;
   min-height: 150px;
   margin: 0 auto;
   padding-inline: 30px;
-  /*background-color: rgb(204, 143, 63);*/
 }
 
 .disclaimer {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center; /*centra horizontalmente al div hijo */
+  align-items: center;
   text-align: left;
   flex: 0 1 50%;
   height: 100%;
-  /*background-color: #4c30aa;*/
 }
+
 .disclaimer div {
   display: flex;
   flex-direction: column;
@@ -147,41 +153,37 @@ footer {
   text-align: left;
   width: 80%;
   height: 100%;
-  /*background-color: #3748e0;*/
 }
 
-/* Navegador en footer */
 .menu-footer {
   display: flex;
   justify-content: center;
   align-items: center;
-  flex: 1 2;
+  flex: 1 1 50%;
   gap: 20px;
   height: 100%;
   width: 50%;
-  /*background-color: rgba(77, 141, 119, 0.774);*/
   padding: 0;
 }
+
 .contacto ul {
   list-style: none;
-  /*background-color: #9cbb47;*/
   display: flex;
   flex-direction: column;
   align-items: flex-start;
 }
 
 /* Index */
-/* Propósito */
 .acerca-de-nosotros-presentacion h1 {
   font-size: 1.5em;
 }
+
 .acerca-de-nosotros {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   width: 100%;
-  max-width: 4000px;
   min-height: 250px;
   text-align: center;
 }
@@ -199,6 +201,11 @@ footer {
   width: 100%;
   min-height: 350px;
 }
+
+.acerca-de-nosotros-redes a {
+  color: var(--color-accent);
+}
+
 .acerca-de-nosotros-redes-instagram,
 .acerca-de-nosotros-redes-discord {
   display: flex;
@@ -210,13 +217,18 @@ footer {
   border-radius: 15px;
   color: var(--color-accent);
   background-color: var(--color-surface);
-}
-/* El div que tiene la imagen de fondo */
-.acerca-de-nosotros-redes-instagram {
-  background-image: url(../images/akar-icons--instagram-fill.svg);
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 160px; /* achicá o agrandá este valor */
+  background-size: 160px;
+}
+
+.acerca-de-nosotros-redes-instagram {
+  background-image: url("../images/akar-icons--instagram-fill.svg");
+}
+
+.acerca-de-nosotros-redes-discord {
+  background-image: url("../images/akar-icons--discord-fill.svg");
+  text-align: center;
 }
 
 .acerca-de-nosotros-redes-discord p,
@@ -224,13 +236,6 @@ footer {
   padding-bottom: 10px;
 }
 
-.acerca-de-nosotros-redes-discord {
-  background-image: url("../images/akar-icons--discord-fill.svg");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 160px;
-  text-align: center;
-}
 .acerca-de-nosotros-redes-instagram div:nth-child(1),
 .acerca-de-nosotros-redes-discord div:nth-child(1) {
   flex: 2;
@@ -258,7 +263,6 @@ footer {
   border-radius: 11px;
 }
 
-/* Título: ¿qué estás buscando? */
 .subtitulo1 {
   display: flex;
   flex-direction: column;
@@ -281,13 +285,12 @@ footer {
   color: var(--color-accent);
   cursor: pointer;
 }
+
 .descargo-responsabilidad {
   cursor: pointer;
 }
-/*fin index*/
 
 /* Página de cursos */
-/* El bloque del menú crece con su contenido, en cualquier ancho */
 .titulo-recorrido {
   display: flex;
   flex-direction: column;
@@ -309,10 +312,6 @@ footer {
   height: auto;
 }
 
-.acerca-de-nosotros-redes a {
-  color: var(--color-accent);
-}
-
 .recorrido-menu li {
   padding: 0;
   border: 1px solid var(--color-surface);
@@ -320,6 +319,7 @@ footer {
   background-color: var(--color-surface);
   color: var(--color-accent);
 }
+
 .recorrido-menu button {
   padding: 8px 14px;
   border: none;
@@ -341,8 +341,7 @@ footer {
   align-items: stretch;
   gap: 30px;
   width: 100%;
-  padding-top: 30px;
-  padding-bottom: 50px;
+  padding: 30px 0 50px;
   border: none;
 }
 
@@ -352,12 +351,15 @@ footer {
   justify-content: flex-start;
   align-items: center;
   width: 260px;
-  height: 150px;
+  min-height: 150px;
   margin: 0 auto;
-  border: 1px solid white;
-  border-radius: 10px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: var(--color-surface);
   cursor: pointer;
+  transition: border-color 0.2s;
 }
+
 .contenedor-recursos > div a {
   display: flex;
   justify-content: center;
@@ -367,16 +369,17 @@ footer {
   padding: 10px;
   text-align: center;
 }
-/* Tarjeta de universidad */
+
 .contenedor-recursos .tarjeta-universidad {
   gap: 6px;
   padding: 10px;
-  height: auto; /* en vez de los 150px fijos */
-  min-height: 150px; /* altura mínima: crece si el contenido es más largo */
-  overflow: visible; /* sin scroll */
+  height: auto;
+  min-height: 150px;
+  overflow: visible;
   text-align: center;
   cursor: default;
 }
+
 .tarjeta-titulo {
   font-weight: 700;
 }
@@ -385,12 +388,13 @@ footer {
   font-size: 0.8rem;
   text-decoration: underline;
 }
-/* Mensaje cuando una categoría está vacía o falla la carga */
+
 .mensaje-vacio {
   grid-column: 1 / -1;
   text-align: center;
 }
-/*contenedor de sugerencias*/
+
+/* Sugerencias */
 .contenedor-sugerencias {
   width: 100%;
   min-height: 300px;
@@ -401,13 +405,14 @@ footer {
   background-color: var(--color-surface);
   margin: 50px 0;
 }
+
 .contenedor-sugerencias-texto {
   font-size: 35px;
   height: 100%;
   width: 100%;
-  /*background-color: #74c0fc;*/
 }
-.contenedor-sugerencias div {
+
+.contenedor-sugerencias > div {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -417,242 +422,27 @@ footer {
   gap: 30px;
 }
 
-/* ---------- Notebook chica / tablet horizontal ---------- */
-@media (max-width: 1100px) {
-  .contenedor-recursos {
-    grid-template-columns: repeat(3, 1fr);
-    padding-inline: 20px;
-  }
-
-  .contenedor-recursos > div {
-    width: 100%;
-    max-width: 280px;
-  }
-
-  .contenedor-sugerencias > div {
-    padding-inline: 30px;
-  }
-
-  .contenedor-sugerencias-texto {
-    font-size: 28px;
-  }
+.contenedor-sugerencias a {
+  display: block;
+  width: 260px;
+  max-width: 100%;
 }
 
-/* ---------- Tablet ---------- */
-@media (max-width: 900px) {
-  /* Header */
-  header {
-    height: auto;
-  }
-
-  .nav-header {
-    height: auto;
-    padding: 15px 20px;
-    gap: 10px;
-    flex-wrap: wrap;
-  }
-
-  .menu {
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-
-  .menu li,
-  .footer li {
-    padding: 8px 12px;
-  }
-
-  /* Index: redes */
-  .acerca-de-nosotros-redes {
-    min-height: 0;
-    padding: 20px;
-    flex-wrap: wrap;
-  }
-
-  /* Recorrido: 2 columnas */
-  .contenedor-recursos {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  /* Sugerencias: apilado */
-  .contenedor-sugerencias {
-    flex-direction: column;
-    min-height: 0;
-    padding: 30px 0;
-  }
-
-  .contenedor-sugerencias > div {
-    height: auto;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-
-  .contenedor-sugerencias-texto {
-    text-align: center;
-  }
-
-  /* Footer apilado */
-  footer {
-    flex-direction: column;
-    height: auto;
-    padding: 30px 20px;
-    gap: 30px;
-  }
-
-  .disclaimer,
-  .disclaimer div {
-    width: 100%;
-    flex: none;
-    height: auto;
-  }
-
-  .menu-footer {
-    width: 100%;
-    flex: none;
-    height: auto;
-    align-items: flex-start;
-    justify-content: space-around;
-  }
+.contenedor-sugerencias .boton-recursos {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 260px;
+  max-width: 100%;
+  height: 64px;
+  min-height: 0;
+  margin: 0;
+  padding: 0 20px;
+  text-align: center;
+  line-height: 1.2;
 }
 
-/* ---------- Celu ---------- */
-@media (max-width: 600px) {
-  /* Header: logo arriba, menú abajo, centrados */
-  .nav-header {
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
-  }
-
-  .logo,
-  .logo div {
-    justify-content: center;
-    text-align: center;
-  }
-
-  .menu {
-    justify-content: center;
-  }
-
-  /* Index: presentación */
-  .made-in-argentina {
-    height: 90px;
-  }
-
-  .acerca-de-nosotros {
-    min-height: 0;
-    padding: 30px 20px;
-  }
-
-  .acerca-de-nosotros-presentacion {
-    font-size: 24px;
-  }
-
-  .acerca-de-nosotros-presentacion h1 {
-    font-size: 1.6em;
-    overflow-wrap: anywhere;
-  }
-
-  /* los <br> del texto fuerzan cortes feos en pantallas chicas */
-  .acerca-de-nosotros br,
-  .subtitulo1 br {
-    display: none;
-  }
-
-  /* Index: tarjetas de redes en columna */
-  .acerca-de-nosotros-redes {
-    flex-direction: column;
-    gap: 20px;
-    padding: 10px 20px 30px;
-  }
-
-  .acerca-de-nosotros-redes a {
-    width: 100%;
-    max-width: 250px;
-  }
-
-  .acerca-de-nosotros-redes-instagram,
-  .acerca-de-nosotros-redes-discord {
-    width: 100%;
-    height: 220px;
-  }
-
-  /* Index: botón */
-  .subtitulo1 {
-    min-height: 0;
-    padding: 20px 20px 50px;
-  }
-
-  .boton-index,
-  .boton-recursos {
-    margin-top: 30px;
-    padding: 22px 32px;
-  }
-
-  /* Recorrido: tarjetas en 1 columna */
-  .contenedor-recursos {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    padding: 20px 20px 40px;
-  }
-
-  .contenedor-recursos > div {
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    min-height: 110px;
-  }
-
-  .contenedor-recursos > div a {
-    padding: 20px 14px;
-  }
-
-  /* sin scroll interno en celu: la tarjeta crece con las carreras */
-  .contenedor-recursos .tarjeta-universidad {
-    overflow-y: visible;
-    padding: 16px;
-  }
-
-  .tarjeta-universidad li a {
-    display: inline-block;
-    padding: 4px 0;
-    font-size: 0.9rem;
-  }
-
-  /* Sugerencias */
-  .contenedor-sugerencias {
-    margin: 30px 0;
-    padding: 30px 20px;
-    gap: 20px;
-  }
-
-  .contenedor-sugerencias > div {
-    flex-direction: column;
-    padding-inline: 0;
-    gap: 14px;
-  }
-
-  .contenedor-sugerencias-texto {
-    font-size: 22px;
-  }
-
-  .contenedor-sugerencias .boton-recursos {
-    width: 100%;
-    margin-top: 0;
-  }
-
-  /* Footer en columna */
-  .menu-footer {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 20px;
-  }
-
-  .contacto ul {
-    align-items: center;
-  }
-}
+/* Subtítulos de sección */
 .subtitulo-categoria,
 .titulo-seccion,
 .subtitulo-zona,
@@ -664,9 +454,9 @@ footer {
   opacity: 0.8;
 }
 
-/* ---------- Categoría universidades ---------- */
+/* Categoría universidades */
 .contenedor-recursos.modo-universidades {
-  align-items: start; /* todas arrancan arriba, no centradas */
+  align-items: start;
 }
 
 .modo-universidades .grupo-tarjetas {
@@ -683,6 +473,7 @@ footer {
   margin: 0;
   padding: 0;
   border: none;
+  background: transparent;
   cursor: default;
 }
 
@@ -696,6 +487,7 @@ footer {
   opacity: 1;
   color: var(--color-accent);
 }
+
 .modo-universidades .subtitulo-tipo {
   margin: 4px 0 0;
   font-size: 0.8rem;
@@ -718,15 +510,14 @@ footer {
   text-align: left;
   transition: border-color 0.2s;
 }
+
 .modo-universidades .tarjeta-universidad,
 .modo-universidades .tarjeta-universidad li,
 .modo-universidades .tarjeta-universidad li a,
 .carrera-aclaracion {
   overflow-wrap: anywhere;
-  word-break: break-word;
 }
 
-/*espacio entre titulo de universidades y cantidad de carreras*/
 .modo-universidades .tarjeta-universidad summary {
   display: flex;
   align-items: baseline;
@@ -739,10 +530,12 @@ footer {
   opacity: 0.75;
   white-space: nowrap;
 }
+
 .modo-universidades details.tarjeta-universidad ul {
   margin-top: 14px;
 }
-/* ---------- Centros de formación: se mantienen como antes (masonry, lista abierta) ---------- */
+
+/* Centros de formación */
 .modo-universidades .grupo-tarjetas.grupo-centros {
   display: block;
   columns: 260px;
@@ -758,6 +551,7 @@ footer {
   break-inside: avoid;
   margin: 0 0 30px;
 }
+
 .modo-universidades .grupo-centros .carrera-aclaracion a {
   display: inline;
   height: auto;
@@ -788,7 +582,6 @@ footer {
   font-size: 0.85rem;
 }
 
-/* pisa el estilo de link de las tarjetas simples (flex, 100% y padding) */
 .modo-universidades .tarjeta-universidad li a {
   display: inline-block;
   width: auto;
@@ -800,6 +593,7 @@ footer {
   text-decoration: none;
   color: var(--color-text);
 }
+
 .carrera-aclaracion {
   display: block;
   margin-top: 2px;
@@ -812,16 +606,7 @@ footer {
   text-decoration: underline;
 }
 
-/* ---------- Estilo de tarjetas simples (cursos, recursos, etc.) ---------- */
-.contenedor-recursos:not(.modo-universidades) > div {
-  height: auto; /* crece con el texto (ej: "Destinatarios" largos) */
-  min-height: 150px;
-  border: 1px solid transparent;
-  border-radius: 14px;
-  background: var(--color-surface);
-  transition: border-color 0.2s;
-}
-
+/* Tarjetas simples */
 .contenedor-recursos:not(.modo-universidades) > div:hover {
   border-color: var(--color-accent);
 }
@@ -842,7 +627,6 @@ footer {
   color: var(--color-accent);
 }
 
-/* Subtítulos de las listas de cursos (mismo look que las Regiónes) */
 .contenedor-recursos:not(.modo-universidades) .subtitulo-categoria {
   padding-bottom: 8px;
   border-bottom: 1px solid var(--color-surface);
@@ -852,18 +636,17 @@ footer {
   color: var(--color-accent);
 }
 
-/* ---------- Filtros (chips) ---------- */
-.filtro-Regiónes {
+/* Filtros (chips) */
+.filtro-regiones {
   display: flex;
   flex-direction: column;
   gap: 12px;
   width: 100%;
-  max-width: none;
   margin: 0;
   padding: 10px clamp(20px, 4vw, 60px);
 }
 
-.filtro-Regiónes[hidden],
+.filtro-regiones[hidden],
 .filtro-fila[hidden] {
   display: none;
 }
@@ -900,9 +683,7 @@ footer {
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
-  transition:
-    border-color 0.2s,
-    background-color 0.2s;
+  transition: border-color 0.2s, background-color 0.2s;
 }
 
 .chip:hover,
@@ -921,157 +702,184 @@ footer {
   opacity: 0.7;
 }
 
-/* en celu la etiqueta va arriba de sus chips */
-@media (max-width: 600px) {
-  .filtro-fila {
-    flex-direction: column;
-    gap: 6px;
-  }
-
-  .filtro-etiqueta {
-    flex: none;
-    padding-top: 0;
-  }
-}
-
-/* ---------- Flecha para volver al menú ---------- */
-.boton-subir {
-  display: block;
-  width: 52px;
-  height: 52px;
-  margin: 0 auto 50px;
-  border: 1px solid transparent;
-  border-radius: 50%;
-  background-color: var(--color-surface);
-  color: var(--color-accent);
-  font-size: 1.5rem;
-  line-height: 1;
-  cursor: pointer;
-  transition: border-color 0.2s;
-}
-
-.boton-subir:hover,
-.boton-subir:focus-visible {
-  border-color: var(--color-accent);
-}
-
-/* =====================================================================
-   MEJORAS MOBILE: menú de categorías, sugerencias y footer
-   (va al final del archivo para pisar las reglas anteriores)
-   ===================================================================== */
-@media (max-width: 600px) {
-  /* ---------- Menú de categorías: grilla de 2 columnas parejas ---------- */
-  .titulo-recorrido .recorrido-menu {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    width: 100%;
-    max-width: 420px;
-    margin: 0 auto;
-    padding: 0;
-  }
-
-  .titulo-recorrido .recorrido-menu li {
-    display: block;
-    width: 100%;
-    padding: 0;
-  }
-
-  .titulo-recorrido .recorrido-menu button {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    min-height: 56px;
-    padding: 10px 12px;
-    line-height: 1.25;
-    text-align: center;
-  }
-
-  /* el botón de universidades tiene el texto más largo: ocupa las 2 columnas */
-  .titulo-recorrido
-    .recorrido-menu
-    li:has(button[data-categoria="universidades_gratuitas"]) {
-    grid-column: 1 / -1;
-  }
-
-  /* botón activo: borde de acento en vez de subrayado */
-  .recorrido-menu button[aria-pressed="true"] {
-    text-decoration: none;
-    font-weight: 600;
-  }
-
-  .titulo-recorrido .recorrido-menu li:has(button[aria-pressed="true"]) {
-    border-color: var(--color-accent);
-  }
-
-  /* ---------- Footer: todo centrado y con aire ---------- */
-  footer {
-    align-items: center;
-    padding: 30px 20px 40px;
-    gap: 28px;
-    text-align: center;
-  }
-
-  .disclaimer,
-  .disclaimer div {
-    align-items: center;
-    width: 100%;
-    text-align: center;
-  }
-
-  .menu-footer {
-    gap: 24px;
-  }
-
-  .menu-footer ul {
-    align-items: center;
-    gap: 4px;
-    list-style: none;
-  }
-
-  /* links más fáciles de tocar con el dedo */
-  .menu-footer a {
-    display: inline-block;
-    padding: 6px 4px;
-  }
-}
-
-/* =====================================================================
-   Botones de sugerencias ("Proponer Recurso" y "Sumate a Discord"):
-   mismo ancho y alto en todos los dispositivos.
-   Va al final del archivo para pisar las reglas anteriores.
-   ===================================================================== */
-/* El <a> que envuelve a "Proponer Recurso" mide lo mismo que los botones */
-.contenedor-sugerencias a {
-  display: block;
-  width: 260px;
+.filtro-select {
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid #555;
+  background: var(--color-surface-solid);
+  color: #d2d2d3;
+  font: inherit;
   max-width: 100%;
 }
 
-.contenedor-sugerencias .boton-recursos {
-  display: inline-flex;
-  justify-content: center;
+.barra-buscador {
+  display: flex;
+  gap: 0.6rem;
   align-items: center;
-  box-sizing: border-box;
-  width: 260px;
-  max-width: 100%;
-  height: 64px;
-  min-height: 0;
-  margin: 0;
-  padding: 0 20px;
-  text-align: center;
-  line-height: 1.2;
+  margin: 1rem 0;
 }
 
-/* ---------- Hero de cada categoría ---------- */
+.input-buscador {
+  flex: 1;
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #3a4052;
+  background: var(--color-surface-solid);
+  color: #d2d2d3;
+  font-size: 0.95rem;
+}
+
+.btn-limpiar-filtros {
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #5a627a;
+  background: transparent;
+  color: #d2d2d3;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn-limpiar-filtros:hover {
+  border-color: #d2d2d3;
+}
+
+/* Badges y metadata */
+.badge-idioma {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  margin-left: 0.35rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  border: 1px solid #4a5568;
+  color: #cbd5e1;
+  vertical-align: middle;
+}
+
+.tarjeta-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.tarjeta-icono {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.badge-media {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.badge-pelicula {
+  color: #7cc4ff;
+  border-color: rgba(124, 196, 255, 0.35);
+  background: rgba(124, 196, 255, 0.1);
+}
+
+.badge-serie {
+  color: #f6d365;
+  border-color: rgba(246, 211, 101, 0.35);
+  background: rgba(246, 211, 101, 0.1);
+}
+
+.badge-anio {
+  font-size: 0.72rem;
+  color: var(--color-muted);
+  margin-left: auto;
+}
+
+/* Banners recomendados */
+.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  margin: 0.25rem 0 1rem;
+  padding: 0;
+  border: none;
+  background: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  cursor: default;
+}
+
+.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados:hover {
+  border-color: transparent;
+}
+
+.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados > a.banner-recomendado {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  width: 100%;
+  min-height: 110px;
+  height: auto;
+  padding: 1.25rem 2rem;
+  border-radius: 14px;
+  border: 1px solid var(--color-border-accent);
+  background: linear-gradient(90deg, var(--color-surface-solid) 0%, #1a2438 100%);
+  color: var(--color-text);
+  text-decoration: none;
+  text-align: left;
+  transition: border-color 0.2s ease, transform 0.15s ease;
+}
+
+.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados > a.banner-recomendado:hover {
+  border-color: var(--color-accent);
+  color: var(--color-text);
+  transform: translateY(-1px);
+}
+
+.banner-recomendado-info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.9rem;
+  text-align: left;
+}
+
+.banner-recomendado-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  color: var(--color-accent);
+  background: rgba(116, 192, 252, 0.12);
+  border: 1px solid var(--color-border-accent);
+}
+
+.banner-recomendado-desc {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.banner-recomendado-cta {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  white-space: nowrap;
+}
+
+/* Hero de cada categoría */
 .hero-categoria {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 40px;
   width: 100%;
-  max-width: none;
   margin: 0;
   padding: 30px clamp(20px, 4vw, 60px);
   text-align: left;
@@ -1156,7 +964,144 @@ footer {
   opacity: 0.8;
 }
 
+/* Botón subir y tooltip */
+.boton-subir {
+  position: fixed;
+  right: clamp(16px, 3vw, 32px);
+  bottom: clamp(16px, 3vw, 32px);
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  margin: 0;
+  border: 1px solid var(--color-border-accent);
+  border-radius: 50%;
+  background-color: #161b29e6;
+  backdrop-filter: blur(8px);
+  color: var(--color-accent);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(18px) scale(0.9);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.boton-subir.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+
+.boton-subir.visible:hover,
+.boton-subir.visible:focus-visible {
+  border-color: var(--color-accent);
+  background-color: #1d2438;
+  transform: translateY(-3px) scale(1.05);
+}
+
+.tooltip-subir {
+  position: absolute;
+  right: 62px;
+  top: 50%;
+  transform: translateY(-50%) translateX(8px);
+  padding: 0.45rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--color-border-accent);
+  background: #161b29f2;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.tooltip-subir.visible {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .contenedor-recursos {
+    grid-template-columns: repeat(3, 1fr);
+    padding-inline: 20px;
+  }
+
+  .contenedor-recursos > div {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .contenedor-sugerencias > div {
+    padding-inline: 30px;
+  }
+
+  .contenedor-sugerencias-texto {
+    font-size: 28px;
+  }
+}
+
 @media (max-width: 900px) {
+  header,
+  .nav-header {
+    height: auto;
+  }
+
+  .nav-header {
+    padding: 15px 20px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .menu li,
+  footer li {
+    padding: 8px 12px;
+  }
+
+  .acerca-de-nosotros-redes {
+    min-height: 0;
+    padding: 20px;
+    flex-wrap: wrap;
+  }
+
+  .contenedor-recursos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contenedor-sugerencias {
+    flex-direction: column;
+    min-height: 0;
+    padding: 30px 0;
+  }
+
+  .contenedor-sugerencias > div {
+    height: auto;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .contenedor-sugerencias-texto {
+    text-align: center;
+  }
+
   .hero-categoria {
     flex-direction: column;
     align-items: flex-start;
@@ -1167,175 +1112,28 @@ footer {
   .hero-stats {
     flex: none;
   }
-}
 
-.filtro-select {
-  padding: 0.4rem 0.8rem;
-  border-radius: 999px;
-  border: 1px solid #555;
-  background: #1d212e;
-  color: #d2d2d3;
-  font: inherit;
-  max-width: 100%;
-}
+  footer {
+    flex-direction: column;
+    height: auto;
+    padding: 30px 20px;
+    gap: 30px;
+  }
 
-.barra-buscador {
-  display: flex;
-  gap: 0.6rem;
-  align-items: center;
-  margin: 1rem 0;
-}
+  .disclaimer,
+  .disclaimer div {
+    width: 100%;
+    flex: none;
+    height: auto;
+  }
 
-.input-buscador {
-  flex: 1;
-  padding: 0.6rem 0.9rem;
-  border-radius: 8px;
-  border: 1px solid #3a4052;
-  background: #1d212e;
-  color: #d2d2d3;
-  font-size: 0.95rem;
-}
-
-.btn-limpiar-filtros {
-  padding: 0.45rem 0.9rem;
-  border-radius: 999px;
-  border: 1px solid #5a627a;
-  background: transparent;
-  color: #d2d2d3;
-  cursor: pointer;
-  font-size: 0.85rem;
-}
-
-.btn-limpiar-filtros:hover {
-  border-color: #d2d2d3;
-}
-
-.badge-idioma {
-  display: inline-block;
-  padding: 0.1rem 0.45rem;
-  margin-left: 0.35rem;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  border-radius: 4px;
-  border: 1px solid #4a5568;
-  color: #cbd5e1;
-  vertical-align: middle;
-}
-
-.tarjeta-meta {
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
-  margin-bottom: 0.45rem;
-  flex-wrap: wrap;
-}
-
-.tarjeta-icono {
-  font-size: 1rem;
-  line-height: 1;
-}
-
-.badge-media {
-  font-size: 0.7rem;
-  font-weight: 600;
-  padding: 0.12rem 0.5rem;
-  border-radius: 999px;
-  border: 1px solid transparent;
-}
-
-.badge-pelicula {
-  color: #7cc4ff;
-  border-color: rgba(124, 196, 255, 0.35);
-  background: rgba(124, 196, 255, 0.1);
-}
-
-.badge-serie {
-  color: #f6d365;
-  border-color: rgba(246, 211, 101, 0.35);
-  background: rgba(246, 211, 101, 0.1);
-}
-
-.badge-anio {
-  font-size: 0.72rem;
-  color: #9aa3b2;
-  margin-left: auto;
-}
-
-.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados {
-  grid-column: 1 / -1;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  min-height: 0;
-  margin: 0.25rem 0 1rem;
-  padding: 0;
-  border: none;
-  background: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0.65rem;
-  cursor: default;
-}
-
-.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados:hover {
-  border-color: transparent;
-}
-
-.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados > a.banner-recomendado {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-  width: 100%;
-  min-height: 110px;
-  height: auto;
-  padding: 1.25rem 2rem;
-  border-radius: 14px;
-  border: 1px solid rgba(116, 192, 252, 0.35);
-  background: linear-gradient(90deg, #1d212e 0%, #1a2438 100%);
-  color: var(--color-text);
-  text-decoration: none;
-  text-align: left;
-  transition: border-color 0.2s ease, transform 0.15s ease;
-}
-
-.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados > a.banner-recomendado:hover {
-  border-color: var(--color-accent);
-  color: var(--color-text);
-  transform: translateY(-1px);
-}
-
-.banner-recomendado-info {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.5rem 0.9rem;
-  text-align: left;
-}
-
-.banner-recomendado-tag {
-  font-size: 0.72rem;
-  font-weight: 600;
-  padding: 0.2rem 0.65rem;
-  border-radius: 999px;
-  color: var(--color-accent);
-  background: rgba(116, 192, 252, 0.12);
-  border: 1px solid rgba(116, 192, 252, 0.35);
-}
-
-.banner-recomendado-desc {
-  font-size: 0.9rem;
-  color: #9aa3b2;
-}
-
-.banner-recomendado-cta {
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--color-accent);
-  white-space: nowrap;
+  .menu-footer {
+    width: 100%;
+    flex: none;
+    height: auto;
+    align-items: flex-start;
+    justify-content: space-around;
+  }
 }
 
 @media (max-width: 700px) {
@@ -1343,5 +1141,209 @@ footer {
     flex-direction: column;
     align-items: flex-start;
     padding: 1.1rem 1.25rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav-header {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .logo,
+  .logo div {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .menu {
+    justify-content: center;
+  }
+
+  .titulo-recorrido .recorrido-menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .titulo-recorrido .recorrido-menu li {
+    display: block;
+    width: 100%;
+    padding: 0;
+  }
+
+  .titulo-recorrido .recorrido-menu button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 56px;
+    padding: 10px 12px;
+    line-height: 1.25;
+    text-align: center;
+  }
+
+  .titulo-recorrido .recorrido-menu li:has(button[data-categoria="universidades_gratuitas"]) {
+    grid-column: 1 / -1;
+  }
+
+  .recorrido-menu button[aria-pressed="true"] {
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .titulo-recorrido .recorrido-menu li:has(button[aria-pressed="true"]) {
+    border-color: var(--color-accent);
+  }
+
+  .made-in-argentina {
+    height: 90px;
+  }
+
+  .acerca-de-nosotros {
+    min-height: 0;
+    padding: 30px 20px;
+  }
+
+  .acerca-de-nosotros-presentacion {
+    font-size: 24px;
+  }
+
+  .acerca-de-nosotros-presentacion h1 {
+    font-size: 1.6em;
+    overflow-wrap: anywhere;
+  }
+
+  .acerca-de-nosotros br,
+  .subtitulo1 br {
+    display: none;
+  }
+
+  .acerca-de-nosotros-redes {
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px 20px 30px;
+  }
+
+  .acerca-de-nosotros-redes a {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .acerca-de-nosotros-redes-instagram,
+  .acerca-de-nosotros-redes-discord {
+    width: 100%;
+    height: 220px;
+  }
+
+  .subtitulo1 {
+    min-height: 0;
+    padding: 20px 20px 50px;
+  }
+
+  .boton-index,
+  .boton-recursos {
+    margin-top: 30px;
+    padding: 22px 32px;
+  }
+
+  .contenedor-recursos {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 20px 20px 40px;
+  }
+
+  .contenedor-recursos > div {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 110px;
+  }
+
+  .contenedor-recursos > div a {
+    padding: 20px 14px;
+  }
+
+  .contenedor-recursos .tarjeta-universidad {
+    overflow-y: visible;
+    padding: 16px;
+  }
+
+  .tarjeta-universidad li a {
+    display: inline-block;
+    padding: 4px 0;
+    font-size: 0.9rem;
+  }
+
+  .contenedor-sugerencias {
+    margin: 30px 0;
+    padding: 30px 20px;
+    gap: 20px;
+  }
+
+  .contenedor-sugerencias > div {
+    flex-direction: column;
+    padding-inline: 0;
+    gap: 14px;
+  }
+
+  .contenedor-sugerencias-texto {
+    font-size: 22px;
+  }
+
+  .contenedor-sugerencias .boton-recursos {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .filtro-fila {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .filtro-etiqueta {
+    flex: none;
+    padding-top: 0;
+  }
+
+  footer {
+    align-items: center;
+    padding: 30px 20px 40px;
+    gap: 28px;
+    text-align: center;
+  }
+
+  .disclaimer,
+  .disclaimer div {
+    align-items: center;
+    width: 100%;
+    text-align: center;
+  }
+
+  .menu-footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .menu-footer ul {
+    align-items: center;
+    gap: 4px;
+    list-style: none;
+  }
+
+  .menu-footer a {
+    display: inline-block;
+    padding: 6px 4px;
+  }
+
+  .contacto ul {
+    align-items: center;
   }
 }

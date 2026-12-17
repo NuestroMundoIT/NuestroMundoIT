@@ -666,19 +666,99 @@ function actualizarResumen(totalUnis, totalCentros) {
     resumen.textContent = partes.length ? "Mostrando " + partes.join(" y ") : "";
 }
 
-// Botón de flecha que lleva de nuevo al menú. Va al final del contenedor.
+// Botón de flecha que permite: subir directo al menu con un click o subir moderamemente al mantener presionado.
 function crearBotonSubir() {
     const boton = document.createElement("button");
     boton.type = "button";
     boton.className = "boton-subir";
-    boton.setAttribute("aria-label", "Volver al menú");
+    boton.setAttribute("aria-label", "Volver al menú (mantener para subir despacio)");
     boton.textContent = "↑";
+
+    boton.title = "Clic: ir al menú · Mantener: subir despacio";
+
+    // Aviso único (no vuelve a salir una vez visto)
+    const CLAVE_AVISO_SUBIR = "nmit_aviso_subir";
+    let avisoSubir = null;
+    try {
+        if (!localStorage.getItem(CLAVE_AVISO_SUBIR)) {
+            avisoSubir = document.createElement("span");
+            avisoSubir.className = "tooltip-subir";
+            avisoSubir.textContent = "Tip: mantenela presionada para subir despacio";
+            boton.append(avisoSubir);
+        }
+    } catch {}
+
+    const ocultarAviso = () => {
+        if (!avisoSubir) return;
+        avisoSubir.classList.remove("visible");
+        try {
+            localStorage.setItem(CLAVE_AVISO_SUBIR, "1");
+        } catch {}
+        avisoSubir = null;
+    };
+
+    let rafId = null;
+    let timerHold = null;
+    let manteniendo = false;
+    const VELOCIDAD = 14; // píxeles por frame (subí o bajá para ajustar la velocidad)
+
+    const detenerSubida = () => {
+        clearTimeout(timerHold);
+        if (rafId !== null) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+        }
+    };
+
+    const subirPaso = () => {
+        if (window.scrollY <= 0) {
+            detenerSubida();
+            return;
+        }
+        window.scrollBy(0, -VELOCIDAD);
+        rafId = requestAnimationFrame(subirPaso);
+    };
+
+    boton.addEventListener("pointerdown", () => {
+        manteniendo = false;
+        detenerSubida();
+        // Si lo sostenés más de 200 ms, arranca la subida continua
+        timerHold = setTimeout(() => {
+            manteniendo = true;
+            subirPaso();
+        }, 200);
+    });
+
+    ["pointerup", "pointerleave", "pointercancel"].forEach((ev) => {
+        boton.addEventListener(ev, detenerSubida);
+    });
+
     boton.addEventListener("click", () => {
+        // Si venía manteniendo presionado, no salta de golpe al menú
+        if (manteniendo) {
+            manteniendo = false;
+            return;
+        }
         const destino =
             (menuComenzaRecorrido && menuComenzaRecorrido.closest(".titulo-recorrido")) ||
             menuComenzaRecorrido;
         if (destino) destino.scrollIntoView({ behavior: "smooth", block: "start" });
+        else window.scrollTo({ top: 0, behavior: "smooth" });
     });
+
+    // Muestra la flecha solo después de bajar un poco
+    const actualizarVisibilidad = () => {
+        boton.classList.toggle("visible", window.scrollY > 350);
+
+        if (window.scrollY > 350 && avisoSubir && !avisoSubir.classList.contains("visible")) {
+            avisoSubir.classList.add("visible");
+            setTimeout(ocultarAviso, 5000); // se oculta solo a los 5 segundos
+        }
+    };
+
+    window.addEventListener("scroll", actualizarVisibilidad, { passive: true });
+    actualizarVisibilidad();
+
     return boton;
 }
 
