@@ -686,7 +686,6 @@ footer {
   cursor: default;
 }
 
-
 .modo-universidades .subtitulo-categoria {
   margin: 20px 0 0;
   padding-bottom: 8px;
@@ -859,7 +858,7 @@ footer {
   flex-direction: column;
   gap: 12px;
   width: 100%;
-  max-width: none;              
+  max-width: none;
   margin: 0;
   padding: 10px clamp(20px, 4vw, 60px);
 }
@@ -901,7 +900,9 @@ footer {
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
-  transition: border-color 0.2s, background-color 0.2s;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
 }
 
 .chip:hover,
@@ -988,7 +989,9 @@ footer {
   }
 
   /* el botón de universidades tiene el texto más largo: ocupa las 2 columnas */
-  .titulo-recorrido .recorrido-menu li:has(button[data-categoria="universidades_gratuitas"]) {
+  .titulo-recorrido
+    .recorrido-menu
+    li:has(button[data-categoria="universidades_gratuitas"]) {
     grid-column: 1 / -1;
   }
 
@@ -1068,7 +1071,7 @@ footer {
   align-items: center;
   gap: 40px;
   width: 100%;
-  max-width: none;              
+  max-width: none;
   margin: 0;
   padding: 30px clamp(20px, 4vw, 60px);
   text-align: left;
@@ -1167,94 +1170,178 @@ footer {
 }
 
 .filtro-select {
-    padding: 0.4rem 0.8rem;
-    border-radius: 999px;
-    border: 1px solid #555;
-    background: #1d212e;
-    color: #d2d2d3;
-    font: inherit;
-    max-width: 100%;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid #555;
+  background: #1d212e;
+  color: #d2d2d3;
+  font: inherit;
+  max-width: 100%;
 }
 
 .barra-buscador {
-    display: flex;
-    gap: 0.6rem;
-    align-items: center;
-    margin: 1rem 0;
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  margin: 1rem 0;
 }
 
 .input-buscador {
-    flex: 1;
-    padding: 0.6rem 0.9rem;
-    border-radius: 8px;
-    border: 1px solid #3a4052;
-    background: #1d212e;
-    color: #d2d2d3;
-    font-size: 0.95rem;
+  flex: 1;
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #3a4052;
+  background: #1d212e;
+  color: #d2d2d3;
+  font-size: 0.95rem;
 }
 
 .btn-limpiar-filtros {
-    padding: 0.45rem 0.9rem;
-    border-radius: 999px;
-    border: 1px solid #5a627a;
-    background: transparent;
-    color: #d2d2d3;
-    cursor: pointer;
-    font-size: 0.85rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #5a627a;
+  background: transparent;
+  color: #d2d2d3;
+  cursor: pointer;
+  font-size: 0.85rem;
 }
 
 .btn-limpiar-filtros:hover {
-    border-color: #d2d2d3;
+  border-color: #d2d2d3;
 }
 
 .badge-idioma {
-    display: inline-block;
-    padding: 0.1rem 0.45rem;
-    margin-left: 0.35rem;
-    font-size: 0.7rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    border-radius: 4px;
-    border: 1px solid #4a5568;
-    color: #cbd5e1;
-    vertical-align: middle;
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  margin-left: 0.35rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  border: 1px solid #4a5568;
+  color: #cbd5e1;
+  vertical-align: middle;
 }
 
 .tarjeta-meta {
-    display: flex;
-    align-items: center;
-    gap: 0.45rem;
-    margin-bottom: 0.45rem;
-    flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.45rem;
+  flex-wrap: wrap;
 }
 
 .tarjeta-icono {
-    font-size: 1rem;
-    line-height: 1;
+  font-size: 1rem;
+  line-height: 1;
 }
 
 .badge-media {
-    font-size: 0.7rem;
-    font-weight: 600;
-    padding: 0.12rem 0.5rem;
-    border-radius: 999px;
-    border: 1px solid transparent;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
 }
 
 .badge-pelicula {
-    color: #7cc4ff;
-    border-color: rgba(124, 196, 255, 0.35);
-    background: rgba(124, 196, 255, 0.1);
+  color: #7cc4ff;
+  border-color: rgba(124, 196, 255, 0.35);
+  background: rgba(124, 196, 255, 0.1);
 }
 
 .badge-serie {
-    color: #f6d365;
-    border-color: rgba(246, 211, 101, 0.35);
-    background: rgba(246, 211, 101, 0.1);
+  color: #f6d365;
+  border-color: rgba(246, 211, 101, 0.35);
+  background: rgba(246, 211, 101, 0.1);
 }
 
 .badge-anio {
-    font-size: 0.72rem;
-    color: #9aa3b2;
-    margin-left: auto;
+  font-size: 0.72rem;
+  color: #9aa3b2;
+  margin-left: auto;
+}
+
+.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  margin: 0.25rem 0 1rem;
+  padding: 0;
+  border: none;
+  background: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  cursor: default;
+}
+
+.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados:hover {
+  border-color: transparent;
+}
+
+.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados > a.banner-recomendado {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  width: 100%;
+  min-height: 110px;
+  height: auto;
+  padding: 1.25rem 2rem;
+  border-radius: 14px;
+  border: 1px solid rgba(116, 192, 252, 0.35);
+  background: linear-gradient(90deg, #1d212e 0%, #1a2438 100%);
+  color: var(--color-text);
+  text-decoration: none;
+  text-align: left;
+  transition: border-color 0.2s ease, transform 0.15s ease;
+}
+
+.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados > a.banner-recomendado:hover {
+  border-color: var(--color-accent);
+  color: var(--color-text);
+  transform: translateY(-1px);
+}
+
+.banner-recomendado-info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.9rem;
+  text-align: left;
+}
+
+.banner-recomendado-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  color: var(--color-accent);
+  background: rgba(116, 192, 252, 0.12);
+  border: 1px solid rgba(116, 192, 252, 0.35);
+}
+
+.banner-recomendado-desc {
+  font-size: 0.9rem;
+  color: #9aa3b2;
+}
+
+.banner-recomendado-cta {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .contenedor-recursos:not(.modo-universidades) > div.banners-recomendados > a.banner-recomendado {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.1rem 1.25rem;
+  }
 }

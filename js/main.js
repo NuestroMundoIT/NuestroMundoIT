@@ -140,7 +140,7 @@ function crearTarjeta(element) {
             else if (host.includes("filmaffinity.com")) sitio = "Filmaffinity";
             else if (host.includes("wikipedia.org")) sitio = "Wikipedia";
             else sitio = host;
-        } catch {}
+        } catch { }
 
         const fuente = document.createElement("span");
         fuente.className = "tarjeta-fuente";
@@ -1140,6 +1140,49 @@ function construirPaginaUniversidades(Regiónes) {
 // 9) MOSTRAR UNA CATEGORÍA Y MENÚ
 // =====================================================================
 
+const PAGINAS_RECOMENDADAS_MEDIA = [
+    {
+        nombre: "El Videoclub Argento",
+        descripcion: "Archivo digital sin fines de lucro con miles de películas argentinas de distintas épocas.",
+        enlace: "https://elvideoclubargento.com.ar/"
+    }
+];
+
+function crearBannersRecomendados(lista) {
+    const wrap = document.createElement("div");
+    wrap.className = "banners-recomendados";
+
+    lista.forEach((sitio) => {
+        const banner = crearEnlace(sitio.enlace, "");
+        banner.className = "banner-recomendado";
+
+        const info = document.createElement("div");
+        info.className = "banner-recomendado-info";
+
+        const etiqueta = document.createElement("span");
+        etiqueta.className = "banner-recomendado-tag";
+        etiqueta.textContent = "Página recomendada";
+
+        const titulo = document.createElement("strong");
+        titulo.textContent = sitio.nombre;
+
+        const desc = document.createElement("span");
+        desc.className = "banner-recomendado-desc";
+        desc.textContent = sitio.descripcion;
+
+        info.append(etiqueta, titulo, desc);
+
+        const cta = document.createElement("span");
+        cta.className = "banner-recomendado-cta";
+        cta.textContent = "Visitar ↗";
+
+        banner.append(info, cta);
+        wrap.append(banner);
+    });
+
+    return wrap;
+}
+
 function mostrarCategoria(clave) {
     if (!contenedorRecursos) return;
 
@@ -1255,6 +1298,14 @@ function mostrarCategoria(clave) {
         ordenados.forEach(([claveCat, { titulo, contenido }]) => {
             if (filtroRecurso && claveCat !== filtroRecurso) return;
             elementos.push(crearTitulo("subtitulo-categoria", titulo));
+
+            if (
+                clave === "peliculas_series" &&
+                normalizar(titulo) === "pelicula" &&
+                PAGINAS_RECOMENDADAS_MEDIA.length
+            ) {
+                elementos.push(crearBannersRecomendados(PAGINAS_RECOMENDADAS_MEDIA));
+            }
             elementos.push(...contenido.map(crearTarjeta));
             totalMostrados += contenido.length;
         });
@@ -1267,24 +1318,6 @@ function mostrarCategoria(clave) {
         }
 
         contenedorRecursos.replaceChildren(...elementos);
-        return;
-    }
-
-    // Películas y series (no necesitan enlace)
-    if (clave === "peliculas_series") {
-        const lista = Array.isArray(datos.peliculas_series)
-            ? datos.peliculas_series
-            : [];
-
-        if (lista.length === 0) {
-            mostrarMensaje("Todavía no hay películas en esta categoría.");
-            return;
-        }
-
-        contenedorRecursos.replaceChildren(
-            ...lista.map(crearTarjetaPelicula)
-        );
-
         return;
     }
 
