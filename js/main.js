@@ -1205,6 +1205,8 @@ function mostrarCategoria(clave) {
         return;
     }
 
+    const lista = Array.isArray(datos[clave]) ? datos[clave] : [];
+
     const items = lista
         .filter((item) => esEnlaceSeguro(item.enlace))
         .filter((item) => coincideBusqueda(item.nombre, item.plataforma, item.aclaracion));
