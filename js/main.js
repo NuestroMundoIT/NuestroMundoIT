@@ -1145,6 +1145,11 @@ const PAGINAS_RECOMENDADAS_MEDIA = [
         nombre: "El Videoclub Argento",
         descripcion: "Archivo digital sin fines de lucro con miles de películas argentinas de distintas épocas.",
         enlace: "https://elvideoclubargento.com.ar/"
+    },
+    {
+        nombre: "CINE.AR Play",
+        descripcion: "Plataforma gratuita de video a demanda de contenidos audiovisuales argentinos: películas, series, documentales y cortos.",
+        enlace: "https://play.cine.ar/bienvenida/"
     }
 ];
 
