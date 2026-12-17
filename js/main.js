@@ -471,12 +471,6 @@ function crearBarraFiltroRecursos() {
     const btnLimpiar = crearBotonLimpiar(() => limpiarFiltrosRecursos(categoriaActual));
     btnLimpiar.id = "btnLimpiarRecursos";
 
-    barra.append(
-        crearFila("Categoría", "filaCategoriaRecurso"),
-        btnLimpiar,
-        resumen
-    );
-
     return barra;
 }
 
