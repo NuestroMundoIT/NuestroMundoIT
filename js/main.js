@@ -9,7 +9,7 @@ const discordAnuncio = document.getElementById("discordAnuncio");
 // Categoría que se muestra apenas carga la página
 const CATEGORIA_INICIAL = "cursos_gratuitos";
 // Categorías cuyos ítems se agrupan por el campo "categoria" del JSON.
-const CATEGORIAS_AGRUPADAS = ["recursos_opensource"];
+const CATEGORIAS_AGRUPADAS = ["recursos_opensource", "peliculas_series"];
 
 // =====================================================================
 // 2) AVISOS (ventanitas de SweetAlert)
@@ -82,14 +82,46 @@ function crearTarjeta(element) {
 
     const enlace = crearEnlace(element.enlace, "");
 
+    const catNorm = normalizar(element.categoria);
+    const esAudiovisual = catNorm === "pelicula" || catNorm === "serie";
+
+    if (esAudiovisual) {
+        const meta = document.createElement("div");
+        meta.className = "tarjeta-meta";
+
+        const icono = document.createElement("span");
+        icono.className = "tarjeta-icono";
+        icono.setAttribute("aria-hidden", "true");
+        icono.textContent = catNorm === "serie" ? "📺" : "🎬";
+
+        const badgeTipo = document.createElement("span");
+        badgeTipo.className = catNorm === "serie"
+            ? "badge-media badge-serie"
+            : "badge-media badge-pelicula";
+        badgeTipo.textContent = element.categoria.trim();
+
+        meta.append(icono, badgeTipo);
+
+        if (element.anio && String(element.anio).trim() !== "") {
+            const anio = document.createElement("span");
+            anio.className = "badge-anio";
+            anio.textContent = String(element.anio).trim();
+            meta.append(anio);
+        }
+
+        enlace.append(meta);
+    }
+
     const p = document.createElement("p");
     p.textContent = texto;
+
     if (element.idioma && element.idioma.trim() !== "") {
         const badge = document.createElement("span");
         badge.className = "badge-idioma";
-        badge.textContent = element.idioma.trim().toUpperCase();
+        badge.textContent = element.idioma.trim();
         p.append(" ", badge);
     }
+
     enlace.append(p);
 
     if (element.aclaracion && element.aclaracion.trim() !== "") {
@@ -99,7 +131,47 @@ function crearTarjeta(element) {
         enlace.append(nota);
     }
 
+    if (esAudiovisual) {
+        let sitio = "sitio oficial";
+        try {
+            const host = new URL(element.enlace).hostname.replace(/^www\./, "");
+            if (host.includes("imdb.com")) sitio = "IMDb";
+            else if (host.includes("themoviedb.org")) sitio = "TMDB";
+            else if (host.includes("filmaffinity.com")) sitio = "Filmaffinity";
+            else if (host.includes("wikipedia.org")) sitio = "Wikipedia";
+            else sitio = host;
+        } catch {}
+
+        const fuente = document.createElement("span");
+        fuente.className = "tarjeta-fuente";
+        fuente.textContent = `Ver ficha en ${sitio} ↗`;
+        enlace.append(fuente);
+    }
+
     tarjeta.append(enlace);
+    return tarjeta;
+}
+
+function crearTarjetaPelicula(pelicula) {
+    const tarjeta = document.createElement("article");
+    tarjeta.className = "tarjeta-pelicula";
+
+    const imagen = document.createElement("img");
+    imagen.src = pelicula.imagen;
+    imagen.alt = pelicula.nombre;
+    imagen.loading = "lazy";
+
+    const contenido = document.createElement("div");
+
+    const titulo = document.createElement("h3");
+    titulo.textContent = pelicula.nombre;
+
+    const descripcion = document.createElement("p");
+    descripcion.textContent = pelicula.descripcion;
+
+    contenido.append(titulo, descripcion);
+    tarjeta.append(imagen, contenido);
+
     return tarjeta;
 }
 
@@ -661,10 +733,14 @@ const HEROES = {
         }
     },
     peliculas_series: {
-        badges: ["Cine y series", "Recomendados"],
+        badges: ["Cine y series", "STEAM"],
         titulo: [["Películas y ", ""], ["series ", "azul"], ["para ", ""], ["ver", "amarillo"]],
-        descripcion: "Una selección de películas y series relacionadas con el mundo de la tecnología.",
-        stats: (d) => [{ valor: contar(d.peliculas_series) + "", etiqueta: "Títulos" }]
+        descripcion: "Una selección de películas y series argentinas que acercan la ciencia, la tecnología, la ingeniería, el arte y las matemáticas a través del lenguaje audiovisual.",
+        stats: (d) => [{
+            valor: (d.peliculas_series || []).length + "",
+            etiqueta: "Títulos"
+        }]
+
     },
     cursos_gratuitos: {
         badges: ["100% Gratuito", "Cursos"],
@@ -1183,6 +1259,24 @@ function mostrarCategoria(clave) {
         }
 
         contenedorRecursos.replaceChildren(...elementos);
+        return;
+    }
+
+    // Películas y series (no necesitan enlace)
+    if (clave === "peliculas_series") {
+        const lista = Array.isArray(datos.peliculas_series)
+            ? datos.peliculas_series
+            : [];
+
+        if (lista.length === 0) {
+            mostrarMensaje("Todavía no hay películas en esta categoría.");
+            return;
+        }
+
+        contenedorRecursos.replaceChildren(
+            ...lista.map(crearTarjetaPelicula)
+        );
+
         return;
     }
 

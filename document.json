@@ -8362,5 +8362,119 @@
             "categoria": "Diseño",
             "idioma": "Ingles"
         }
+    ],
+    "peliculas_series": [
+        {
+            "nombre": "The Social Network",
+            "enlace": "https://www.imdb.com/title/tt1285016/",
+            "aclaracion": "La historia de cómo nació Facebook en una habitación de universidad y los conflictos legales que surgieron con su crecimiento.",
+            "categoria": "Película",
+            "anio": "2010"
+        },
+        {
+            "nombre": "The Imitation Game",
+            "enlace": "https://www.imdb.com/title/tt2084970/",
+            "aclaracion": "Biografía de Alan Turing y el equipo que logró descifrar el código Enigma durante la Segunda Guerra Mundial, clave para la computación moderna.",
+            "categoria": "Película",
+            "anio": "2014"
+        },
+        {
+            "nombre": "Pirates of Silicon Valley",
+            "enlace": "https://www.imdb.com/title/tt0168122/",
+            "aclaracion": "Clásico sobre la rivalidad histórica entre Steve Jobs (Apple) y Bill Gates (Microsoft) en los inicios de la informática personal.",
+            "categoria": "Película",
+            "anio": "1999"
+        },
+        {
+            "nombre": "Hidden Figures",
+            "enlace": "https://www.imdb.com/title/tt4846340/",
+            "aclaracion": "La historia real de las matemáticas afroamericanas que hicieron posible los primeros vuelos espaciales de la NASA.",
+            "categoria": "Película",
+            "anio": "2016"
+        },
+        {
+            "nombre": "Ex Machina",
+            "enlace": "https://www.imdb.com/title/tt0470752/",
+            "aclaracion": "Thriller de ciencia ficción centrado en el test de Turing, la inteligencia artificial y los límites éticos de la tecnología.",
+            "categoria": "Película",
+            "anio": "2014"
+        },
+        {
+            "nombre": "Her",
+            "enlace": "https://www.imdb.com/title/tt1798709/",
+            "aclaracion": "Reflexión sobre el vínculo humano con los asistentes de inteligencia artificial y la tecnología conversacional.",
+            "categoria": "Película",
+            "anio": "2013"
+        },
+        {
+            "nombre": "WarGames",
+            "enlace": "https://www.imdb.com/title/tt0086567/",
+            "aclaracion": "Un joven entusiasta de la informática accede por accidente a una supercomputadora militar y desata una crisis global.",
+            "categoria": "Película",
+            "anio": "1983"
+        },
+        {
+            "nombre": "The Matrix",
+            "enlace": "https://www.imdb.com/title/tt0133093/",
+            "aclaracion": "Clásico de culto que mezcla programación, ciberseguridad y filosofía sobre la realidad simulada.",
+            "categoria": "Película",
+            "anio": "1999"
+        },
+        {
+            "nombre": "Snowden",
+            "enlace": "https://www.imdb.com/title/tt3774114/",
+            "aclaracion": "Basada en hechos reales sobre el exanalista de la NSA que filtró documentos sobre vigilancia masiva digital.",
+            "categoria": "Película",
+            "anio": "2016"
+        },
+        {
+            "nombre": "Jobs",
+            "enlace": "https://www.imdb.com/title/tt2357129/",
+            "aclaracion": "Recorrido por la vida y carrera de Steve Jobs desde el garaje hasta convertir a Apple en un gigante tecnológico.",
+            "categoria": "Película",
+            "anio": "2013"
+        },
+        {
+            "nombre": "Mr. Robot",
+            "enlace": "https://www.imdb.com/title/tt4158110/",
+            "aclaracion": "Serie destacada por su realismo técnico en ciberseguridad, ingeniería social y hacking ético.",
+            "categoria": "Serie",
+            "anio": "2015–2019"
+        },
+        {
+            "nombre": "Silicon Valley",
+            "enlace": "https://www.imdb.com/title/tt2575988/",
+            "aclaracion": "Comedia ácida sobre un grupo de programadores intentando levantar una startup tecnológica desde cero.",
+            "categoria": "Serie",
+            "anio": "2014–2019"
+        },
+        {
+            "nombre": "Halt and Catch Fire",
+            "enlace": "https://www.imdb.com/title/tt2543312/",
+            "aclaracion": "Drama ambientado en los años ochenta y noventa sobre los pioneros de las computadoras personales e internet.",
+            "categoria": "Serie",
+            "anio": "2014–2017"
+        },
+        {
+            "nombre": "Black Mirror",
+            "enlace": "https://www.imdb.com/title/tt2085059/",
+            "aclaracion": "Antología que explora el impacto social, psicológico y ético de la tecnología moderna y futura.",
+            "categoria": "Serie",
+            "anio": "2011–presente"
+        },
+        {
+            "nombre": "The IT Crowd",
+            "enlace": "https://www.imdb.com/title/tt0487831/",
+            "aclaracion": "Comedia británica sobre el día a día de un equipo de soporte técnico encerrado en el sótano de una empresa.",
+            "categoria": "Serie",
+            "anio": "2006–2013"
+        },
+        {
+            "nombre": "Devs",
+            "enlace": "https://www.imdb.com/title/tt8134186/",
+            "aclaracion": "Miniserie de suspenso enfocada en una división secreta de computación cuántica dentro de una empresa tecnológica.",
+            "categoria": "Serie",
+            "anio": "2020"
+        }
     ]
 }
