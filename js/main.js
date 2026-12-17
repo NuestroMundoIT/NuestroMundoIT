@@ -208,6 +208,8 @@ let filtroRegión = "";
 let filtroZona = "";
 let filtroGrado = "";
 let filtroLocalidad = "";
+let filtroRecurso = "";
+let barraFiltroRecursos = null;
 let barraFiltro = null;
 
 // --- Recordar dónde estaba el usuario al recargar la página ---
@@ -225,6 +227,7 @@ function guardarEstado() {
             zona: filtroZona,
             grado: filtroGrado,
             localidad: filtroLocalidad,
+            recurso: filtroRecurso,
             scroll: window.scrollY
         }));
     } catch {
@@ -348,6 +351,23 @@ function crearBarraFiltro() {
     return barra;
 }
 
+function crearBarraFiltroRecursos() {
+    const barra = document.createElement("div");
+    barra.className = "filtro-Regiónes";
+    barra.hidden = true;
+
+    const resumen = document.createElement("p");
+    resumen.className = "filtro-resumen";
+    resumen.id = "filtroRecursosResumen";
+    resumen.setAttribute("aria-live", "polite");
+
+    barra.append(
+        crearFila("Categoría", "filaCategoriaRecurso"),
+        resumen
+    );
+    return barra;
+}
+
 // Llena los chips con lo que realmente hay en los datos.
 function llenarFiltro(Regiónes) {
     const filaRegión = barraFiltro.querySelector("#filaRegión");
@@ -458,6 +478,12 @@ if (menuComenzaRecorrido && contenedorRecursos) {
     barraFiltro = crearBarraFiltro();
     menuComenzaRecorrido.after(barraFiltro);
     contenedorRecursos.after(crearBotonSubir());
+    if (menuComenzaRecorrido && contenedorRecursos) {
+    barraFiltro = crearBarraFiltro();
+    barraFiltroRecursos = crearBarraFiltroRecursos();
+    menuComenzaRecorrido.after(barraFiltro, barraFiltroRecursos);
+    contenedorRecursos.after(crearBotonSubir());
+}
 }
 
 // =====================================================================
@@ -882,10 +908,12 @@ function mostrarCategoria(clave) {
     pintarHero(clave);
 
     const esUniversidades = clave === CLAVE_UNIVERSIDADES;
+    const esAgrupada = CATEGORIAS_AGRUPADAS.includes(clave);
     contenedorRecursos.classList.toggle("modo-universidades", esUniversidades);
 
-    // Los filtros solo se ven en universidades
+    // Los filtros solo se ven en su sección
     if (barraFiltro) barraFiltro.hidden = !esUniversidades;
+    if (barraFiltroRecursos) barraFiltroRecursos.hidden = !esAgrupada;
 
     // --- Universidades y centros (con filtros) ---
     if (esUniversidades) {
@@ -924,12 +952,13 @@ function mostrarCategoria(clave) {
         contenedorRecursos.replaceChildren(...elementos);
         return;
     }
-    // --- Recursos agrupados por "categoria" (bibliotecas, ONG, etc.) ---
-    if (CATEGORIAS_AGRUPADAS.includes(clave)) {
+    // --- Recursos agrupados por "categoria" (Bibliotecas, Diseño, etc.) ---
+    if (esAgrupada) {
         const lista = Array.isArray(datos[clave]) ? datos[clave] : [];
         const items = quitarRepetidos(lista.filter((item) => esEnlaceSeguro(item.enlace)));
 
         if (items.length === 0) {
+            if (barraFiltroRecursos) barraFiltroRecursos.hidden = true;
             mostrarMensaje("Todavía no hay recursos en esta categoría.");
             return;
         }
@@ -940,19 +969,46 @@ function mostrarCategoria(clave) {
             obtenerGrupo(grupos, titulo, () => []).push(item);
         });
 
-        const elementos = [];
-        [...grupos.values()]
-            .sort((a, b) => {
-                // "Otros" siempre al final, el resto alfabético
-                const aOtros = normalizar(a.titulo) === "otros";
-                const bOtros = normalizar(b.titulo) === "otros";
-                if (aOtros !== bOtros) return aOtros ? 1 : -1;
-                return a.titulo.localeCompare(b.titulo, "es");
-            })
-            .forEach(({ titulo, contenido }) => {
-                elementos.push(crearTitulo("subtitulo-categoria", titulo));
-                elementos.push(...contenido.map(crearTarjeta));
+        const ordenados = [...grupos.entries()].sort((a, b) => {
+            // "Otros" siempre al final, el resto alfabético
+            const aOtros = normalizar(a[1].titulo) === "otros";
+            const bOtros = normalizar(b[1].titulo) === "otros";
+            if (aOtros !== bOtros) return aOtros ? 1 : -1;
+            return a[1].titulo.localeCompare(b[1].titulo, "es");
+        });
+
+        // Si un filtro guardado ya no existe en el JSON, se limpia
+        if (filtroRecurso && !grupos.has(filtroRecurso)) {
+            filtroRecurso = "";
+        }
+
+        if (barraFiltroRecursos) {
+            const fila = barraFiltroRecursos.querySelector("#filaCategoriaRecurso");
+            const opciones = [{ valor: "", texto: "Todas" }].concat(
+                ordenados.map(([claveCat, { titulo }]) => ({ valor: claveCat, texto: titulo }))
+            );
+            pintarChips(fila, opciones, filtroRecurso, (valor) => {
+                filtroRecurso = valor;
+                mostrarCategoria(clave);
             });
+        }
+
+        const elementos = [];
+        let totalMostrados = 0;
+
+        ordenados.forEach(([claveCat, { titulo, contenido }]) => {
+            if (filtroRecurso && claveCat !== filtroRecurso) return;
+            elementos.push(crearTitulo("subtitulo-categoria", titulo));
+            elementos.push(...contenido.map(crearTarjeta));
+            totalMostrados += contenido.length;
+        });
+
+        if (barraFiltroRecursos) {
+            const resumen = barraFiltroRecursos.querySelector("#filtroRecursosResumen");
+            resumen.textContent = totalMostrados
+                ? `Mostrando ${totalMostrados} ${totalMostrados === 1 ? "recurso" : "recursos"}`
+                : "";
+        }
 
         contenedorRecursos.replaceChildren(...elementos);
         return;
@@ -1040,7 +1096,9 @@ if (contenedorRecursos) {
                 filtroZona = typeof guardado.zona === "string" ? guardado.zona : "";
                 filtroGrado = GRADOS.includes(guardado.grado) ? guardado.grado : "";
                 filtroLocalidad = typeof guardado.localidad === "string" ? guardado.localidad : "";
+                filtroRecurso = typeof guardado.recurso === "string" ? guardado.recurso : "";
                 if (existeBoton(guardado.categoria)) categoria = guardado.categoria;
+                
             }
 
             activarBoton(categoria);

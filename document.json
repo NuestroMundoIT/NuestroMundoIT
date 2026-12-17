@@ -7935,13 +7935,13 @@
         {
             "nombre": "Internet Archive",
             "enlace": "https://archive.org/",
-            "aclaracion": "biblioteca sin fines de lucro que ofrece millones de textos, películas, software, música, sitios web gratuitos y mucho más.",
+            "aclaracion": "Biblioteca sin fines de lucro que ofrece millones de textos, películas, software, música, sitios web gratuitos y mucho más.",
             "categoria": "Biblioteca"
         },
         {
             "nombre": "Biblioteca Científica Electrónica en Línea",
             "enlace": "https://www.scielo.org/es/",
-            "aclaracion": "Scientific Electronic Library Online es una biblioteca electrónica que conforma una red iberoamericana de colecciones de revistas científicas en texto completo y con acceso abierto, libre y gratuito.",
+            "aclaracion": "Scientific Electronic Library Online es una Biblioteca electrónica que conforma una red iberoamericana de colecciones de revistas científicas en texto completo y con acceso abierto, libre y gratuito.",
             "categoria": "Biblioteca"
         },
         {
@@ -7965,7 +7965,7 @@
         {
             "nombre": "Proyecto Gutenberg",
             "enlace": "https://www.gutenberg.org/",
-            "aclaracion": "biblioteca de libros electrónicos gratuitos.",
+            "aclaracion": "Biblioteca de libros electrónicos gratuitos.",
             "categoria": "Biblioteca"
         },
         {
@@ -7977,13 +7977,13 @@
         {
             "nombre": "OpenLibro",
             "enlace": "https://openlibro.com/",
-            "aclaracion": "biblioteca digital de libros gratuitos y legales en PDF, especializada en programación, informática, ciencia y tecnología. Todos los libros se distribuyen bajo licencias libres — Creative Commons, MIT, GPL, GFDL y otras — que permiten su descarga, lectura y uso legal.",
+            "aclaracion": "Biblioteca digital de libros gratuitos y legales en PDF, especializada en programación, informática, ciencia y tecnología. Todos los libros se distribuyen bajo licencias libres — Creative Commons, MIT, GPL, GFDL y otras — que permiten su descarga, lectura y uso legal.",
             "categoria": "Biblioteca"
         },
         {
             "nombre": "Openverse",
             "enlace": "https://openverse.org/es/",
-            "aclaracion": "biblioteca de fotos, imágenes y audios gratuitos, disponible para uso gratuito",
+            "aclaracion": "Biblioteca de fotos, imágenes y audios gratuitos, disponible para uso gratuito",
             "categoria": "Biblioteca"
         },
         {
@@ -7995,7 +7995,7 @@
         {
             "nombre": "JSTOR",
             "enlace": "https://www.jstor.org/",
-            "aclaracion": "JSTOR reúne revistas revisadas por pares, libros electrónicos académicos, fuentes primarias y millones de imágenes en una plataforma segura. Como socio sin fines de lucro de bibliotecas, museos y editoriales, seleccionamos y preservamos el contenido para que los enlaces se mantengan estables y las citas sean fiables.",
+            "aclaracion": "JSTOR reúne revistas revisadas por pares, libros electrónicos académicos, fuentes primarias y millones de imágenes en una plataforma segura. Como socio sin fines de lucro de Bibliotecas, museos y editoriales, seleccionamos y preservamos el contenido para que los enlaces se mantengan estables y las citas sean fiables.",
             "categoria": "Biblioteca"
         },
         {
@@ -8013,7 +8013,7 @@
         {
             "nombre": "OAPEN Library",
             "enlace": "https://www.oapen.org/",
-            "aclaracion": "OAPEN conecta a bibliotecas, editores, investigadores y financiadores con una infraestructura global para libros de acceso abierto revisados por pares, con el fin de impulsar la investigación y el bien público.",
+            "aclaracion": "OAPEN conecta a Bibliotecas, editores, investigadores y financiadores con una infraestructura global para libros de acceso abierto revisados por pares, con el fin de impulsar la investigación y el bien público.",
             "categoria": "Biblioteca"
         },
         {
@@ -8111,6 +8111,222 @@
             "enlace": "https://www.theodinproject.com/",
             "aclaracion": "Currículo gratuito y de código abierto mantenido por la comunidad para aprender desarrollo web full-stack desde cero.",
             "categoria": "Programacion"
+        },
+        {
+            "nombre": "OpenAlex",
+            "enlace": "https://openalex.org/",
+            "aclaracion": "Catálogo gratuito y de código abierto de la investigación científica mundial, con datos reutilizables bajo licencia abierta y acceso mediante web o API.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "Zenodo",
+            "enlace": "https://zenodo.org/",
+            "aclaracion": "Repositorio abierto mantenido por el CERN que permite buscar y descargar gratis publicaciones, conjuntos de datos, software y otros materiales de investigación.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "CORE",
+            "enlace": "https://core.ac.uk/",
+            "aclaracion": "Agregador global que reúne y facilita el acceso gratuito y sin límite a artículos científicos de acceso abierto de repositorios y revistas de todo el mundo.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "BASE (Bielefeld Academic Search Engine)",
+            "enlace": "https://www.base-search.net/",
+            "aclaracion": "Buscador académico especializado en recursos web de acceso abierto, con acceso a textos completos de múltiples disciplinas.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "OpenAIRE",
+            "enlace": "https://www.openaire.eu/",
+            "aclaracion": "Infraestructura europea de ciencia abierta que ofrece acceso libre y gratuito a publicaciones, datos y resultados de investigación.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "Paperity",
+            "enlace": "https://paperity.org/",
+            "aclaracion": "Agregador multidisciplinario de revistas y artículos académicos de acceso abierto que abarca desde ciencias y tecnología hasta humanidades y artes.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "PubMed Central",
+            "enlace": "https://pmc.ncbi.nlm.nih.gov/",
+            "aclaracion": "Archivo digital gratuito de artículos científicos a texto completo en el área de biomedicina y ciencias de la vida.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "PLOS",
+            "enlace": "https://plos.org/",
+            "aclaracion": "Editorial científica sin fines de lucro que publica revistas revisadas por pares de ciencia y medicina bajo acceso abierto.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "bioRxiv",
+            "enlace": "https://www.biorxiv.org/",
+            "aclaracion": "Servidor gratuito de archivo y distribución en línea para preimpresiones inéditas en ciencias de la vida, operado sin fines de lucro.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "La Referencia",
+            "enlace": "https://www.lareferencia.info/es/home",
+            "aclaracion": "Red latinoamericana y de España de ciencia abierta que reúne repositorios institucionales públicos para explorar resultados de investigación en acceso abierto.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "Librería CLACSO",
+            "enlace": "https://libreria.clacso.org/",
+            "aclaracion": "Librería Latinoamericana y Caribeña de Ciencias Sociales con libros y publicaciones editoriales de acceso abierto y licencias libres.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "BNE Digital",
+            "enlace": "https://bnedigital.bne.es/",
+            "aclaracion": "Colección digital de la Biblioteca Nacional de España con obras históricas, libros, prensa y manuscritos de acceso libre y gratuito.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "HathiTrust Digital Library",
+            "enlace": "https://www.hathitrust.org/",
+            "aclaracion": "Biblioteca digital sin fines de lucro que permite leer en línea gratis obras en dominio público y materiales con licencia de acceso abierto.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "Wikilibros",
+            "enlace": "https://es.wikibooks.org/",
+            "aclaracion": "Proyecto colaborativo en español de libros de texto y manuales libres gratuitos publicados bajo licencias abiertas.",
+            "categoria": "Biblioteca"
+        },
+        {
+            "nombre": "freeCodeCamp",
+            "enlace": "https://www.freecodecamp.org/espanol/",
+            "aclaracion": "Organización sin fines de lucro y de código abierto que ofrece lecciones interactivas, proyectos prácticos y certificaciones gratuitas de programación en español.",
+            "categoria": "Programacion"
+        },
+        {
+            "nombre": "MDN Web Docs",
+            "enlace": "https://developer.mozilla.org/es/",
+            "aclaracion": "Documentación técnica abierta y gratuita mantenida por Mozilla y la comunidad sobre tecnologías web como HTML, CSS y JavaScript.",
+            "categoria": "Programacion"
+        },
+        {
+            "nombre": "roadmap.sh",
+            "enlace": "https://roadmap.sh/",
+            "aclaracion": "Hojas de ruta interactivas, guías y rutas de aprendizaje gratuitas y de código abierto creadas por la comunidad de desarrollo.",
+            "categoria": "Programacion"
+        },
+        {
+            "nombre": "JavaScript.info",
+            "enlace": "https://es.javascript.info/",
+            "aclaracion": "Tutorial completo, gratuito y de código abierto para aprender JavaScript moderno desde los fundamentos hasta temas avanzados en español.",
+            "categoria": "Programacion"
+        },
+        {
+            "nombre": "Freesound",
+            "enlace": "https://freesound.org/",
+            "aclaracion": "Base de datos colaborativa y gratuita de sonidos, muestras y efectos de audio publicados bajo licencias Creative Commons.",
+            "categoria": "Multimedia"
+        },
+        {
+            "nombre": "OpenGameArt",
+            "enlace": "https://opengameart.org/",
+            "aclaracion": "Portal gratuito de recursos para videojuegos bajo licencias libres, incluyendo arte gráfico, música y efectos de sonido.",
+            "categoria": "Multimedia"
+        },
+        {
+            "nombre": "Penpot",
+            "enlace": "https://penpot.app/",
+            "aclaracion": "Plataforma gratuita y de código abierto de diseño de interfaces y prototipado colaborativo basada en estándares web abiertos.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Inkscape",
+            "enlace": "https://inkscape.org/",
+            "aclaracion": "Editor profesional gratuito y de código abierto de gráficos vectoriales compatible con SVG y pensado para ilustración, logotipos y maquetación.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "GIMP",
+            "enlace": "https://www.gimp.org/",
+            "aclaracion": "Programa libre y gratuito de edición y manipulación de imágenes rasterizadas, retoque fotográfico y composición gráfica.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Krita",
+            "enlace": "https://krita.org/",
+            "aclaracion": "Aplicación gratuita y de código abierto de pintura digital, ilustración y animación cuadro por cuadro creada por artistas.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Blender",
+            "enlace": "https://www.blender.org/",
+            "aclaracion": "Suite libre y gratuita de creación tridimensional para modelado, esculpido, animación, renderizado y edición de video.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Open Source Design",
+            "enlace": "https://opensourcedesign.net/",
+            "aclaracion": "Comunidad y portal que reúne herramientas, recursos, guías y proyectos de diseño de código abierto.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Google Fonts",
+            "enlace": "https://fonts.google.com/",
+            "aclaracion": "Catálogo gratuito y de código abierto de tipografías e íconos con licencias libres para uso personal y comercial en web, apps e impresos.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Omnibus-Type",
+            "enlace": "https://www.omnibus-type.com/",
+            "aclaracion": "Fundición tipográfica independiente de Buenos Aires que publica familias tipográficas gratuitas y de código abierto bajo licencia SIL OFL.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "The League of Moveable Type",
+            "enlace": "https://www.theleagueofmoveabletype.com/",
+            "aclaracion": "Fundición colaborativa pionera que ofrece familias tipográficas de alta calidad gratuitas y de código abierto para uso comercial y personal.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Collletttivo",
+            "enlace": "https://www.collletttivo.it/",
+            "aclaracion": "Fundición tipográfica de código abierto que distribuye fuentes libres bajo licencia SIL OFL para proyectos personales y comerciales.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Lucide",
+            "enlace": "https://lucide.dev/",
+            "aclaracion": "Biblioteca gratuita y de código abierto de íconos vectoriales SVG consistentes, livianos y personalizables mantenida por la comunidad.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Tabler Icons",
+            "enlace": "https://tabler.io/icons",
+            "aclaracion": "Colección gratuita y de código abierto de íconos vectoriales bajo licencia MIT listos para usar en interfaces web, apps y herramientas de diseño.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Phosphor Icons",
+            "enlace": "https://phosphoricons.com/",
+            "aclaracion": "Familia flexible de íconos de código abierto bajo licencia MIT disponible en varios pesos y estilos para interfaces y marketing.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Heroicons",
+            "enlace": "https://heroicons.com/",
+            "aclaracion": "Conjunto de íconos vectoriales gratuitos y de código abierto bajo licencia MIT creado por el equipo de Tailwind CSS.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "unDraw",
+            "enlace": "https://undraw.co/",
+            "aclaracion": "Galería de ilustraciones SVG de código abierto que permiten personalizar el color principal y descargar gratis sin atribución obligatoria.",
+            "categoria": "Diseño"
+        },
+        {
+            "nombre": "Open Doodles",
+            "enlace": "https://www.opendoodles.com/",
+            "aclaracion": "Colección gratuita y de código abierto de ilustraciones dibujadas a mano pensadas para sitios web, presentaciones y productos digitales.",
+            "categoria": "Diseño"
         }
     ]
 }
