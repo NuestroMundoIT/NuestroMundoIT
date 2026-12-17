@@ -508,12 +508,20 @@ const ALIAS_BUSQUEDA = {
     ia: ["inteligencia artificial"]
 };
 
+function compactar(texto) {
+    return normalizar(texto).replace(/[^a-z0-9]/g, "");
+}
+
 function coincideBusqueda(...textos) {
     const q = normalizar(filtroBusqueda);
     if (!q) return true;
 
     const contenido = normalizar(textos.filter(Boolean).join(" "));
     if (contenido.includes(q)) return true;
+
+    // También busca sin espacios, puntos ni guiones ("numero9" -> "numero 9", "walle" -> "wall-e")
+    const qCompacto = compactar(q);
+    if (qCompacto && compactar(contenido).includes(qCompacto)) return true;
 
     // Si lo buscado es una sigla conocida, busca también por su nombre completo
     const sinonimos = ALIAS_BUSQUEDA[q];
