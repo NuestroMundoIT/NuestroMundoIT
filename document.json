@@ -7930,75 +7930,87 @@
             "nombre": "Biblioteca Abierta",
             "enlace": "https://openlibrary.org/",
             "aclaracion": "proyecto de acceso abierto de la organización sin ánimo de lucro Archivo de Internet. Un catalogo para cada libro jamás publicado.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Repositorios y bibliotecas digitales"
         },
         {
             "nombre": "Internet Archive",
             "enlace": "https://archive.org/",
             "aclaracion": "Biblioteca sin fines de lucro que ofrece millones de textos, películas, software, música, sitios web gratuitos y mucho más.",
             "categoria": "Biblioteca",
+            "subcategoria": "Libros, textos y obras digitalizadas",
             "idioma": "Ingles"
         },
         {
             "nombre": "Biblioteca Científica Electrónica en Línea",
             "enlace": "https://www.scielo.org/es/",
             "aclaracion": "Scientific Electronic Library Online es una Biblioteca electrónica que conforma una red iberoamericana de colecciones de revistas científicas en texto completo y con acceso abierto, libre y gratuito.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas"
         },
         {
             "nombre": "educ.ar portal",
             "enlace": "https://www.educ.ar/recursos",
             "aclaracion": "portal educativo de la Secretaría de Educación dependiente del Ministerio de Capital Humano y se propone proveer a toda la comunidad educativa de recursos digitales seleccionados y especializados para mejorar los procesos pedagógicos",
-            "categoria": "Educacion"
+            "categoria": "Educacion",
+            "subcategoria": "Recursos educativos nacionales"
         },
         {
             "nombre": "Repositorio Digital Institucional de la Universidad de Buenos Aires",
             "enlace": "https://repositoriouba.sisbi.uba.ar/gsdl/cgi-bin/library.cgi?a=p&p=home&l=es&w=utf-8",
             "aclaracion": "El repositorio es libre y gratuito y los contenidos se ponen a disposición de los usuarios para uso privado o con fines de investigación y educativos.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas"
         },
         {
             "nombre": "Repositorio Digital de Acceso Abierto",
             "enlace": "https://repositorio.unahur.edu.ar/home",
             "aclaracion": "Publicaciones científicas y académicas estén disponibles de forma gratuita y sin restricciones en internet para cualquier persona.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas"
         },
         {
             "nombre": "Proyecto Gutenberg",
             "enlace": "https://www.gutenberg.org/",
             "aclaracion": "Biblioteca de libros electrónicos gratuitos.",
             "categoria": "Biblioteca",
+            "subcategoria": "Libros, textos y obras digitalizadas",
             "idioma": "Ingles"
         },
         {
             "nombre": "ebookfoundation",
             "enlace": "https://ebookfoundation.github.io/free-programming-books/books/free-programming-books-es.html",
             "aclaracion": "Colección colaborativa y de código abierto de libros y recursos gratuitos sobre programación en español.",
-            "categoria": "Programacion"
+            "categoria": "Programacion",
+            "subcategoria": "Documentación y recopilaciones"
         },
         {
             "nombre": "OpenLibro",
             "enlace": "https://openlibro.com/",
             "aclaracion": "Biblioteca digital de libros gratuitos y legales en PDF, especializada en programación, informática, ciencia y tecnología. Todos los libros se distribuyen bajo licencias libres — Creative Commons, MIT, GPL, GFDL y otras — que permiten su descarga, lectura y uso legal.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Libros de texto y materiales educativos"
         },
         {
             "nombre": "Openverse",
             "enlace": "https://openverse.org/es/",
             "aclaracion": "Biblioteca de fotos, imágenes y audios gratuitos, disponible para uso gratuito",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Buscadores de contenidos con licencias abiertas"
         },
         {
             "nombre": "UTNianos",
             "enlace": "https://utnianos.com.ar/",
             "aclaracion": "es una comunidad y un foro de discusión en línea (utnianos.com.ar) creado por y para estudiantes, docentes y colaboradores de la Universidad Tecnológica Nacional (UTN) de Argentina",
-            "categoria": "Comunidad"
+            "categoria": "Comunidad",
+            "subcategoria": "Comunidades estudiantiles y académicas"
         },
         {
             "nombre": "JSTOR",
             "enlace": "https://www.jstor.org/",
             "aclaracion": "JSTOR reúne revistas revisadas por pares, libros electrónicos académicos, fuentes primarias y millones de imágenes en una plataforma segura. Como socio sin fines de lucro de Bibliotecas, museos y editoriales, seleccionamos y preservamos el contenido para que los enlaces se mantengan estables y las citas sean fiables.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
@@ -8006,6 +8018,7 @@
             "enlace": "https://standardebooks.org/",
             "aclaracion": "Libros electrónicos gratuitos y sin restricciones, cuidadosamente elaborados para el verdadero amante de la lectura.",
             "categoria": "Biblioteca",
+            "subcategoria": "Libros, textos y obras digitalizadas",
             "idioma": "Ingles"
         },
         {
@@ -8013,6 +8026,7 @@
             "enlace": "https://open.umn.edu/opentextbooks/",
             "aclaracion": "La Biblioteca de Libros de Texto Abiertos, que ofrece libros de texto abiertos, cuenta con el apoyo de la Red de Educación Abierta. Los libros de texto de acceso abierto son licenciados por autores y editores para su uso y adaptación gratuitos. Descárguelos, edítelos y distribúyalos sin costo alguno.",
             "categoria": "Biblioteca",
+            "subcategoria": "Libros de texto y materiales educativos",
             "idioma": "Ingles"
         },
         {
@@ -8020,49 +8034,57 @@
             "enlace": "https://www.oapen.org/",
             "aclaracion": "OAPEN conecta a Bibliotecas, editores, investigadores y financiadores con una infraestructura global para libros de acceso abierto revisados por pares, con el fin de impulsar la investigación y el bien público.",
             "categoria": "Biblioteca",
+            "subcategoria": "Repositorios y bibliotecas digitales",
             "idioma": "Ingles"
         },
         {
             "nombre": "Textos.info",
             "enlace": "https://www.textos.info/",
             "aclaracion": "Biblioteca digital abierta, legal y gratuita para textos y libros en formato electrónico: online, PDF, ePub, Mobi.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Libros, textos y obras digitalizadas"
         },
         {
             "nombre": "Facialix",
             "enlace": "https://facialix.com/",
             "aclaracion": "Facialix es un sitio de noticias especializado en ciencia, tecnología y oportunidades educativas como cursos gratuitos y certificaciones.",
-            "categoria": "Educacion"
+            "categoria": "Educacion",
+            "subcategoria": "Cursos y materiales de aprendizaje"
         },
         {
             "nombre": "Repositorio Institucional CONICET Digital",
             "enlace": "https://ri.conicet.gov.ar/",
             "aclaracion": "Repositorio institucional de acceso abierto del CONICET con artículos de revistas, ponencias de congresos y tesis científico-tecnológicas de Argentina.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas"
         },
         {
             "nombre": "SEDICI (UNLP)",
             "enlace": "https://sedici.unlp.edu.ar/",
             "aclaracion": "Repositorio institucional libre y gratuito de la Universidad Nacional de La Plata con tesis, revistas científicas, libros digitalizados, conjuntos de datos y recursos educativos abiertos.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas"
         },
         {
             "nombre": "Redalyc",
             "enlace": "https://www.redalyc.org/",
             "aclaracion": "Sistema de indización y plataforma de revistas científicas de acceso abierto sin fines de lucro de América Latina, el Caribe, España y Portugal.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas"
         },
         {
             "nombre": "Dialnet",
             "enlace": "https://dialnet.unirioja.es/",
             "aclaracion": "Portal bibliográfico y hemeroteca virtual de literatura científica hispana con acceso a miles de artículos, tesis y libros en texto completo.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas"
         },
         {
             "nombre": "DOAJ (Directory of Open Access Journals)",
             "enlace": "https://doaj.org/",
             "aclaracion": "Directorio independiente que indexa y da acceso gratuito a revistas académicas de acceso abierto y revisadas por pares de todo el mundo.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
@@ -8070,6 +8092,7 @@
             "enlace": "https://www.doabooks.org/",
             "aclaracion": "Directorio de descubrimiento para libros académicos revisados por pares publicados bajo licencias de acceso abierto.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
@@ -8077,19 +8100,22 @@
             "enlace": "https://arxiv.org/",
             "aclaracion": "Archivo digital gratuito de artículos científicos (preprints) en física, matemáticas, ciencias de la computación, estadística, economía y biología cuantitativa.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
             "nombre": "Biblioteca Virtual Miguel de Cervantes",
             "enlace": "https://www.cervantesvirtual.com/",
             "aclaracion": "Biblioteca digital de acceso libre especializada en obras clásicas, literatura, historia y cultura en lengua española.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Libros, textos y obras digitalizadas"
         },
         {
             "nombre": "OpenStax",
             "enlace": "https://openstax.org/",
             "aclaracion": "Plataforma sin fines de lucro de la Universidad Rice que ofrece libros de texto universitarios gratuitos, revisados por pares y con licencia abierta.",
             "categoria": "Educacion",
+            "subcategoria": "Libros de texto académicos",
             "idioma": "Ingles"
         },
         {
@@ -8097,31 +8123,36 @@
             "enlace": "https://ocw.mit.edu/",
             "aclaracion": "Publicación web abierta y gratuita de casi todo el contenido de los cursos del MIT: programas, apuntes, clases en video y exámenes.",
             "categoria": "Educacion",
+            "subcategoria": "Cursos universitarios abiertos",
             "idioma": "Ingles"
         },
         {
             "nombre": "Wikisource",
             "enlace": "https://es.wikisource.org/",
             "aclaracion": "Biblioteca digital libre y colaborativa con textos originales en español que están en dominio público o bajo licencias abiertas.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Libros, textos y obras digitalizadas"
         },
         {
             "nombre": "LibriVox",
             "enlace": "https://librivox.org/",
             "aclaracion": "Proyecto de dominio público que ofrece audiolibros gratuitos leídos por voluntarios de todo el mundo, incluyendo obras en español.",
-            "categoria": "Multimedia"
+            "categoria": "Multimedia",
+            "subcategoria": "Audiolibros y narración"
         },
         {
             "nombre": "Wikimedia Commons",
             "enlace": "https://commons.wikimedia.org/",
             "aclaracion": "Mediateca en línea gratuita con millones de imágenes, archivos de audio y videos de uso libre reutilizables.",
-            "categoria": "Multimedia"
+            "categoria": "Multimedia",
+            "subcategoria": "Imágenes, audio y video de uso libre"
         },
         {
             "nombre": "The Odin Project",
             "enlace": "https://www.theodinproject.com/",
             "aclaracion": "Currículo gratuito y de código abierto mantenido por la comunidad para aprender desarrollo web full-stack desde cero.",
             "categoria": "Programacion",
+            "subcategoria": "Rutas de aprendizaje y currículos",
             "idioma": "Ingles"
         },
         {
@@ -8129,6 +8160,7 @@
             "enlace": "https://openalex.org/",
             "aclaracion": "Catálogo gratuito y de código abierto de la investigación científica mundial, con datos reutilizables bajo licencia abierta y acceso mediante web o API.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
@@ -8136,6 +8168,7 @@
             "enlace": "https://zenodo.org/",
             "aclaracion": "Repositorio abierto mantenido por el CERN que permite buscar y descargar gratis publicaciones, conjuntos de datos, software y otros materiales de investigación.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
@@ -8143,6 +8176,7 @@
             "enlace": "https://core.ac.uk/",
             "aclaracion": "Agregador global que reúne y facilita el acceso gratuito y sin límite a artículos científicos de acceso abierto de repositorios y revistas de todo el mundo.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
@@ -8150,6 +8184,7 @@
             "enlace": "https://www.base-search.net/",
             "aclaracion": "Buscador académico especializado en recursos web de acceso abierto, con acceso a textos completos de múltiples disciplinas.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
@@ -8157,6 +8192,7 @@
             "enlace": "https://www.openaire.eu/",
             "aclaracion": "Infraestructura europea de ciencia abierta que ofrece acceso libre y gratuito a publicaciones, datos y resultados de investigación.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
@@ -8164,6 +8200,7 @@
             "enlace": "https://paperity.org/",
             "aclaracion": "Agregador multidisciplinario de revistas y artículos académicos de acceso abierto que abarca desde ciencias y tecnología hasta humanidades y artes.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
@@ -8171,6 +8208,7 @@
             "enlace": "https://pmc.ncbi.nlm.nih.gov/",
             "aclaracion": "Archivo digital gratuito de artículos científicos a texto completo en el área de biomedicina y ciencias de la vida.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
@@ -8178,6 +8216,7 @@
             "enlace": "https://plos.org/",
             "aclaracion": "Editorial científica sin fines de lucro que publica revistas revisadas por pares de ciencia y medicina bajo acceso abierto.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
@@ -8185,69 +8224,80 @@
             "enlace": "https://www.biorxiv.org/",
             "aclaracion": "Servidor gratuito de archivo y distribución en línea para preimpresiones inéditas en ciencias de la vida, operado sin fines de lucro.",
             "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas",
             "idioma": "Ingles"
         },
         {
             "nombre": "La Referencia",
             "enlace": "https://www.lareferencia.info/es/home",
             "aclaracion": "Red latinoamericana y de España de ciencia abierta que reúne repositorios institucionales públicos para explorar resultados de investigación en acceso abierto.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Investigación científica y publicaciones académicas"
         },
         {
             "nombre": "Librería CLACSO",
             "enlace": "https://libreria.clacso.org/",
             "aclaracion": "Librería Latinoamericana y Caribeña de Ciencias Sociales con libros y publicaciones editoriales de acceso abierto y licencias libres.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Libros de texto y materiales educativos"
         },
         {
             "nombre": "BNE Digital",
             "enlace": "https://bnedigital.bne.es/",
             "aclaracion": "Colección digital de la Biblioteca Nacional de España con obras históricas, libros, prensa y manuscritos de acceso libre y gratuito.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Libros, textos y obras digitalizadas"
         },
         {
             "nombre": "HathiTrust Digital Library",
             "enlace": "https://www.hathitrust.org/",
             "aclaracion": "Biblioteca digital sin fines de lucro que permite leer en línea gratis obras en dominio público y materiales con licencia de acceso abierto.",
             "categoria": "Biblioteca",
+            "subcategoria": "Libros, textos y obras digitalizadas",
             "idioma": "Ingles"
         },
         {
             "nombre": "Wikilibros",
             "enlace": "https://es.wikibooks.org/",
             "aclaracion": "Proyecto colaborativo en español de libros de texto y manuales libres gratuitos publicados bajo licencias abiertas.",
-            "categoria": "Biblioteca"
+            "categoria": "Biblioteca",
+            "subcategoria": "Libros de texto y materiales educativos"
         },
         {
             "nombre": "freeCodeCamp",
             "enlace": "https://www.freecodecamp.org/espanol/",
             "aclaracion": "Organización sin fines de lucro y de código abierto que ofrece lecciones interactivas, proyectos prácticos y certificaciones gratuitas de programación en español.",
-            "categoria": "Programacion"
+            "categoria": "Programacion",
+            "subcategoria": "Rutas de aprendizaje y currículos"
         },
         {
             "nombre": "MDN Web Docs",
             "enlace": "https://developer.mozilla.org/es/",
             "aclaracion": "Documentación técnica abierta y gratuita mantenida por Mozilla y la comunidad sobre tecnologías web como HTML, CSS y JavaScript.",
-            "categoria": "Programacion"
+            "categoria": "Programacion",
+            "subcategoria": "Documentación y recopilaciones"
         },
         {
             "nombre": "roadmap.sh",
             "enlace": "https://roadmap.sh/",
             "aclaracion": "Hojas de ruta interactivas, guías y rutas de aprendizaje gratuitas y de código abierto creadas por la comunidad de desarrollo.",
             "categoria": "Programacion",
+            "subcategoria": "Rutas de aprendizaje y currículos",
             "idioma": "Ingles"
         },
         {
             "nombre": "JavaScript.info",
             "enlace": "https://es.javascript.info/",
             "aclaracion": "Tutorial completo, gratuito y de código abierto para aprender JavaScript moderno desde los fundamentos hasta temas avanzados en español.",
-            "categoria": "Programacion"
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript"
         },
         {
             "nombre": "Freesound",
             "enlace": "https://freesound.org/",
             "aclaracion": "Base de datos colaborativa y gratuita de sonidos, muestras y efectos de audio publicados bajo licencias Creative Commons.",
             "categoria": "Multimedia",
+            "subcategoria": "Sonidos y efectos de audio",
             "idioma": "Ingles"
         },
         {
@@ -8255,62 +8305,72 @@
             "enlace": "https://opengameart.org/",
             "aclaracion": "Portal gratuito de recursos para videojuegos bajo licencias libres, incluyendo arte gráfico, música y efectos de sonido.",
             "categoria": "Multimedia",
+            "subcategoria": "Recursos gráficos y sonoros para videojuegos",
             "idioma": "Ingles"
         },
         {
             "nombre": "Penpot",
             "enlace": "https://penpot.app/",
             "aclaracion": "Plataforma gratuita y de código abierto de diseño de interfaces y prototipado colaborativo basada en estándares web abiertos.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "subcategoria": "Diseño de interfaces, prototipado y diagramas"
         },
         {
             "nombre": "Inkscape",
             "enlace": "https://inkscape.org/",
             "aclaracion": "Editor profesional gratuito y de código abierto de gráficos vectoriales compatible con SVG y pensado para ilustración, logotipos y maquetación.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "subcategoria": "Ilustración y diseño gráfico 2D"
         },
         {
             "nombre": "GIMP",
             "enlace": "https://www.gimp.org/",
             "aclaracion": "Programa libre y gratuito de edición y manipulación de imágenes rasterizadas, retoque fotográfico y composición gráfica.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "subcategoria": "Ilustración y diseño gráfico 2D"
         },
         {
             "nombre": "Krita",
             "enlace": "https://krita.org/",
             "aclaracion": "Aplicación gratuita y de código abierto de pintura digital, ilustración y animación cuadro por cuadro creada por artistas.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "subcategoria": "Ilustración y diseño gráfico 2D"
         },
         {
             "nombre": "Blender",
             "enlace": "https://www.blender.org/",
             "aclaracion": "Suite libre y gratuita de creación tridimensional para modelado, esculpido, animación, renderizado y edición de video.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "subcategoria": "Modelado y diseño 3D"
         },
         {
             "nombre": "Open Source Design",
             "enlace": "https://opensourcedesign.net/",
             "aclaracion": "Comunidad y portal que reúne herramientas, recursos, guías y proyectos de diseño de código abierto.",
             "categoria": "Diseño",
+            "subcategoria": "Comunidades y recursos de diseño",
             "idioma": "Ingles"
         },
         {
             "nombre": "Google Fonts",
             "enlace": "https://fonts.google.com/",
             "aclaracion": "Catálogo gratuito y de código abierto de tipografías e íconos con licencias libres para uso personal y comercial en web, apps e impresos.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "subcategoria": "Tipografía y creación de fuentes"
         },
         {
             "nombre": "Omnibus-Type",
             "enlace": "https://www.omnibus-type.com/",
             "aclaracion": "Fundición tipográfica independiente de Buenos Aires que publica familias tipográficas gratuitas y de código abierto bajo licencia SIL OFL.",
-            "categoria": "Diseño"
+            "categoria": "Diseño",
+            "subcategoria": "Tipografía y creación de fuentes"
         },
         {
             "nombre": "The League of Moveable Type",
             "enlace": "https://www.theleagueofmoveabletype.com/",
             "aclaracion": "Fundición colaborativa pionera que ofrece familias tipográficas de alta calidad gratuitas y de código abierto para uso comercial y personal.",
             "categoria": "Diseño",
+            "subcategoria": "Tipografía y creación de fuentes",
             "idioma": "Ingles"
         },
         {
@@ -8318,6 +8378,7 @@
             "enlace": "https://www.collletttivo.it/",
             "aclaracion": "Fundición tipográfica de código abierto que distribuye fuentes libres bajo licencia SIL OFL para proyectos personales y comerciales.",
             "categoria": "Diseño",
+            "subcategoria": "Tipografía y creación de fuentes",
             "idioma": "Ingles"
         },
         {
@@ -8325,6 +8386,7 @@
             "enlace": "https://lucide.dev/",
             "aclaracion": "Biblioteca gratuita y de código abierto de íconos vectoriales SVG consistentes, livianos y personalizables mantenida por la comunidad.",
             "categoria": "Diseño",
+            "subcategoria": "Íconos y recursos vectoriales",
             "idioma": "Ingles"
         },
         {
@@ -8332,6 +8394,7 @@
             "enlace": "https://tabler.io/icons",
             "aclaracion": "Colección gratuita y de código abierto de íconos vectoriales bajo licencia MIT listos para usar en interfaces web, apps y herramientas de diseño.",
             "categoria": "Diseño",
+            "subcategoria": "Íconos y recursos vectoriales",
             "idioma": "Ingles"
         },
         {
@@ -8339,6 +8402,7 @@
             "enlace": "https://phosphoricons.com/",
             "aclaracion": "Familia flexible de íconos de código abierto bajo licencia MIT disponible en varios pesos y estilos para interfaces y marketing.",
             "categoria": "Diseño",
+            "subcategoria": "Íconos y recursos vectoriales",
             "idioma": "Ingles"
         },
         {
@@ -8346,6 +8410,7 @@
             "enlace": "https://heroicons.com/",
             "aclaracion": "Conjunto de íconos vectoriales gratuitos y de código abierto bajo licencia MIT creado por el equipo de Tailwind CSS.",
             "categoria": "Diseño",
+            "subcategoria": "Íconos y recursos vectoriales",
             "idioma": "Ingles"
         },
         {
@@ -8353,6 +8418,7 @@
             "enlace": "https://undraw.co/",
             "aclaracion": "Galería de ilustraciones SVG de código abierto que permiten personalizar el color principal y descargar gratis sin atribución obligatoria.",
             "categoria": "Diseño",
+            "subcategoria": "Ilustración y diseño gráfico 2D",
             "idioma": "Ingles"
         },
         {
@@ -8360,6 +8426,834 @@
             "enlace": "https://www.opendoodles.com/",
             "aclaracion": "Colección gratuita y de código abierto de ilustraciones dibujadas a mano pensadas para sitios web, presentaciones y productos digitales.",
             "categoria": "Diseño",
+            "subcategoria": "Ilustración y diseño gráfico 2D",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Exercism",
+            "enlace": "https://exercism.org/",
+            "aclaracion": "Plataforma y tracks de código abierto para practicar programación con tests automáticos y mentoría comunitaria.",
+            "categoria": "Programacion",
+            "subcategoria": "Coding",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "RealWorld",
+            "enlace": "https://github.com/gothinkster/realworld",
+            "aclaracion": "Especificación open source para practicar construyendo la misma aplicación full-stack en distintos frameworks y lenguajes.",
+            "categoria": "Programacion",
+            "subcategoria": "Coding",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Learn Git Branching",
+            "enlace": "https://learngitbranching.js.org/",
+            "aclaracion": "Simulador visual y de código abierto para practicar ramas, merge, rebase y cherry-pick de Git en el navegador.",
+            "categoria": "Programacion",
+            "subcategoria": "Git y terminal",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Oh My Git!",
+            "enlace": "https://ohmygit.org/",
+            "aclaracion": "Juego interactivo de código abierto para aprender Git viendo el grafo de commits en tiempo real.",
+            "categoria": "Programacion",
+            "subcategoria": "Git y terminal",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "SQL Murder Mystery",
+            "enlace": "https://mystery.knightlab.com/",
+            "aclaracion": "Proyecto de código abierto para practicar consultas SQL resolviendo una investigación directo en el navegador.",
+            "categoria": "Programacion",
+            "subcategoria": "Bases de datos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "CSS Diner",
+            "enlace": "https://flukeout.github.io/",
+            "aclaracion": "Juego de niveles de código abierto para practicar selectores CSS de forma interactiva.",
+            "categoria": "Programacion",
+            "subcategoria": "Front-end y Regex",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Regex Crossword",
+            "enlace": "https://regexcrossword.com/",
+            "aclaracion": "Crucigramas interactivos para practicar y afianzar expresiones regulares.",
+            "categoria": "Programacion",
+            "subcategoria": "Front-end y Regex",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "OWASP Juice Shop",
+            "enlace": "https://owasp.org/www-project-juice-shop/",
+            "aclaracion": "Aplicación web intencionalmente vulnerable y de código abierto para practicar seguridad ofensiva y testing.",
+            "categoria": "Programacion",
+            "subcategoria": "Hacking",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Damn Vulnerable Web Application (DVWA)",
+            "enlace": "https://github.com/digininja/DVWA",
+            "aclaracion": "Aplicación web PHP/MySQL intencionalmente vulnerable y de código abierto para practicar SQLi, XSS, CSRF y subida de archivos en local.",
+            "categoria": "Programacion",
+            "subcategoria": "Hacking",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "WebGoat",
+            "enlace": "https://owasp.org/www-project-webgoat/",
+            "aclaracion": "Laboratorio interactivo de código abierto de OWASP para practicar vulnerabilidades web comunes paso a paso.",
+            "categoria": "Programacion",
+            "subcategoria": "Hacking",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "VulnHub",
+            "enlace": "https://www.vulnhub.com/",
+            "aclaracion": "Repositorio comunitario de máquinas virtuales vulnerables descargables para practicar pentesting y escalada de privilegios en entorno local.",
+            "categoria": "Programacion",
+            "subcategoria": "Hacking",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "OverTheWire Wargames",
+            "enlace": "https://overthewire.org/wargames/",
+            "aclaracion": "Colección de retos prácticos por SSH (Bandit, Natas, Leviathan, etc.) para entrenar Linux, web, criptografía y binarios.",
+            "categoria": "Programacion",
+            "subcategoria": "Hacking",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "PicoCTF",
+            "enlace": "https://picoctf.org/",
+            "aclaracion": "Plataforma educativa de retos CTF de ciberseguridad con problemas prácticos y archivo abierto para entrenar desde cero.",
+            "categoria": "Programacion",
+            "subcategoria": "Hacking",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Exploit Education",
+            "enlace": "https://exploit.education/",
+            "aclaracion": "Máquinas virtuales y retos prácticos de código abierto orientados a explotación de memoria, binarios y permisos.",
+            "categoria": "Programacion",
+            "subcategoria": "Hacking",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "CS50x OpenCourseWare",
+            "enlace": "https://cs50.harvard.edu/x/",
+            "aclaracion": "Curso introductorio de ciencias de la computación y programación de Harvard con materiales, clases y sets de problemas abiertos.",
+            "categoria": "Programacion",
+            "subcategoria": "Rutas de aprendizaje y currículos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "OSSU (Open Source Society University)",
+            "enlace": "https://github.com/ossu/computer-science",
+            "aclaracion": "Currícula autodidacta y de código abierto para estudiar ciencias de la computación usando cursos y recursos gratuitos en línea.",
+            "categoria": "Programacion",
+            "subcategoria": "Rutas de aprendizaje y currículos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Teach Yourself Computer Science",
+            "enlace": "https://teachyourselfcs.com/",
+            "aclaracion": "Guía abierta con lecturas, libros y cursos recomendados para cubrir fundamentos de sistemas, redes, bases de datos y algoritmos.",
+            "categoria": "Programacion",
+            "subcategoria": "Rutas de aprendizaje y currículos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "DevDocs",
+            "enlace": "https://devdocs.io/",
+            "aclaracion": "Documentación técnica abierta y de código abierto que reúne APIs y lenguajes en una interfaz rápida con soporte offline.",
+            "categoria": "Programacion",
+            "subcategoria": "Documentación y recopilaciones",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Eloquent JavaScript",
+            "enlace": "https://eloquentjavascript.net/",
+            "aclaracion": "Libro abierto y gratuito sobre JavaScript, programación funcional, asincronía y desarrollo web con ejemplos interactivos.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Rust by Example",
+            "enlace": "https://doc.rust-lang.org/rust-by-example/",
+            "aclaracion": "Documentación y guía abierta del ecosistema Rust enfocada en aprender el lenguaje a través de ejemplos directos.",
+            "categoria": "Programacion",
+            "subcategoria": "Lenguajes de programación",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Go by Example",
+            "enlace": "https://gobyexample.com/",
+            "aclaracion": "Referencia abierta y de código abierto para aprender Go mediante programas cortos y anotados.",
+            "categoria": "Programacion",
+            "subcategoria": "Lenguajes de programación",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Learn X in Y Minutes",
+            "enlace": "https://learnxinyminutes.com/",
+            "aclaracion": "Colección colaborativa y de código abierto de resúmenes técnicos para repasar sintaxis de lenguajes y herramientas.",
+            "categoria": "Programacion",
+            "subcategoria": "Rutas de aprendizaje y currículos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Git Internals / Pro Git",
+            "enlace": "https://git-scm.com/book/en/v2",
+            "aclaracion": "Libro oficial y abierto (licencia Creative Commons) sobre el funcionamiento interno y el flujo de trabajo de Git.",
+            "categoria": "Programacion",
+            "subcategoria": "Control de versiones y Git",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Build Your Own X",
+            "enlace": "https://github.com/codecrafters-io/build-your-own-x",
+            "aclaracion": "Índice abierto de tutoriales y proyectos de código abierto para entender sistemas construyendo versiones propias (Git, shells, bases de datos, etc.).",
+            "categoria": "Programacion",
+            "subcategoria": "Rutas de aprendizaje y currículos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Awesome Selfhosted",
+            "enlace": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+            "aclaracion": "Catálogo abierto de software libre y autohospedable útil para aprender infraestructura, contenedores y administración.",
+            "categoria": "Programacion",
+            "subcategoria": "DevOps, infraestructura y self-hosting",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Pro Git",
+            "enlace": "https://git-scm.com/book/es/v2",
+            "aclaracion": "Libro oficial y abierto (licencia Creative Commons) sobre Git, desde lo básico hasta flujos avanzados.",
+            "categoria": "Programacion",
+            "subcategoria": "Control de versiones y Git"
+        },
+        {
+            "nombre": "LenguajeJS / LenguajeHTML / LenguajeCSS",
+            "enlace": "https://lenguajejs.com/",
+            "aclaracion": "Guías gratuitas y abiertas sobre desarrollo web moderno (HTML, CSS, JavaScript y terminal).",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript"
+        },
+        {
+            "nombre": "Aprende JavaScript (MiduDev)",
+            "enlace": "https://www.aprendejavascript.dev/",
+            "aclaracion": "Curso interactivo, gratuito y de código abierto para aprender JavaScript desde cero.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript"
+        },
+        {
+            "nombre": "Documentación oficial de Python",
+            "enlace": "https://docs.python.org/es/3/",
+            "aclaracion": "Documentación oficial, libre y abierta de Python 3 mantenida por la comunidad.",
+            "categoria": "Programacion",
+            "subcategoria": "Lenguajes de programación"
+        },
+        {
+            "nombre": "Learn X in Y Minutes",
+            "enlace": "https://learnxinyminutes.com/es/",
+            "aclaracion": "Colección colaborativa y de código abierto de resúmenes técnicos para repasar sintaxis de distintos lenguajes.",
+            "categoria": "Programacion",
+            "subcategoria": "Rutas de aprendizaje y currículos"
+        },
+        {
+            "nombre": "Eloquent JavaScript",
+            "enlace": "https://eloquentjs-es.thedojo.mx/",
+            "aclaracion": "Libro abierto y gratuito sobre programación, asincronía y desarrollo web con ejemplos.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript"
+        },
+        {
+            "nombre": "El libro de Rust",
+            "enlace": "https://book.rustlang-es.org/",
+            "aclaracion": "Traducción comunitaria y de código abierto del libro oficial The Rust Programming Language.",
+            "categoria": "Programacion",
+            "subcategoria": "Lenguajes de programación"
+        },
+        {
+            "nombre": "Aprende SQL",
+            "enlace": "https://www.sql-easy.com/es/",
+            "aclaracion": "Tutorial interactivo gratuito para aprender y repasar consultas SQL desde el navegador.",
+            "categoria": "Programacion",
+            "subcategoria": "Bases de datos y SQL"
+        },
+        {
+            "nombre": "Full Stack Open",
+            "enlace": "https://fullstackopen.com/es/",
+            "aclaracion": "Curso universitario gratuito y abierto de la Universidad de Helsinki sobre React, Node, GraphQL, TypeScript y testing.",
+            "categoria": "Programacion",
+            "subcategoria": "Rutas de aprendizaje y currículos"
+        },
+        {
+            "nombre": "Documentación oficial de Go (Tour of Go)",
+            "enlace": "https://go-tour-es.appspot.com/",
+            "aclaracion": "Introducción interactiva oficial y abierta al lenguaje Go con ejercicios ejecutables en el navegador.",
+            "categoria": "Programacion",
+            "subcategoria": "Lenguajes de programación"
+        },
+        {
+            "nombre": "Documentación oficial de Vue.js",
+            "enlace": "https://es.vuejs.org/",
+            "aclaracion": "Guía oficial, abierta y mantenida por la comunidad sobre el framework progresivo Vue.js.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript"
+        },
+        {
+            "nombre": "Documentación oficial de React",
+            "enlace": "https://es.react.dev/",
+            "aclaracion": "Documentación oficial y abierta de React con ejemplos interactivos y conceptos modernos.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript"
+        },
+        {
+            "nombre": "Documentación oficial de TypeScript",
+            "enlace": "https://www.typescriptlang.org/es/",
+            "aclaracion": "Manual y referencia oficial de código abierto sobre tipado estático y JavaScript escalable.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript"
+        },
+        {
+            "nombre": "Documentación oficial de Svelte",
+            "enlace": "https://svelte.dev/docs",
+            "aclaracion": "Referencia técnica y tutorial interactivo del compilador frontend de código abierto Svelte.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Documentación oficial de PostgreSQL",
+            "enlace": "https://www.postgresql.org/docs/",
+            "aclaracion": "Manual técnico completo y abierto del sistema de bases de datos relacional PostgreSQL.",
+            "categoria": "Programacion",
+            "subcategoria": "Bases de datos y SQL",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Documentación oficial de Angular",
+            "enlace": "https://angular.dev/",
+            "aclaracion": "Guía y referencia oficial de código abierto del framework Angular.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Documentación oficial de Django",
+            "enlace": "https://docs.djangoproject.com/es/5.1/",
+            "aclaracion": "Documentación oficial, libre y abierta del framework web Django para Python.",
+            "categoria": "Programacion",
+            "subcategoria": "Recursos y referencias de desarrollo"
+        },
+        {
+            "nombre": "Documentación oficial de Flask",
+            "enlace": "https://flask.palletsprojects.com/",
+            "aclaracion": "Referencia oficial y abierta del microframework web Flask para Python.",
+            "categoria": "Programacion",
+            "subcategoria": "Recursos y referencias de desarrollo",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Documentación oficial de FastAPI",
+            "enlace": "https://fastapi.tiangolo.com/es/",
+            "aclaracion": "Guía oficial y abierta para construir APIs rápidas y tipadas con Python.",
+            "categoria": "Programacion",
+            "subcategoria": "Recursos y referencias de desarrollo"
+        },
+        {
+            "nombre": "Documentación oficial de Node.js",
+            "enlace": "https://nodejs.org/es/learn",
+            "aclaracion": "Guías oficiales y abiertas sobre el entorno de ejecución Node.js y desarrollo backend.",
+            "categoria": "Programacion",
+            "subcategoria": "Recursos y referencias de desarrollo"
+        },
+        {
+            "nombre": "Documentación oficial de Astro",
+            "enlace": "https://docs.astro.build/es/",
+            "aclaracion": "Documentación abierta del framework web Astro orientado a sitios rápidos y contenido.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript"
+        },
+        {
+            "nombre": "Documentación oficial de Tailwind CSS",
+            "enlace": "https://tailwindcss.com/docs",
+            "aclaracion": "Referencia abierta del framework de utilidades CSS Tailwind.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Documentación oficial de Bootstrap",
+            "enlace": "https://getbootstrap.com/docs/5.3/getting-started/introduction/",
+            "aclaracion": "Guía oficial y de código abierto del framework de componentes y grillas CSS Bootstrap.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Documentación oficial de Docker",
+            "enlace": "https://docs.docker.com/",
+            "aclaracion": "Guías y referencias oficiales sobre contenedores, imágenes, volúmenes y Compose.",
+            "categoria": "Programacion",
+            "subcategoria": "DevOps, infraestructura y self-hosting",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Documentación oficial de Kubernetes",
+            "enlace": "https://kubernetes.io/es/docs/home/",
+            "aclaracion": "Documentación abierta sobre orquestación de contenedores y despliegues distribuidos.",
+            "categoria": "Programacion",
+            "subcategoria": "DevOps, infraestructura y self-hosting"
+        },
+        {
+            "nombre": "Documentación oficial de GitHub",
+            "enlace": "https://docs.github.com/es",
+            "aclaracion": "Guías completas sobre control de versiones, Pull Requests, Actions y colaboración.",
+            "categoria": "Programacion",
+            "subcategoria": "Control de versiones y Git"
+        },
+        {
+            "nombre": "Aprende Git (MiduDev)",
+            "enlace": "https://github.com/midudev/preguntas-entrevista-react",
+            "aclaracion": "Repositorio abierto con preguntas y respuestas de entrevista sobre React y desarrollo frontend.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript"
+        },
+        {
+            "nombre": "30 Days of JavaScript",
+            "enlace": "https://github.com/Asabeneh/30-Days-Of-JavaScript/blob/master/Spanish/README.md",
+            "aclaracion": "Desafío paso a paso y de código abierto para aprender JavaScript en 30 días.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript"
+        },
+        {
+            "nombre": "30 Days of Python",
+            "enlace": "https://github.com/Asabeneh/30-Days-Of-Python/blob/master/Spanish/README.md",
+            "aclaracion": "Guía diaria y de código abierto para aprender Python desde fundamentos hasta temas intermedios.",
+            "categoria": "Programacion",
+            "subcategoria": "Lenguajes de programación"
+        },
+        {
+            "nombre": "Python para Todos",
+            "enlace": "https://es.py4e.com/",
+            "aclaracion": "Curso y libro abierto orientado a programación y análisis de datos con Python.",
+            "categoria": "Programacion",
+            "subcategoria": "Lenguajes de programación"
+        },
+        {
+            "nombre": "Aprende Bash",
+            "enlace": "https://github.com/dylanaraps/pure-bash-bible",
+            "aclaracion": "Colección de código abierto de recetas y alternativas nativas en Bash puro sin dependencias externas.",
+            "categoria": "Programacion",
+            "subcategoria": "Terminal y scripting",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "The Art of Command Line",
+            "enlace": "https://github.com/jlevy/the-art-of-command-line/blob/master/README-es.md",
+            "aclaracion": "Guía colaborativa y de código abierto para dominar la línea de comandos en Linux y macOS.",
+            "categoria": "Programacion",
+            "subcategoria": "Terminal y scripting"
+        },
+        {
+            "nombre": "Awesome",
+            "enlace": "https://github.com/sindresorhus/awesome",
+            "aclaracion": "Índice curado y de código abierto con listas de recursos sobre casi cualquier tema de programación.",
+            "categoria": "Programacion",
+            "subcategoria": "Documentación y recopilaciones",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Public APIs",
+            "enlace": "https://github.com/public-apis/public-apis",
+            "aclaracion": "Lista colaborativa y abierta de APIs públicas gratuitas para practicar integraciones frontend y backend.",
+            "categoria": "Programacion",
+            "subcategoria": "APIs e integración",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Awesome Cheatsheets",
+            "enlace": "https://github.com/LeCoupa/awesome-cheatsheets",
+            "aclaracion": "Hojas de trucos de código abierto en un solo archivo para lenguajes, frameworks y herramientas.",
+            "categoria": "Programacion",
+            "subcategoria": "Documentación y recopilaciones",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Clean Code JavaScript",
+            "enlace": "https://github.com/andersontr15/clean-code-javascript-es",
+            "aclaracion": "Adaptación abierta de los principios de Clean Code aplicados a JavaScript moderno.",
+            "categoria": "Programacion",
+            "subcategoria": "Desarrollo web y JavaScript"
+        },
+        {
+            "nombre": "Refactoring Guru",
+            "enlace": "https://refactoring.guru/es",
+            "aclaracion": "Guía clara e ilustrada sobre patrones de diseño, refactoring y olores de código.",
+            "categoria": "Programacion",
+            "subcategoria": "Arquitectura y buenas prácticas"
+        },
+        {
+            "nombre": "Patrones de Diseño (Patterns.dev)",
+            "enlace": "https://www.patterns.dev/",
+            "aclaracion": "Libro abierto sobre patrones de diseño, renderizado y rendimiento en aplicaciones web modernas.",
+            "categoria": "Programacion",
+            "subcategoria": "Arquitectura y buenas prácticas",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "System Design Primer",
+            "enlace": "https://github.com/donnemartin/system-design-primer",
+            "aclaracion": "Repositorio abierto para aprender diseño de sistemas a gran escala, escalabilidad y arquitectura.",
+            "categoria": "Programacion",
+            "subcategoria": "Arquitectura y buenas prácticas",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "FreeCAD",
+            "enlace": "https://www.freecad.org/",
+            "aclaracion": "Modelador CAD 3D paramétrico libre y de código abierto orientado a ingeniería mecánica, diseño de producto y arquitectura.",
+            "categoria": "Diseño",
+            "subcategoria": "Modelado y diseño 3D"
+        },
+        {
+            "nombre": "KiCad",
+            "enlace": "https://www.kicad.org/",
+            "aclaracion": "Suite libre y de código abierto para diseño de esquemáticos electrónicos y placas de circuito impreso (PCB).",
+            "categoria": "Diseño",
+            "subcategoria": "Diseño electrónico y PCB"
+        },
+        {
+            "nombre": "OpenSCAD",
+            "enlace": "https://openscad.org/",
+            "aclaracion": "Herramienta de código abierto para crear modelos CAD 3D mediante programación, ideal para impresión 3D y geometría precisa.",
+            "categoria": "Diseño",
+            "subcategoria": "Modelado y diseño 3D",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "LibreCAD",
+            "enlace": "https://librecad.org/",
+            "aclaracion": "Aplicación CAD 2D libre y de código abierto para dibujo técnico, planos e ingeniería.",
+            "categoria": "Diseño",
+            "subcategoria": "Dibujo técnico y CAD 2D"
+        },
+        {
+            "nombre": "Scribus",
+            "enlace": "https://www.scribus.net/",
+            "aclaracion": "Programa libre y de código abierto de maquetación y publicación editorial para posters científicos, revistas y folletos.",
+            "categoria": "Diseño",
+            "subcategoria": "Maquetación y publicación editorial"
+        },
+        {
+            "nombre": "Godot Engine",
+            "enlace": "https://godotengine.org/",
+            "aclaracion": "Motor de videojuegos y simulaciones interactivas 2D y 3D gratuito y de código abierto bajo licencia MIT.",
+            "categoria": "Diseño",
+            "subcategoria": "Animación, arte generativo y videojuegos"
+        },
+        {
+            "nombre": "Processing",
+            "enlace": "https://processing.org/",
+            "aclaracion": "Entorno y lenguaje de código abierto para arte generativo, diseño visual e interacción orientado a artistas y educadores.",
+            "categoria": "Diseño",
+            "subcategoria": "Animación, arte generativo y videojuegos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "p5.js",
+            "enlace": "https://p5js.org/es/",
+            "aclaracion": "Biblioteca de JavaScript libre y de código abierto para programación creativa, gráficos interactivos y visualización artística en el navegador.",
+            "categoria": "Diseño",
+            "subcategoria": "Animación, arte generativo y videojuegos"
+        },
+        {
+            "nombre": "RAWGraphs",
+            "enlace": "https://www.rawgraphs.io/",
+            "aclaracion": "Herramienta web libre y de código abierto para crear visualizaciones de datos vectoriales complejas a partir de hojas de cálculo.",
+            "categoria": "Diseño",
+            "subcategoria": "Visualización y análisis de datos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Darktable",
+            "enlace": "https://www.darktable.org/",
+            "aclaracion": "Aplicación libre y de código abierto de flujo de trabajo fotográfico y revelado digital no destructivo de archivos RAW.",
+            "categoria": "Diseño",
+            "subcategoria": "Fotografía y revelado digital"
+        },
+        {
+            "nombre": "FontForge",
+            "enlace": "https://fontforge.org/",
+            "aclaracion": "Editor tipográfico libre y de código abierto para crear, editar y convertir fuentes en múltiples formatos.",
+            "categoria": "Diseño",
+            "subcategoria": "Tipografía y creación de fuentes",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Sweet Home 3D",
+            "enlace": "https://www.sweethome3d.com/es/",
+            "aclaracion": "Aplicación libre y de código abierto de diseño de interiores para trazar planos 2D y previsualizarlos en 3D.",
+            "categoria": "Diseño",
+            "subcategoria": "Diseño de interiores y arquitectura"
+        },
+        {
+            "nombre": "QGIS",
+            "enlace": "https://qgis.org/es/",
+            "aclaracion": "Sistema de Información Geográfica (SIG) libre y de código abierto para crear, editar, visualizar y analizar mapas y datos geoespaciales.",
+            "categoria": "Diseño",
+            "subcategoria": "Cartografía y sistemas de información geográfica"
+        },
+        {
+            "nombre": "Fritzing",
+            "enlace": "https://fritzing.org/",
+            "aclaracion": "Herramienta de diseño electrónico de código abierto para documentar prototipos con Arduino, protoboards y circuitos.",
+            "categoria": "Diseño",
+            "subcategoria": "Diseño electrónico y PCB",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Audacity",
+            "enlace": "https://www.audacityteam.org/",
+            "aclaracion": "Editor y grabador de audio multipista gratuito y de código abierto para producción sonora, podcasts y experimentos acústicos.",
+            "categoria": "Diseño",
+            "subcategoria": "Edición, producción y síntesis de audio"
+        },
+        {
+            "nombre": "Kdenlive",
+            "enlace": "https://kdenlive.org/es/",
+            "aclaracion": "Editor de video no lineal libre y de código abierto con soporte multipista, efectos y transiciones.",
+            "categoria": "Diseño",
+            "subcategoria": "Edición de video y efectos visuales"
+        },
+        {
+            "nombre": "Natron",
+            "enlace": "https://natrongithub.github.io/",
+            "aclaracion": "Software libre y de código abierto de composición digital y efectos visuales (VFX) basado en nodos.",
+            "categoria": "Diseño",
+            "subcategoria": "Edición de video y efectos visuales",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "OpenToonz",
+            "enlace": "https://opentoonz.github.io/e/",
+            "aclaracion": "Software gratuito y de código abierto de animación 2D utilizado en producción profesional y educativa.",
+            "categoria": "Diseño",
+            "subcategoria": "Animación, arte generativo y videojuegos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "SVG Repo",
+            "enlace": "https://www.svgrepo.com/",
+            "aclaracion": "Colección abierta de íconos y vectores SVG bajo licencias libres para interfaces, diagramas y prototipos.",
+            "categoria": "Diseño",
+            "subcategoria": "Ilustración y diseño gráfico 2D",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "ColorBrewer",
+            "enlace": "https://colorbrewer2.org/",
+            "aclaracion": "Herramienta web libre y de código abierto para elegir paletas de color accesibles y efectivas para mapas y visualización de datos.",
+            "categoria": "Diseño",
+            "subcategoria": "Visualización y análisis de datos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Open Peeps",
+            "enlace": "https://www.openpeeps.com/",
+            "aclaracion": "Biblioteca modular y abierta de ilustraciones vectoriales para combinar personajes en interfaces, presentaciones y material educativo.",
+            "categoria": "Diseño",
+            "subcategoria": "Ilustración y diseño gráfico 2D",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Manim",
+            "enlace": "https://www.manim.community/",
+            "aclaracion": "Motor de animación matemática y científica de código abierto para crear videos explicativos precisos mediante código Python.",
+            "categoria": "Diseño",
+            "subcategoria": "Animación, arte generativo y videojuegos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "PlotDigitizer",
+            "enlace": "https://plotdigitizer.com/",
+            "aclaracion": "Herramienta abierta para extraer valores numéricos y series a partir de gráficos o imágenes científicas.",
+            "categoria": "Diseño",
+            "subcategoria": "Visualización y análisis de datos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Cytoscape",
+            "enlace": "https://cytoscape.org/",
+            "aclaracion": "Plataforma libre y de código abierto para visualizar y analizar redes biológicas, moleculares y grafos complejos.",
+            "categoria": "Diseño",
+            "subcategoria": "Visualización y análisis de datos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Gephi",
+            "enlace": "https://gephi.org/",
+            "aclaracion": "Software libre y de código abierto para exploración espacial, análisis y diseño visual de redes y grafos.",
+            "categoria": "Diseño",
+            "subcategoria": "Visualización y análisis de datos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Vega / Vega-Lite",
+            "enlace": "https://vega.github.io/",
+            "aclaracion": "Gramáticas declarativas y de código abierto para construir visualizaciones estadísticas interactivas y gráficos técnicos.",
+            "categoria": "Diseño",
+            "subcategoria": "Visualización y análisis de datos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Observable Plot",
+            "enlace": "https://observablehq.com/plot/",
+            "aclaracion": "Biblioteca abierta de visualización de datos orientada a gráficos exploratorios rápidos y diseño editorial.",
+            "categoria": "Diseño",
+            "subcategoria": "Visualización y análisis de datos",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Sweet Home 3D JS / Planner 5D alternatives — MakeHuman",
+            "enlace": "http://www.makehumancommunity.org/",
+            "aclaracion": "Aplicación libre y de código abierto para modelado paramétrico de figuras humanas orientadas a simulación, arte y 3D.",
+            "categoria": "Diseño",
+            "subcategoria": "Modelado y diseño 3D",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "BRL-CAD",
+            "enlace": "https://brlcad.org/",
+            "aclaracion": "Sistema CAD sólido constructivo de código abierto con décadas de uso en ingeniería, defensa y simulación balística.",
+            "categoria": "Diseño",
+            "subcategoria": "Modelado y diseño 3D",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Horizon EDA",
+            "enlace": "https://horizon-eda.org/",
+            "aclaracion": "Herramienta libre y de código abierto para diseño de esquemáticos y placas PCB con flujo moderno.",
+            "categoria": "Diseño",
+            "subcategoria": "Diseño electrónico y PCB",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Cura (UltiMaker Cura)",
+            "enlace": "https://github.com/Ultimaker/Cura",
+            "aclaracion": "Software laminador de código abierto para preparar piezas, perfiles de extrusión y simulación de impresión 3D.",
+            "categoria": "Diseño",
+            "subcategoria": "Impresión 3D y laminadores",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "OrcaSlicer",
+            "enlace": "https://github.com/SoftFever/OrcaSlicer",
+            "aclaracion": "Laminador 3D de código abierto con calibración avanzada, perfiles multi-material y control de flujo.",
+            "categoria": "Diseño",
+            "subcategoria": "Impresión 3D y laminadores",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Tldraw",
+            "enlace": "https://www.tldraw.com/",
+            "aclaracion": "Lienzo digital de código abierto para bocetos rápidos, diagramas de flujo, mapas mentales y prototipado visual.",
+            "categoria": "Diseño",
+            "subcategoria": "Diseño de interfaces, prototipado y diagramas",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Penpot Design Tokens / Inspect — D2",
+            "enlace": "https://d2lang.com/",
+            "aclaracion": "Lenguaje y herramienta de código abierto para generar diagramas de arquitectura y sistemas a partir de texto.",
+            "categoria": "Diseño",
+            "subcategoria": "Diseño de interfaces, prototipado y diagramas",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "AsciiFlow",
+            "enlace": "https://asciiflow.com/",
+            "aclaracion": "Editor libre y de código abierto para dibujar diagramas técnicos en texto ASCII/Unicode para documentación.",
+            "categoria": "Diseño",
+            "subcategoria": "Diseño de interfaces, prototipado y diagramas",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Ardour",
+            "enlace": "https://ardour.org/",
+            "aclaracion": "Estación de trabajo de audio digital (DAW) libre y de código abierto para grabación, mezcla y acústica multipista.",
+            "categoria": "Diseño",
+            "subcategoria": "Edición, producción y síntesis de audio",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "SuperCollider",
+            "enlace": "https://supercollider.github.io/",
+            "aclaracion": "Plataforma y lenguaje de código abierto para síntesis de audio en tiempo real y composición algorítmica.",
+            "categoria": "Diseño",
+            "subcategoria": "Edición, producción y síntesis de audio",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Shotcut",
+            "enlace": "https://shotcut.org/",
+            "aclaracion": "Editor de video libre y de código abierto multiplataforma con soporte para líneas de tiempo, filtros y formatos abiertos.",
+            "categoria": "Diseño",
+            "subcategoria": "Edición de video y efectos visuales",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Olive Video Editor",
+            "enlace": "https://www.olivevideoeditor.org/",
+            "aclaracion": "Editor de video no lineal de código abierto enfocado en flujo de trabajo moderno y composición.",
+            "categoria": "Diseño",
+            "subcategoria": "Edición de video y efectos visuales",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Glyphs-free alternative — Birdfont",
+            "enlace": "https://birdfont.org/",
+            "aclaracion": "Editor tipográfico libre y de código abierto para diseñar fuentes vectoriales TrueType y OpenType.",
+            "categoria": "Diseño",
+            "subcategoria": "Tipografía y creación de fuentes",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Byteball / Iconoir",
+            "enlace": "https://iconoir.com/",
+            "aclaracion": "Biblioteca de código abierto con más de mil íconos vectoriales SVG y componentes para interfaces.",
+            "categoria": "Diseño",
+            "subcategoria": "Íconos y recursos vectoriales",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Bootstrap Icons",
+            "enlace": "https://icons.getbootstrap.com/",
+            "aclaracion": "Colección abierta y gratuita de íconos SVG pensada para sistemas de diseño y aplicaciones web.",
+            "categoria": "Diseño",
+            "subcategoria": "Íconos y recursos vectoriales",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "Flag Icons (flag-icons)",
+            "enlace": "https://flagicons.lipis.dev/",
+            "aclaracion": "Colección de código abierto de banderas en SVG listas para mapas, tablas y localización.",
+            "categoria": "Diseño",
+            "subcategoria": "Íconos y recursos vectoriales",
+            "idioma": "Ingles"
+        },
+        {
+            "nombre": "OkHSL / Culori",
+            "enlace": "https://culorijs.org/",
+            "aclaracion": "Biblioteca libre y de código abierto para manipulación, conversión y espacios de color perceptuales (OKLCH, OKLab).",
+            "categoria": "Diseño",
+            "subcategoria": "Visualización y análisis de datos",
             "idioma": "Ingles"
         }
     ],
