@@ -8901,7 +8901,7 @@
         },
         {
             "nombre": "Patrones de Diseño (Patterns.dev)",
-            "enlace": "https://www.patterns.dev/",
+            "enlace": "https://github.com/PatternsDev/skills",
             "aclaracion": "Libro abierto sobre patrones de diseño, renderizado y rendimiento en aplicaciones web modernas.",
             "categoria": "Programacion",
             "subcategoria": "Arquitectura y buenas prácticas",
