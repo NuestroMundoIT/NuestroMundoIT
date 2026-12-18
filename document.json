@@ -9005,7 +9005,7 @@
         },
         {
             "nombre": "QGIS",
-            "enlace": "https://qgis.org/es/",
+            "enlace": "https://qgis.org",
             "aclaracion": "Sistema de Información Geográfica (SIG) libre y de código abierto para crear, editar, visualizar y analizar mapas y datos geoespaciales.",
             "categoria": "Diseño",
             "subcategoria": "Cartografía y sistemas de información geográfica"
