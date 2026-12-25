@@ -632,7 +632,9 @@ footer {
   font-size: 0.78rem;
   text-decoration: none;
   cursor: pointer;
-  transition: border-color 0.2s, color 0.2s;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
 }
 
 .btn-reportar-item:hover,
@@ -720,7 +722,9 @@ footer {
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
-  transition: border-color 0.2s, background-color 0.2s;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
 }
 
 .chip:hover,
@@ -860,7 +864,9 @@ footer {
   border-color: transparent;
 }
 
-.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados > a.banner-recomendado {
+.contenedor-recursos:not(.modo-universidades)
+  > div.banners-recomendados
+  > a.banner-recomendado {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -870,12 +876,20 @@ footer {
   padding: 1.25rem 2rem;
   border: 1px solid var(--color-border-accent);
   border-radius: 14px;
-  background: linear-gradient(90deg, var(--color-surface-solid) 0%, #1a2438 100%);
+  background: linear-gradient(
+    90deg,
+    var(--color-surface-solid) 0%,
+    #1a2438 100%
+  );
   text-align: left;
-  transition: border-color 0.2s ease, transform 0.15s ease;
+  transition:
+    border-color 0.2s ease,
+    transform 0.15s ease;
 }
 
-.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados > a.banner-recomendado:hover {
+.contenedor-recursos:not(.modo-universidades)
+  > div.banners-recomendados
+  > a.banner-recomendado:hover {
   border-color: var(--color-accent);
   transform: translateY(-1px);
 }
@@ -1060,7 +1074,9 @@ footer {
   opacity: 0;
   pointer-events: none;
   transform: translateY(-50%) translateX(8px);
-  transition: opacity 0.25s ease, transform 0.25s ease;
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
 }
 
 .boton-subir:hover .tooltip-subir,
@@ -1177,7 +1193,9 @@ footer {
 }
 
 @media (max-width: 700px) {
-  .contenedor-recursos:not(.modo-universidades) > div.banners-recomendados > a.banner-recomendado {
+  .contenedor-recursos:not(.modo-universidades)
+    > div.banners-recomendados
+    > a.banner-recomendado {
     flex-direction: column;
     align-items: flex-start;
     padding: 1.1rem 1.25rem;
@@ -1234,7 +1252,9 @@ footer {
     text-align: center;
   }
 
-  .titulo-recorrido .recorrido-menu li:has(button[data-categoria="universidades_gratuitas"]) {
+  .titulo-recorrido
+    .recorrido-menu
+    li:has(button[data-categoria="universidades_gratuitas"]) {
     grid-column: 1 / -1;
   }
 
@@ -1398,5 +1418,18 @@ footer {
 
   .contacto ul {
     align-items: center;
+  }
+  .tooltip-subir {
+    display: block;
+    width: min(220px, calc(100vw - 88px));
+    min-width: 0;
+    max-width: calc(100vw - 88px);
+    white-space: normal;
+    word-break: normal;
+    overflow-wrap: normal;
+    right: calc(100% + 10px);
+    left: auto;
+    box-sizing: border-box;
+    text-align: left;
   }
 }
