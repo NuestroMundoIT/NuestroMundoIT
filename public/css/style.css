@@ -314,17 +314,16 @@ footer {
   color: var(--color-accent);
 }
 
-.recorrido-menu button {
+.recorrido-menu a {
+  display: inline-block;
   padding: 8px 14px;
-  border: none;
-  background: none;
   color: inherit;
   font-family: var(--font-body);
   font-size: inherit;
-  cursor: pointer;
+  text-decoration: none;
 }
 
-.recorrido-menu button[aria-pressed="true"] {
+.recorrido-menu a[aria-current="page"] {
   text-decoration: underline;
 }
 
@@ -1241,7 +1240,7 @@ footer {
     padding: 0;
   }
 
-  .titulo-recorrido .recorrido-menu button {
+    .titulo-recorrido .recorrido-menu a {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1254,16 +1253,16 @@ footer {
 
   .titulo-recorrido
     .recorrido-menu
-    li:has(button[data-categoria="universidades_gratuitas"]) {
+    li:has(a[data-categoria="universidades_gratuitas"]) {
     grid-column: 1 / -1;
   }
 
-  .recorrido-menu button[aria-pressed="true"] {
+  .recorrido-menu a[aria-current="page"] {
     font-weight: 600;
     text-decoration: none;
   }
 
-  .titulo-recorrido .recorrido-menu li:has(button[aria-pressed="true"]) {
+  .titulo-recorrido .recorrido-menu li:has([aria-current="page"]) {
     border-color: var(--color-accent);
   }
 
@@ -1419,6 +1418,7 @@ footer {
   .contacto ul {
     align-items: center;
   }
+
   .tooltip-subir {
     display: block;
     width: min(220px, calc(100vw - 88px));

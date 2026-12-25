@@ -595,10 +595,11 @@ function leerEstado() {
 function existeBoton(clave) {
     return Boolean(
         menuComenzaRecorrido &&
-        [...menuComenzaRecorrido.querySelectorAll("button[data-categoria]")]
+        [...menuComenzaRecorrido.querySelectorAll("[data-categoria]")]
             .some((b) => b.dataset.categoria === clave)
     );
 }
+
 
 const GRADOS = ["Ingeniería", "Licenciatura", "Tecnicatura", "Otras"];
 
@@ -1729,19 +1730,23 @@ function mostrarCategoria(clave) {
 }
 
 function activarBoton(clave) {
-    menuComenzaRecorrido?.querySelectorAll("button").forEach((boton) => {
-        boton.setAttribute("aria-pressed", String(boton.dataset.categoria === clave));
+    menuComenzaRecorrido?.querySelectorAll("[data-categoria]").forEach((el) => {
+        if (el.dataset.categoria === clave) el.setAttribute("aria-current", "page");
+        else el.removeAttribute("aria-current");
     });
 }
 
+
 menuComenzaRecorrido?.addEventListener("click", (evento) => {
-    const boton = evento.target.closest("button[data-categoria]");
+    const boton = evento.target.closest("[data-categoria]");
     if (!boton) return;
 
+    evento.preventDefault();
     cancelarBusquedaPendiente?.();
     activarBoton(boton.dataset.categoria);
     mostrarCategoria(boton.dataset.categoria);
 });
+
 
 if (menuComenzaRecorrido && contenedorRecursos) {
     barraBuscador = crearBarraBuscador();
