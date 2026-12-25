@@ -939,6 +939,116 @@ function crearBotonSubir() {
     return boton;
 }
 
+const SEO_CATEGORIAS = {
+    cursos_gratuitos: {
+        titulo: "Cursos gratuitos | Nuestro Mundo IT",
+        descripcion: "Cursos gratuitos autoasistidos, presenciales y sincrónicos en tecnología. Enlaces informativos a sitios oficiales.",
+        url: "https://nuestromundoit.nuestromundoit.workers.dev/pages/comenzaRecorrido?cat=cursos_gratuitos"
+    },
+    universidades_gratuitas: {
+        titulo: "Universidades públicas y centros de formación | Nuestro Mundo IT",
+        descripcion: "Directorio de universidades públicas y no aranceladas y centros de formación profesional en Argentina.",
+        url: "https://nuestromundoit.nuestromundoit.workers.dev/pages/comenzaRecorrido?cat=universidades_gratuitas"
+    },
+    recursos_opensource: {
+        titulo: "Recursos open source | Nuestro Mundo IT",
+        descripcion: "Herramientas, repositorios y sitios abiertos para estudiar y practicar tecnología.",
+        url: "https://nuestromundoit.nuestromundoit.workers.dev/pages/comenzaRecorrido?cat=recursos_opensource"
+    },
+    eventos: {
+        titulo: "Eventos IT | Nuestro Mundo IT",
+        descripcion: "Eventos y actividades del ecosistema tecnológico para aprender y conectar.",
+        url: "https://nuestromundoit.nuestromundoit.workers.dev/pages/comenzaRecorrido?cat=eventos"
+    },
+    peliculas_series: {
+        titulo: "Películas y series | Nuestro Mundo IT",
+        descripcion: "Selección audiovisual vinculada a ciencia, tecnología, ingeniería y cultura.",
+        url: "https://nuestromundoit.nuestromundoit.workers.dev/pages/comenzaRecorrido?cat=peliculas_series"
+    }
+};
+
+function asegurarMeta(selector, attrs) {
+    let el = document.querySelector(selector);
+    if (!el) {
+        el = document.createElement("meta");
+        Object.entries(attrs).forEach(([k, v]) => el.setAttribute(k, v));
+        document.head.append(el);
+    }
+    return el;
+}
+
+function asegurarCanonical() {
+    let link = document.querySelector('link[rel="canonical"]');
+    if (!link) {
+        link = document.createElement("link");
+        link.rel = "canonical";
+        document.head.append(link);
+    }
+    return link;
+}
+
+function actualizarJSONLD(clave, config) {
+    let script = document.getElementById("nmit-jsonld");
+    if (!script) {
+        script = document.createElement("script");
+        script.type = "application/ld+json";
+        script.id = "nmit-jsonld";
+        document.head.append(script);
+    }
+
+    const items = [];
+    if (clave === "cursos_gratuitos") {
+        [
+            ...(Array.isArray(datos.cursos_autoasistidos) ? datos.cursos_autoasistidos : []),
+            ...(Array.isArray(datos.cursos_presenciales_o_virtuales_sincronicos)
+                ? datos.cursos_presenciales_o_virtuales_sincronicos
+                : [])
+        ]
+            .filter((item) => item && esEnlaceSeguro(item.enlace))
+            .slice(0, 30)
+            .forEach((item, idx) => {
+                items.push({
+                    "@type": "ListItem",
+                    position: idx + 1,
+                    name: limpio(item.nombre || item.plataforma) || "Recurso oficial",
+                    url: item.enlace
+                });
+            });
+    }
+
+    const payload = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: config.titulo,
+        description: config.descripcion,
+        url: config.url,
+        inLanguage: "es-AR",
+        isPartOf: {
+            "@type": "WebSite",
+            name: "Nuestro Mundo IT",
+            url: "https://nuestromundoit.nuestromundoit.workers.dev/"
+        },
+        ...(items.length ? { mainEntity: { "@type": "ItemList", itemListElement: items } } : {})
+    };
+
+    script.textContent = JSON.stringify(payload);
+}
+
+function actualizarSEO(clave) {
+    const config = SEO_CATEGORIAS[clave];
+    if (!config) return;
+
+    document.title = config.titulo;
+    asegurarMeta('meta[name="description"]', { name: "description" }).content = config.descripcion;
+    asegurarCanonical().href = config.url;
+
+    asegurarMeta('meta[property="og:title"]', { property: "og:title" }).content = config.titulo;
+    asegurarMeta('meta[property="og:description"]', { property: "og:description" }).content = config.descripcion;
+    asegurarMeta('meta[property="og:url"]', { property: "og:url" }).content = config.url;
+
+    actualizarJSONLD(clave, config);
+}
+
 // =====================================================================
 // 5.c) HERO O BANNER DE CADA CATEGORÍA
 // =====================================================================
@@ -1521,7 +1631,6 @@ function mostrarAgrupada(clave) {
             mostrarCategoria(clave);
         });
     }
-
     const elementos = [];
     let totalMostrados = 0;
 
@@ -1600,6 +1709,7 @@ function mostrarCategoria(clave) {
 
     categoriaActual = clave;
     pintarHero(clave);
+    actualizarSEO(clave);
 
     const esUniversidades = clave === CLAVE_UNIVERSIDADES;
     const esAgrupada = CATEGORIAS_AGRUPADAS.includes(clave);

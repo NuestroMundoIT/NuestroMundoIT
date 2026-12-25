@@ -3,23 +3,68 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <title>Recorrido</title>
-    <!-- Fuentes de Google -->
+    <title>
+      Recorrido de recursos públicos y no arancelados | Nuestro Mundo IT
+    </title>
+    <meta
+      name="description"
+      content="Explorá cursos gratuitos, universidades públicas y no aranceladas, recursos open source, eventos y más en Argentina. Enlaces directos a sitios oficiales."
+    />
+    <meta name="robots" content="index, follow" />
+    <link
+      rel="canonical"
+      href="https://nuestromundoit.nuestromundoit.workers.dev/pages/comenzaRecorrido"
+    />
+
+    <!-- Open Graph (WhatsApp, Discord, LinkedIn, Instagram) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content="Nuestro Mundo IT" />
+    <meta
+      property="og:title"
+      content="Recorrido de recursos | Nuestro Mundo IT"
+    />
+    <meta
+      property="og:description"
+      content="Centralizamos enlaces a sitios oficiales de cursos, universidades públicas y no aranceladas, eventos y recursos en Argentina."
+    />
+    <meta
+      property="og:url"
+      content="https://nuestromundoit.nuestromundoit.workers.dev/pages/comenzaRecorrido"
+    />
+    <meta
+      property="og:image"
+      content="https://nuestromundoit.nuestromundoit.workers.dev/images/logo.png"
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Recorrido de recursos | Nuestro Mundo IT"
+    />
+    <meta
+      name="twitter:description"
+      content="Enlaces directos a sitios oficiales de cursos, universidades y recursos en Argentina."
+    />
+
+    <!-- Fuentes -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
     />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.min.css"
     />
-    <!--CSS-->
-    <link type="text/css" rel="stylesheet" href="../css/style.css" />
-    <!--favicon-->
-    <link rel="icon" href="../images/logo.png" type="image/x-icon" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="../images/logo.png" type="image/png" />
   </head>
   <body>
     <header>
@@ -45,7 +90,7 @@
     <main>
       <section class="titulo-recorrido">
         <div>
-          <p>
+          <p id="bajadaCategoria">
             Descubre herramientas, capacitaciones, cursos y mucho más navegando
             por las opciones del menú.
           </p>
@@ -85,13 +130,12 @@
         </div>
         <div>
           <a
-            href="https://docs.google.com/forms/..."
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfAx7zR2mMft5woTCa_vfnqF51icmoS9nxZRXqBepDgEpfPpw/viewform"
             target="_blank"
             rel="noopener noreferrer"
+            class="boton-recursos"
           >
-            <button type="button" class="boton-recursos">
-              Proponer Recurso
-            </button>
+            Proponer Recurso
           </a>
           <button type="button" class="boton-recursos" id="discordAnuncio">
             Sumate a Discord
