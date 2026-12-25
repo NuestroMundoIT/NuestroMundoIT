@@ -1414,7 +1414,7 @@ function construirPaginaUniversidades(regiones) {
                         const descripcionCentros = document.createElement("p");
                         descripcionCentros.className = "descripcion-seccion-centros";
                         descripcionCentros.textContent =
-                            "Son instituciones públicas y gratuitas dedicadas a la capacitación en oficios y habilidades técnicas para el mundo laboral. Ofrecen cursos cortos con certificación oficial orientados a una salida laboral rápida o a la actualización profesional; al no contar siempre con un sitio web unificado, se muestran sus datos de sede para consultar directamente.";
+                            "Son instituciones públicas y gratuitas dedicadas a la capacitación en oficios y habilidades técnicas para el mundo laboral. Ofrecen cursos cortos con certificación oficial orientados a una salida laboral rápida o a la actualización profesional; al no contar todas con un sitio web, se muestran sus datos de sede para consultar directamente o buscar más información en sus redes sociales.";
                         bloque.push(descripcionCentros);
 
                         bloque.push(construirGrupoCentros(centrosFiltrados));
