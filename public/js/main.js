@@ -1266,19 +1266,6 @@ function crearItemCentro(centro) {
     if (tieneDato(centro.telefono)) li.append(crearDetalle("Tel: " + limpio(centro.telefono)));
     if (tieneDato(centro.correo)) li.append(crearDetalle(limpio(centro.correo), true));
 
-    li.append(
-        crearBotonReporte(
-            {
-                tipo: "Centro de formación",
-                institucion: distrito,
-                nombre: nombreCentro,
-                enlace: "",
-                direccion: tieneDato(centro.domicilio) ? limpio(centro.domicilio) : ""
-            },
-            "Reportar sede o datos"
-        )
-    );
-
     return li;
 }
 
