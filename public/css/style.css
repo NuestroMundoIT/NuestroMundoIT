@@ -1095,6 +1095,7 @@ footer {
   .contenedor-recursos > div {
     width: 100%;
     max-width: 280px;
+    min-width: 0;
   }
 
   .contenedor-sugerencias > div {
@@ -1167,6 +1168,7 @@ footer {
   .hero-texto,
   .hero-stats {
     flex: none;
+    min-width: 0;
   }
 
   footer {
@@ -1207,6 +1209,29 @@ footer {
 }
 
 @media (max-width: 600px) {
+  .hero-categoria {
+    gap: 16px;
+    overflow-x: clip;
+  }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+  }
+
+  .hero-stats > * {
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+  }
+
+  .hero-stats > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
   .filtro-regiones {
     gap: 20px;
   }
@@ -1214,7 +1239,13 @@ footer {
   .filtro-fila {
     flex-direction: column;
     align-items: flex-start;
-    gap: 8px;
+    gap: 6px;
+  }
+
+  .filtro-etiqueta {
+    flex: none;
+    min-width: 0;
+    white-space: normal;
   }
 
   .logo,
@@ -1226,31 +1257,34 @@ footer {
 
   .titulo-recorrido .recorrido-menu {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
     width: 100%;
-    max-width: 420px;
+    max-width: 100%;
     margin: 0 auto;
     padding: 0;
   }
 
   .titulo-recorrido .recorrido-menu li {
     display: block;
+    min-width: 0;
     width: 100%;
     padding: 0;
   }
 
-    .titulo-recorrido .recorrido-menu a {
+  .titulo-recorrido .recorrido-menu a {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 100%;
-    min-height: 56px;
-    padding: 10px 12px;
+    min-height: 44px;
+    padding: 8px 10px;
+    font-size: 0.85rem;
     line-height: 1.25;
     text-align: center;
   }
 
+  .titulo-recorrido .recorrido-menu li.es-universidades,
   .titulo-recorrido
     .recorrido-menu
     li:has(a[data-categoria="universidades_gratuitas"]) {
@@ -1260,8 +1294,11 @@ footer {
   .recorrido-menu a[aria-current="page"] {
     font-weight: 600;
     text-decoration: none;
+    outline: 1px solid var(--color-accent);
+    outline-offset: -1px;
   }
 
+  .titulo-recorrido .recorrido-menu li.is-active,
   .titulo-recorrido .recorrido-menu li:has([aria-current="page"]) {
     border-color: var(--color-accent);
   }
@@ -1326,6 +1363,7 @@ footer {
   .contenedor-recursos > div {
     width: 100%;
     max-width: 100%;
+    min-width: 0;
     min-height: 110px;
   }
 
@@ -1369,18 +1407,6 @@ footer {
   .contenedor-sugerencias .boton-recursos {
     width: 100%;
     margin-top: 0;
-  }
-
-  .filtro-fila {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
-  }
-
-  .filtro-etiqueta {
-    flex: none;
-    min-width: 0;
-    white-space: normal;
   }
 
   footer {
