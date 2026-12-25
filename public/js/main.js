@@ -20,8 +20,15 @@ const CATEGORIAS_COMPUESTAS = {
 
 const CLAVE_ESTADO = "nmit_estado";
 const LARGO_MAX_BUSQUEDA = 100;
-
 const URL_ENVIO_REPORTE = "https://formsubmit.co/ajax/efa5ec7f4a2e44e8b6e1f11908db91db";
+const TIEMPO_MAX_ENVIO_MS = 10000;
+const ESPERA_ENTRE_REPORTES_MS = 30000;
+let ultimoReporte = 0;
+
+const ESTILO_MODAL_SWAL = {
+    background: "#1d212eee",
+    color: "#d2d2d3"
+};
 
 // =====================================================================
 // 2) AVISOS, COPIADO Y REPORTES
@@ -29,20 +36,7 @@ const URL_ENVIO_REPORTE = "https://formsubmit.co/ajax/efa5ec7f4a2e44e8b6e1f11908
 
 function mostrarAviso(titulo, html) {
     if (typeof Swal === "undefined") return;
-    Swal.fire({
-        title: titulo,
-        html,
-        background: "#1d212eee",
-        color: "#d2d2d3"
-    });
-}
-
-function escaparHtml(texto) {
-    return String(texto ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+    Swal.fire({ title: titulo, html, ...ESTILO_MODAL_SWAL });
 }
 
 async function copiarTextoSeguro(texto, areaFallback = null) {
@@ -50,21 +44,9 @@ async function copiarTextoSeguro(texto, areaFallback = null) {
         await navigator.clipboard.writeText(texto);
         return "copiado";
     } catch {
-        const area = areaFallback || document.createElement("textarea");
-        const esTemporal = !areaFallback;
-
-        area.value = texto;
-        if (esTemporal) {
-            area.setAttribute("readonly", "");
-            area.style.position = "fixed";
-            area.style.opacity = "0";
-            document.body.append(area);
-        }
-
-        area.select();
-        document.execCommand("copy");
-
-        if (esTemporal) area.remove();
+        if (!areaFallback) return "error";
+        areaFallback.value = texto;
+        areaFallback.select();
         return "seleccionado";
     }
 }
@@ -81,9 +63,9 @@ function crearBotonCopiarEnlace(enlace) {
         e.preventDefault();
         e.stopPropagation();
 
-        const estado = await copiarTextoSeguro(enlace);
-        btn.textContent = estado === "copiado" ? "¡Enlace copiado!" : "¡Enlace listo!";
-        btn.classList.add("copiado");
+        const copiado = (await copiarTextoSeguro(enlace)) === "copiado";
+        btn.textContent = copiado ? "¡Enlace copiado!" : "No se pudo copiar";
+        btn.classList.toggle("copiado", copiado);
 
         clearTimeout(timer);
         timer = setTimeout(() => {
@@ -98,36 +80,37 @@ function crearBotonCopiarEnlace(enlace) {
 function abrirModalReporte(datosItem) {
     if (typeof Swal === "undefined") return;
 
-    const tieneEnlace = Boolean(datosItem.enlace);
+    const enlaceSeguro = esEnlaceSeguro(datosItem.enlace) ? datosItem.enlace : "";
+    const tieneEnlace = Boolean(enlaceSeguro);
     const textoReporte = [
         `Tipo: ${datosItem.tipo}`,
         `Institución: ${datosItem.institucion}`,
         datosItem.nombre ? `Ítem: ${datosItem.nombre}` : "",
-        tieneEnlace ? `URL: ${datosItem.enlace}` : "",
+        tieneEnlace ? `URL: ${enlaceSeguro}` : "",
         datosItem.direccion ? `Sede / Dirección: ${datosItem.direccion}` : ""
     ].filter(Boolean).join("\n");
 
     const estiloCampo = "width:100%;box-sizing:border-box;padding:8px;margin-bottom:8px;border-radius:8px;border:1px solid #3a4052;background:#0a0f1d;color:#efeaff;font-size:0.9rem";
+    const motivos = [
+        { value: "", label: "¿Qué problema hay?" },
+        ...(tieneEnlace ? [{ value: "El enlace no funciona", label: "El enlace no funciona" }] : []),
+        { value: "La sede o dirección está mal", label: "La sede o dirección está mal" },
+        { value: "La carrera o centro ya no existe", label: "La carrera o centro ya no existe" },
+        { value: "Otro", label: "Otro" }
+    ];
 
     Swal.fire({
         title: tieneEnlace ? "Reportar enlace" : "Reportar datos",
-        background: "#1d212eee",
-        color: "#d2d2d3",
+        ...ESTILO_MODAL_SWAL,
         showConfirmButton: false,
         showCloseButton: true,
         html: `
-            <select id="nmitMotivo" aria-label="Motivo del reporte" style="${estiloCampo}">
-                <option value="">¿Qué problema hay?</option>
-                ${tieneEnlace ? "<option>El enlace no funciona</option>" : ""}
-                <option>La sede o dirección está mal</option>
-                <option>La carrera o centro ya no existe</option>
-                <option>Otro</option>
-            </select>
+            <select id="nmitMotivo" aria-label="Motivo del reporte" style="${estiloCampo}"></select>
             <input id="nmitDetalle" maxlength="300" placeholder="Detalle (opcional)" aria-label="Detalle" style="${estiloCampo}">
             <p style="font-size:0.9rem;margin:4px 0 10px;text-align:left">
                 Se enviará al equipo de NMIT:
             </p>
-            <textarea id="nmitReporteTexto" rows="6" readonly style="${estiloCampo};resize:vertical">${escaparHtml(textoReporte)}</textarea>
+            <textarea id="nmitReporteTexto" rows="6" readonly style="${estiloCampo};resize:vertical"></textarea>
             <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px">
                 <button type="button" id="nmitEnviarReporte" class="swal2-confirm swal2-styled" style="margin:0">Enviar reporte</button>
                 <button type="button" id="nmitCopiarReporte" class="swal2-cancel swal2-styled" style="margin:0">Copiar</button>
@@ -140,20 +123,29 @@ function abrirModalReporte(datosItem) {
             const btnEnviar = document.getElementById("nmitEnviarReporte");
             const btnCopiar = document.getElementById("nmitCopiarReporte");
 
+            area.value = textoReporte;
+            motivo.replaceChildren(
+                ...motivos.map(({ value, label }) => new Option(label, value))
+            );
+            motivo.addEventListener("change", () => {
+                motivo.style.borderColor = "#3a4052";
+            });
+
             const armarMensaje = () => [
                 motivo.value ? `Motivo: ${motivo.value}` : "",
                 detalle.value.trim() ? `Detalle: ${detalle.value.trim()}` : "",
                 textoReporte
             ].filter(Boolean).join("\n");
 
-            motivo.addEventListener("change", () => {
-                motivo.style.borderColor = "#3a4052";
-            });
-
             btnEnviar.addEventListener("click", async () => {
                 if (!motivo.value) {
                     motivo.style.borderColor = "#ffd43b";
                     motivo.focus();
+                    return;
+                }
+
+                if (Date.now() - ultimoReporte < ESPERA_ENTRE_REPORTES_MS) {
+                    Swal.showValidationMessage("Esperá unos segundos antes de enviar otro reporte.");
                     return;
                 }
 
@@ -163,6 +155,7 @@ function abrirModalReporte(datosItem) {
                 try {
                     const res = await fetch(URL_ENVIO_REPORTE, {
                         method: "POST",
+                        signal: AbortSignal.timeout(TIEMPO_MAX_ENVIO_MS),
                         headers: {
                             "Content-Type": "application/json",
                             Accept: "application/json"
@@ -175,23 +168,23 @@ function abrirModalReporte(datosItem) {
                             tipo: datosItem.tipo,
                             institucion: datosItem.institucion,
                             item: datosItem.nombre || "",
-                            enlace: datosItem.enlace || "",
+                            enlace: enlaceSeguro,
                             direccion: datosItem.direccion || "",
                             mensaje: armarMensaje()
                         })
                     });
 
                     const data = await res.json().catch(() => ({}));
-                    if (!res.ok || data.success === "false") {
+                    if (!res.ok || String(data.success) === "false") {
                         throw new Error("Envío rechazado");
                     }
+                    ultimoReporte = Date.now();
 
                     Swal.fire({
                         icon: "success",
                         title: "¡Reporte enviado!",
                         text: "Gracias por avisar. Lo revisamos para actualizar el directorio.",
-                        background: "#1d212eee",
-                        color: "#d2d2d3",
+                        ...ESTILO_MODAL_SWAL,
                         timer: 2200,
                         showConfirmButton: false
                     });
@@ -224,29 +217,26 @@ function crearBotonReporte(datosItem, texto = "Reportar enlace") {
     return btn;
 }
 
-if (discordAnuncio) {
-    discordAnuncio.addEventListener("click", () => {
-        mostrarAviso(
-            "EN CONSTRUCCIÓN",
-            "<p>¡Pronto podrás conectarte con la comunidad de Nuestro Mundo IT en Discord!</p>"
-        );
-    });
-}
+discordAnuncio?.addEventListener("click", () => {
+    mostrarAviso(
+        "EN CONSTRUCCIÓN",
+        "<p>¡Pronto podrás conectarte con la comunidad de Nuestro Mundo IT en Discord!</p>"
+    );
+});
 
-if (descargo) {
-    descargo.addEventListener("click", () => {
-        mostrarAviso(
-            "DESCARGO DE RESPONSABILIDAD",
-            "<p style='text-align: justify'><br />NMIT (Nuestro Mundo IT) es una plataforma sin fines de lucro, diseñada exclusivamente con fines informativos y educativos para centralizar y facilitar el acceso a recursos tecnológicos públicos y gratuitos. NMIT no es titular ni responsable del contenido alojado en los sitios externos enlazados. <br />Propiedad Intelectual y Enlaces Externos: <br />NMIT actúa como un directorio y curador de hipervinculos. No alojamos, revendemos, reproducimos, distribuimos, ni comercializamos el contenido de terceros. Todos los cursos, libros, herramientas, repositorios y sitios oficiales enlazados pertenecen legítimamente a sus respectivos autores, creadores, instituciones o empresas de origen. <br />Uso nombre de marcas: <br />La mención y visualización de nombres de instituciones plataformas, herramientas o empresas se realiza con fines estrictamente informativos y de referencia para facilitar al usuario la identificación de la fuente oficial de origen, y no constituye un uso comercial de las marcas ni busca suplantar identidades, infringir derechos marcarios ni generar confusión sobre el origen de los servicios. <br />Limitación de responsabilidad: <br />Los creadores de NMIT no asumen responsabilidad de ninguna índole por modificaciones en los planes de estudio, costos, gratuidad, disponibilidad de cupos, términos de servicio, políticas de privacidad o fallas operativas de los sitios web externos vinculados. Se recomienda siempre verificar la información directamente en los canales oficiales de cada organización.</p>"
-        );
-    });
-}
+descargo?.addEventListener("click", () => {
+    mostrarAviso(
+        "DESCARGO DE RESPONSABILIDAD",
+        "<p style='text-align: justify'><br />NMIT (Nuestro Mundo IT) es una plataforma sin fines de lucro, diseñada exclusivamente con fines informativos y educativos para centralizar y facilitar el acceso a recursos tecnológicos públicos y gratuitos. NMIT no es titular ni responsable del contenido alojado en los sitios externos enlazados. <br />Propiedad Intelectual y Enlaces Externos: <br />NMIT actúa como un directorio y curador de hipervínculos. No alojamos, revendemos, reproducimos, distribuimos, ni comercializamos el contenido de terceros. Todos los cursos, libros, herramientas, repositorios y sitios oficiales enlazados pertenecen legítimamente a sus respectivos autores, creadores, instituciones o empresas de origen. <br />Uso nombre de marcas: <br />La mención y visualización de nombres de instituciones, plataformas, herramientas o empresas se realiza con fines estrictamente informativos y de referencia para facilitar al usuario la identificación de la fuente oficial de origen, y no constituye un uso comercial de las marcas ni busca suplantar identidades, infringir derechos marcarios ni generar confusión sobre el origen de los servicios. <br />Limitación de responsabilidad: <br />Los creadores de NMIT no asumen responsabilidad de ninguna índole por modificaciones en los planes de estudio, costos, gratuidad, disponibilidad de cupos, términos de servicio, políticas de privacidad o fallas operativas de los sitios web externos vinculados. Se recomienda siempre verificar la información directamente en los canales oficiales de cada organización.</p>"
+    );
+});
 
 // =====================================================================
 // 3) DATOS Y FUNCIONES BÁSICAS
 // =====================================================================
 
 let datos = {};
+let arbolCache = null;
 
 function esEnlaceSeguro(enlace) {
     try {
@@ -272,16 +262,12 @@ function normalizar(texto) {
 
 function limpiarDireccion(valor) {
     const texto = limpio(valor);
-    if (!texto || texto === "PENDIENTE_VERIFICACION") return "";
-    return texto;
+    return texto === "PENDIENTE_VERIFICACION" ? "" : texto;
 }
 
 function mostrarMensaje(texto) {
     if (!contenedorRecursos) return;
-    const p = document.createElement("p");
-    p.className = "mensaje-vacio";
-    p.textContent = texto;
-    contenedorRecursos.replaceChildren(p);
+    contenedorRecursos.replaceChildren(crearTitulo("mensaje-vacio", texto));
 }
 
 function mensajeVacio() {
@@ -292,7 +278,7 @@ function mensajeVacio() {
 
 function crearEnlace(url, texto) {
     const enlace = document.createElement("a");
-    enlace.href = url;
+    if (esEnlaceSeguro(url)) enlace.href = url;
     enlace.target = "_blank";
     enlace.rel = "noopener noreferrer";
     enlace.textContent = texto;
@@ -341,9 +327,7 @@ function crearMetaAudiovisual(element, tipo) {
     icono.textContent = tipo === "serie" ? "📺" : "🎬";
 
     const badgeTipo = document.createElement("span");
-    badgeTipo.className = tipo === "serie"
-        ? "badge-media badge-serie"
-        : "badge-media badge-pelicula";
+    badgeTipo.className = `badge-media badge-${tipo}`;
     badgeTipo.textContent = limpio(element.categoria);
 
     meta.append(icono, badgeTipo);
@@ -369,10 +353,7 @@ function crearTarjeta(element) {
     if (esAudiovisual) enlace.append(crearMetaAudiovisual(element, tipo));
 
     const p = document.createElement("p");
-    p.textContent =
-        limpio(element.plataforma) ||
-        limpio(element.nombre) ||
-        new URL(element.enlace).hostname;
+    p.textContent = limpio(element.plataforma) || limpio(element.nombre) || nombreDeSitio(element.enlace);
 
     const idioma = limpio(element.idioma);
     if (idioma) {
@@ -409,7 +390,7 @@ function crearTarjeta(element) {
 function quitarRepetidos(lista) {
     const vistos = new Set();
     return lista.filter((item) => {
-        const id = normalizar(item.plataforma || item.nombre) + "|" + item.enlace;
+        const id = `${normalizar(item.plataforma || item.nombre)}|${item.enlace}`;
         if (vistos.has(id)) return false;
         vistos.add(id);
         return true;
@@ -444,11 +425,13 @@ function filtrarMapa(mapa, filtrarItems) {
 }
 
 function conRetraso(funcion, ms) {
-    let temporizador;
-    return (...args) => {
+    let temporizador = null;
+    const debounced = (...args) => {
         clearTimeout(temporizador);
         temporizador = setTimeout(() => funcion(...args), ms);
     };
+    debounced.cancelar = () => clearTimeout(temporizador);
+    return debounced;
 }
 
 const ALIAS_BUSQUEDA = new Map(Object.entries({
@@ -486,27 +469,24 @@ function obtenerConsulta() {
             texto: filtros.busqueda,
             q,
             compacta: q.replace(/[^a-z0-9]/g, ""),
-            sinonimos: (ALIAS_BUSQUEDA.get(q) || []).map(normalizar)
+            sinonimos: ALIAS_BUSQUEDA.get(q) || []
         };
     }
     return consultaCache;
 }
 
 function coincideBusqueda(...textos) {
-    const consulta = obtenerConsulta();
-    if (!consulta.q) return true;
+    const { q, compacta, sinonimos } = obtenerConsulta();
+    if (!q) return true;
 
     const contenido = normalizar(textos.filter(Boolean).join(" "));
-    if (contenido.includes(consulta.q)) return true;
-
-    if (consulta.compacta && contenido.replace(/[^a-z0-9]/g, "").includes(consulta.compacta)) {
-        return true;
-    }
-
-    return consulta.sinonimos.some((s) => contenido.includes(s));
+    return (
+        contenido.includes(q) ||
+        Boolean(compacta && contenido.replace(/[^a-z0-9]/g, "").includes(compacta)) ||
+        sinonimos.some((s) => contenido.includes(s))
+    );
 }
 
-// =====================================================================
 // 5) REGIONES Y ZONAS
 // =====================================================================
 
@@ -519,7 +499,7 @@ const REGIONES = [
     { clave: "caba", titulo: "CABA" }
 ];
 
-const TITULO_VIRTUALES = "Carreras 100% virtuales y gratuitas";
+const TITULO_VIRTUALES = "Carreras 100% virtuales y no aranceladas";
 const REGION_DE_LOS_CENTROS = REGIONES[0].titulo;
 const ZONA_SIN_ASIGNAR = "Sin zona asignada";
 
@@ -569,10 +549,10 @@ const PARAMS_URL = {
 };
 
 let categoriaActual = CATEGORIA_INICIAL;
-
 let barraBuscador = null;
 let barraFiltro = null;
 let barraFiltroRecursos = null;
+let cancelarBusquedaPendiente = null;
 
 function guardarEstado() {
     try {
@@ -652,11 +632,9 @@ function crearFila(etiqueta, id) {
 
 function crearFilaSelect(etiqueta, id) {
     const fila = crearFila(etiqueta, id);
-
     const select = document.createElement("select");
     select.className = "filtro-select";
     select.setAttribute("aria-label", etiqueta);
-
     fila.querySelector(".filtro-chips").append(select);
     return fila;
 }
@@ -664,8 +642,7 @@ function crearFilaSelect(etiqueta, id) {
 function pintarChips(fila, opciones, valorActual, alElegir) {
     const contenedor = fila.querySelector(".filtro-chips");
     const activo = document.activeElement;
-    const valorFoco =
-        activo && contenedor.contains(activo) ? activo.dataset.valor : null;
+    const valorFoco = activo && contenedor.contains(activo) ? activo.dataset.valor : null;
 
     contenedor.replaceChildren(
         ...opciones.map(({ valor, texto }) => {
@@ -681,8 +658,7 @@ function pintarChips(fila, opciones, valorActual, alElegir) {
     );
 
     if (valorFoco !== null) {
-        const nuevo = [...contenedor.children].find((b) => b.dataset.valor === valorFoco);
-        if (nuevo) nuevo.focus();
+        [...contenedor.children].find((b) => b.dataset.valor === valorFoco)?.focus();
     }
 }
 
@@ -753,9 +729,11 @@ function crearBarraBuscador() {
         filtros.busqueda = input.value.trim();
         mostrarCategoria(categoriaActual);
     }, 200);
+    cancelarBusquedaPendiente = aplicar.cancelar;
     input.addEventListener("input", aplicar);
 
     const btnLimpiar = crearBotonLimpiar(() => {
+        cancelarBusquedaPendiente?.();
         input.value = "";
         filtros.busqueda = "";
         mostrarCategoria(categoriaActual);
@@ -768,7 +746,7 @@ function crearBarraBuscador() {
 }
 
 function sincronizarBuscador() {
-    const input = barraBuscador && barraBuscador.querySelector("#buscadorGlobal");
+    const input = barraBuscador?.querySelector("#buscadorGlobal");
     if (input && input.value.trim() !== filtros.busqueda) input.value = filtros.busqueda;
 }
 
@@ -780,7 +758,7 @@ function actualizarBotonesLimpiar() {
         [barraFiltroRecursos, "#btnLimpiarRecursos", Boolean(filtros.recurso)]
     ];
     estados.forEach(([barra, selector, visible]) => {
-        const btn = barra && barra.querySelector(selector);
+        const btn = barra?.querySelector(selector);
         if (btn) btn.hidden = !visible;
     });
 }
@@ -869,8 +847,8 @@ function localidadesDisponibles(regiones) {
 }
 
 function actualizarResumen(totalUnis, totalCentros) {
-    if (!barraFiltro) return;
-    const resumen = barraFiltro.querySelector("#filtroResumen");
+    const resumen = barraFiltro?.querySelector("#filtroResumen");
+    if (!resumen) return;
     const partes = [];
     if (totalUnis > 0) partes.push(`${totalUnis} ${totalUnis === 1 ? "universidad" : "universidades"}`);
     if (totalCentros > 0) partes.push(`${totalCentros} ${totalCentros === 1 ? "centro" : "centros"} de formación`);
@@ -892,8 +870,7 @@ function crearBotonSubir() {
     boton.append(aviso);
 
     const ocultarAviso = () => {
-        if (!aviso) return;
-        aviso.remove();
+        aviso?.remove();
         aviso = null;
     };
 
@@ -935,15 +912,11 @@ function crearBotonSubir() {
     });
 
     boton.addEventListener("click", (evento) => {
-        if (manteniendo && evento.detail !== 0) {
-            manteniendo = false;
-            return;
-        }
+        const veniaManteniendo = manteniendo;
         manteniendo = false;
+        if (veniaManteniendo && evento.detail !== 0) return;
 
-        const destino =
-            (menuComenzaRecorrido && menuComenzaRecorrido.closest(".titulo-recorrido")) ||
-            menuComenzaRecorrido;
+        const destino = menuComenzaRecorrido?.closest(".titulo-recorrido") || menuComenzaRecorrido;
         const comportamiento = reducirMovimiento.matches ? "auto" : "smooth";
 
         if (destino) destino.scrollIntoView({ behavior: comportamiento, block: "start" });
@@ -970,38 +943,30 @@ function crearBotonSubir() {
 // 5.c) HERO O BANNER DE CADA CATEGORÍA
 // =====================================================================
 
+function aLista(valor) {
+    if (valor instanceof Map) return [...valor.values()];
+    return Array.isArray(valor) ? valor : [];
+}
+
 function resumenArbol(regiones) {
     const unis = new Set();
     let carreras = 0;
     let centros = 0;
 
-    if (!Array.isArray(regiones)) {
-        console.warn("resumenArbol: regiones no es un array", regiones);
-        return { unis: 0, carreras: 0, centros: 0 };
+    for (const region of aLista(regiones)) {
+        for (const zona of aLista(region?.contenido)) {
+            const contenidoZona = zona?.contenido;
+
+            for (const uni of aLista(contenidoZona?.unis)) {
+                if (uni?.titulo) unis.add(normalizar(uni.titulo));
+                if (Array.isArray(uni?.contenido)) carreras += uni.contenido.length;
+            }
+
+            for (const loc of aLista(contenidoZona?.localidades)) {
+                if (Array.isArray(loc?.contenido)) centros += loc.contenido.length;
+            }
+        }
     }
-
-    regiones.forEach((region, rIdx) => {
-        const zonas = Array.isArray(region?.contenido) ? region.contenido : [];
-        zonas.forEach((zona, zIdx) => {
-            const listaUnis = zona?.contenido?.unis;
-            const listaLocs = zona?.contenido?.localidades;
-
-            if (!Array.isArray(listaUnis)) {
-                console.warn(`Falta unis en región ${rIdx}, zona ${zIdx}`, zona);
-            } else {
-                listaUnis.forEach((uni) => {
-                    if (uni?.titulo) unis.add(normalizar(uni.titulo));
-                    if (Array.isArray(uni?.contenido)) carreras += uni.contenido.length;
-                });
-            }
-
-            if (Array.isArray(listaLocs)) {
-                listaLocs.forEach((loc) => {
-                    if (Array.isArray(loc?.contenido)) centros += loc.contenido.length;
-                });
-            }
-        });
-    });
 
     return { unis: unis.size, carreras, centros };
 }
@@ -1011,27 +976,27 @@ const HEROES = {
         badges: ["Comunidad IT", "Eventos"],
         titulo: [["Eventos para ", ""], ["conectar ", "azul"], ["y ", ""], ["crecer", "amarillo"]],
         descripcion: "Encontrá eventos del mundo IT para aprender, conocer gente y seguir creciendo en tecnología.",
-        stats: (d) => [{ valor: contar(d.eventos) + "", etiqueta: "Eventos" }]
+        stats: (d) => [{ valor: String(contar(d.eventos)), etiqueta: "Eventos" }]
     },
     recursos_opensource: {
         badges: ["Open source", "Recursos"],
         titulo: [["Recursos ", ""], ["open source ", "azul"], ["para ", ""], ["aprender", "amarillo"]],
         descripcion: "Herramientas, repositorios y sitios abiertos para estudiar y practicar por tu cuenta.",
         stats: (d) => [
-            { valor: contar(d.recursos_opensource) + "", etiqueta: "Recursos" },
+            { valor: String(contar(d.recursos_opensource)), etiqueta: "Recursos" },
             { valor: "100%", etiqueta: "Open source" }
         ]
     },
     universidades_gratuitas: {
-        badges: ["Federal", "100% Gratuito"],
+        badges: ["Federal", "Públicas y no aranceladas"],
         titulo: [["Universidades Públicas: ", ""], ["De Ushuaia ", "azul"], ["a ", ""], ["La Quiaca", "amarillo"]],
         descripcion: "Explorá carreras de grado, licenciaturas, ingenierías y tecnicaturas públicas y no aranceladas en cada rincón de nuestro país, además de centros de formación profesional y laboral.",
         stats: () => {
             const { unis, carreras, centros } = resumenArbol(obtenerArbol());
             return [
-                { valor: unis + "+", etiqueta: "Universidades" },
-                { valor: carreras + "+", etiqueta: "Carreras" },
-                { valor: centros + "+", etiqueta: "Centros de formación" }
+                { valor: `${unis}+`, etiqueta: "Universidades" },
+                { valor: `${carreras}+`, etiqueta: "Carreras" },
+                { valor: `${centros}+`, etiqueta: "Centros de formación" }
             ];
         }
     },
@@ -1039,7 +1004,7 @@ const HEROES = {
         badges: ["Películas y series"],
         titulo: [["Películas y ", ""], ["series ", "azul"], ["para ", ""], ["ver", "amarillo"]],
         descripcion: "Una selección de películas y series que acercan la ciencia, la tecnología, la ingeniería, y el arte a través del lenguaje audiovisual.",
-        stats: (d) => [{ valor: contar(d.peliculas_series) + "", etiqueta: "Títulos" }]
+        stats: (d) => [{ valor: String(contar(d.peliculas_series)), etiqueta: "Títulos" }]
     },
     cursos_gratuitos: {
         badges: ["100% Gratuito", "Cursos"],
@@ -1049,9 +1014,9 @@ const HEROES = {
             const auto = contar(d.cursos_autoasistidos);
             const sinc = contar(d.cursos_presenciales_o_virtuales_sincronicos);
             return [
-                { valor: (auto + sinc) + "+", etiqueta: "Cursos" },
-                { valor: auto + "", etiqueta: "Autoasistidos" },
-                { valor: sinc + "", etiqueta: "Presenciales o sincrónicos" }
+                { valor: `${auto + sinc}+`, etiqueta: "Cursos" },
+                { valor: String(auto), etiqueta: "Autoasistidos" },
+                { valor: String(sinc), etiqueta: "Presenciales o sincrónicos" }
             ];
         }
     }
@@ -1181,7 +1146,7 @@ function crearTarjetaUniversidad(universidad, carreras) {
                 institucion: universidad,
                 nombre: carrera.nombre,
                 enlace: tieneEnlaceSeguro ? carrera.enlace : "",
-                direccion: carrera.direccion
+                direccion: carrera.direccion || ""
             })
         );
 
@@ -1204,7 +1169,6 @@ function construirGrupoUniversidades(unis) {
     return grupo;
 }
 
-// =====================================================================
 // 7) CENTROS DE FORMACIÓN PROFESIONAL (CFP) Y LABORAL (CFL)
 // =====================================================================
 
@@ -1227,8 +1191,8 @@ function extraerDistrito(centro) {
     const directo = limpio(centro.distrito) || limpio(centro.localidad);
     if (directo) return unificarDistrito(directo);
 
-    const localidad = desc.match(/Localidad:\s*(.+?)\.(?:\s|$)/i);
-    return localidad ? unificarDistrito(localidad[1].trim()) : "Sin distrito";
+    const localidad = extraerLocalidadPuntual(centro);
+    return localidad ? unificarDistrito(localidad) : "Sin distrito";
 }
 
 function extraerLocalidadPuntual(centro) {
@@ -1268,8 +1232,7 @@ function crearDetalle(texto, esCorreo = false) {
 
 function crearItemCentro(centro) {
     const li = document.createElement("li");
-    const nombreCentro = limpio(centro.nombre_completo) || limpio(centro.nombre);
-    li.append(nombreCentro);
+    li.append(limpio(centro.nombre_completo) || limpio(centro.nombre));
 
     const distrito = extraerDistrito(centro);
     const localidad = extraerLocalidadPuntual(centro);
@@ -1296,7 +1259,7 @@ function construirGrupoCentros(localidades) {
             tarjeta.append(crearTitulo("tarjeta-titulo", titulo));
 
             const ul = document.createElement("ul");
-            centros.forEach((c) => ul.append(crearItemCentro(c)));
+            ul.append(...centros.map(crearItemCentro));
             tarjeta.append(ul);
 
             grupo.append(tarjeta);
@@ -1351,8 +1314,6 @@ function construirArbol(universidades, cfp, cfl) {
     return regiones;
 }
 
-let arbolCache = null;
-
 function obtenerArbol() {
     if (!arbolCache) {
         const lista = (clave) => (Array.isArray(datos[clave]) ? datos[clave] : []);
@@ -1381,9 +1342,8 @@ function construirPaginaUniversidades(regiones) {
             [...zonas.entries()]
                 .filter(([claveZona]) => !filtros.zona || claveZona === filtros.zona)
                 .forEach(([, { titulo: zona, contenido: { unis, localidades } }]) => {
-                    const tieneLocalidadEnZona = filtros.localidad && localidades.has(filtros.localidad);
                     let unisFiltradas = unis;
-                    if (tieneLocalidadEnZona) {
+                    if (filtros.localidad) {
                         unisFiltradas = new Map();
                     } else if (hayFiltroDeCarrera) {
                         unisFiltradas = filtrarMapa(unis, (carreras, uni) =>
@@ -1424,16 +1384,13 @@ function construirPaginaUniversidades(regiones) {
 
                     if (hayCentros) {
                         bloque.push(
-                            crearTitulo("subtitulo-tipo", "Centros de Formación Profesional y Laboral")
+                            crearTitulo("subtitulo-tipo", "Centros de Formación Profesional y Laboral"),
+                            crearTitulo(
+                                "descripcion-seccion-centros",
+                                "Son instituciones públicas y no aranceladas dedicadas a la capacitación en oficios y habilidades técnicas para el mundo laboral. Ofrecen cursos cortos con certificación oficial orientados a una salida laboral rápida o a la actualización profesional; al no contar todas con un sitio web, se muestran sus datos de sede para consultar directamente o buscar más información en sus redes sociales."
+                            ),
+                            construirGrupoCentros(centrosFiltrados)
                         );
-
-                        const descripcionCentros = document.createElement("p");
-                        descripcionCentros.className = "descripcion-seccion-centros";
-                        descripcionCentros.textContent =
-                            "Son instituciones públicas y gratuitas dedicadas a la capacitación en oficios y habilidades técnicas para el mundo laboral. Ofrecen cursos cortos con certificación oficial orientados a una salida laboral rápida o a la actualización profesional; al no contar todas con un sitio web, se muestran sus datos de sede para consultar directamente o buscar más información en sus redes sociales.";
-                        bloque.push(descripcionCentros);
-
-                        bloque.push(construirGrupoCentros(centrosFiltrados));
                         totalCentros += [...centrosFiltrados.values()].reduce(
                             (suma, loc) => suma + loc.contenido.length, 0
                         );
@@ -1572,7 +1529,13 @@ function mostrarAgrupada(clave) {
         if (filtros.recurso && claveCat !== filtros.recurso) return;
 
         const visibles = contenido.filter((item) =>
-            coincideBusqueda(item.nombre, item.plataforma, item.aclaracion, item.categoria)
+            coincideBusqueda(
+                item.nombre,
+                item.plataforma,
+                item.aclaracion,
+                item.categoria,
+                item.subcategoria
+            )
         );
         if (visibles.length === 0) return;
 
@@ -1584,8 +1547,9 @@ function mostrarAgrupada(clave) {
         totalMostrados += visibles.length;
     });
 
-    if (barraFiltroRecursos) {
-        barraFiltroRecursos.querySelector("#filtroRecursosResumen").textContent = totalMostrados
+    const resumenRecursos = barraFiltroRecursos?.querySelector("#filtroRecursosResumen");
+    if (resumenRecursos) {
+        resumenRecursos.textContent = totalMostrados
             ? `Mostrando ${totalMostrados} ${totalMostrados === 1 ? "recurso" : "recursos"}`
             : "";
     }
@@ -1655,21 +1619,19 @@ function mostrarCategoria(clave) {
 }
 
 function activarBoton(clave) {
-    if (!menuComenzaRecorrido) return;
-    menuComenzaRecorrido.querySelectorAll("button").forEach((boton) => {
+    menuComenzaRecorrido?.querySelectorAll("button").forEach((boton) => {
         boton.setAttribute("aria-pressed", String(boton.dataset.categoria === clave));
     });
 }
 
-if (menuComenzaRecorrido) {
-    menuComenzaRecorrido.addEventListener("click", (evento) => {
-        const boton = evento.target.closest("button[data-categoria]");
-        if (!boton) return;
+menuComenzaRecorrido?.addEventListener("click", (evento) => {
+    const boton = evento.target.closest("button[data-categoria]");
+    if (!boton) return;
 
-        activarBoton(boton.dataset.categoria);
-        mostrarCategoria(boton.dataset.categoria);
-    });
-}
+    cancelarBusquedaPendiente?.();
+    activarBoton(boton.dataset.categoria);
+    mostrarCategoria(boton.dataset.categoria);
+});
 
 if (menuComenzaRecorrido && contenedorRecursos) {
     barraBuscador = crearBarraBuscador();
@@ -1713,6 +1675,7 @@ async function iniciar() {
         if (!response.ok) throw new Error(`Error ${response.status}`);
         const data = await response.json();
         datos = data && typeof data === "object" && !Array.isArray(data) ? data : {};
+        arbolCache = null;
     } catch (error) {
         console.error("Error al cargar el JSON:", error);
         mostrarMensaje("No se pudieron cargar los recursos.");
