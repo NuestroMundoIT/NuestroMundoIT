@@ -57,18 +57,18 @@
     />
 
     <!-- CSS -->
-    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="/css/style.css" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.min.css"
     />
 
     <!-- Favicon -->
-    <link rel="icon" href="../images/logo.png" type="image/png" />
+    <link rel="icon" href="/images/logo.png" type="image/png" />
   </head>
   <body>
     <header>
-      <nav class="nav-header">
+      <nav class="nav-header" aria-label="Navegación principal">
         <div class="logo">
           <div>
             <div>
@@ -82,7 +82,7 @@
         </div>
         <ul class="menu">
           <li>
-            <a href="../index.html"><p>Volver al Inicio</p></a>
+            <a href="/">Volver al Inicio</a>
           </li>
         </ul>
       </nav>
@@ -96,8 +96,14 @@
           </p>
         </div>
         <article>
-          <ul class="menu recorrido-menu" id="categorias-comenza-recorrido">
-            <li><a href="?cat=eventos" data-categoria="eventos">Eventos</a></li>
+          <ul
+            class="menu recorrido-menu"
+            id="categorias-comenza-recorrido"
+            aria-label="Categorías del recorrido"
+          >
+            <li>
+              <a href="?cat=eventos" data-categoria="eventos">Eventos</a>
+            </li>
             <li>
               <a
                 href="?cat=recursos_opensource"
@@ -113,19 +119,29 @@
               >
             </li>
             <li>
-              <a href="?cat=peliculas_series" data-categoria="peliculas_series"
+              <a
+                href="?cat=peliculas_series"
+                data-categoria="peliculas_series"
                 >Películas y series</a
               >
             </li>
             <li>
-              <a href="?cat=cursos_gratuitos" data-categoria="cursos_gratuitos"
+              <a
+                href="?cat=cursos_gratuitos"
+                data-categoria="cursos_gratuitos"
                 >Cursos gratuitos</a
               >
             </li>
           </ul>
         </article>
       </section>
-      <section id="contenedorRecursos" class="contenedor-recursos"></section>
+      <section id="contenedorRecursos" class="contenedor-recursos">
+        <noscript>
+          <p class="mensaje-vacio">
+            Necesitás activar JavaScript para ver el listado de recursos.
+          </p>
+        </noscript>
+      </section>
       <section class="contenedor-sugerencias">
         <div class="contenedor-sugerencias-texto">
           <p>¿Conoces algún recurso o institución que debería estar acá?</p>
@@ -195,11 +211,7 @@
     </footer>
     <!--Libreria-->
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.all.min.js"></script>
-    <link
-      href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.min.css"
-      rel="stylesheet"
-    />
     <!--Javascript-->
-    <script src="../js/main.js"></script>
+    <script src="/js/main.js"></script>
   </body>
 </html>
