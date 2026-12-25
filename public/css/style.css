@@ -503,7 +503,8 @@ footer {
 
 .modo-universidades .tarjeta-universidad li,
 .modo-universidades .tarjeta-universidad li a,
-.carrera-aclaracion {
+.carrera-aclaracion,
+.carrera-direccion {
   overflow-wrap: anywhere;
 }
 
@@ -560,7 +561,7 @@ footer {
 .modo-universidades .tarjeta-universidad ul {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
   width: 100%;
   list-style: none;
 }
@@ -569,11 +570,16 @@ footer {
   font-size: 0.85rem;
 }
 
+.modo-universidades .tarjeta-universidad li + li {
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
 .modo-universidades .tarjeta-universidad li a {
   display: inline-block;
   width: auto;
   height: auto;
-  padding: 6px 0;
+  padding: 2px 0 4px;
   color: var(--color-text);
   font-size: 0.9rem;
   text-align: left;
@@ -584,11 +590,21 @@ footer {
   text-decoration: underline;
 }
 
-.carrera-aclaracion {
+.carrera-aclaracion,
+.carrera-direccion {
   display: block;
-  margin-top: 2px;
   font-size: 0.75rem;
+  line-height: 1.35;
+}
+
+.carrera-aclaracion {
+  margin-top: 2px;
   opacity: 0.7;
+}
+
+.carrera-direccion {
+  margin-top: 3px;
+  color: var(--color-muted);
 }
 
 /* Tarjetas simples */

@@ -8,16 +8,9 @@ const menuComenzaRecorrido = document.getElementById("categorias-comenza-recorri
 const descargo = document.getElementById("descargo-responsabilidad");
 const discordAnuncio = document.getElementById("discordAnuncio");
 
-// Categoría que se muestra apenas carga la página
 const CATEGORIA_INICIAL = "cursos_gratuitos";
-// Categorías cuyos ítems se agrupan por el campo "categoria" del JSON.
 const CATEGORIAS_AGRUPADAS = ["recursos_opensource", "peliculas_series"];
-// Clave del JSON que se muestra con el botón "Universidades y Centros de
-// Formación Profesional". Tiene que coincidir con el data-categoria del botón.
 const CLAVE_UNIVERSIDADES = "universidades_gratuitas";
-// Categorías que juntan más de una lista del JSON en un mismo botón.
-// La clave es el data-categoria del botón; cada grupo tiene la clave del
-// JSON y el subtítulo que se muestra arriba de sus tarjetas.
 const CATEGORIAS_COMPUESTAS = {
     cursos_gratuitos: [
         { clave: "cursos_autoasistidos", titulo: "Virtuales y autoasistidos" },
@@ -29,11 +22,10 @@ const CLAVE_ESTADO = "nmit_estado";
 const LARGO_MAX_BUSQUEDA = 100;
 
 // =====================================================================
-// 2) AVISOS (ventanitas de SweetAlert)
+// 2) AVISOS
 // =====================================================================
 
 function mostrarAviso(titulo, html) {
-    // Si el CDN de SweetAlert no cargó, no rompemos el resto de la página
     if (typeof Swal === "undefined") return;
     Swal.fire({
         title: titulo,
@@ -65,10 +57,8 @@ if (descargo) {
 // 3) DATOS Y FUNCIONES BÁSICAS
 // =====================================================================
 
-// Acá guardo el JSON completo una vez que se descarga.
 let datos = {};
 
-// Dice si un enlace es seguro de abrir. Solo acepta http y https.
 function esEnlaceSeguro(enlace) {
     try {
         const url = new URL(enlace);
@@ -78,12 +68,10 @@ function esEnlaceSeguro(enlace) {
     }
 }
 
-// Convierte cualquier valor en un texto sin espacios de más ("" si no hay).
 function limpio(valor) {
     return String(valor ?? "").trim();
 }
 
-// Texto "limpio" para poder comparar: minúsculas, sin tildes ni espacios de más.
 function normalizar(texto) {
     return String(texto ?? "")
         .normalize("NFD")
@@ -93,7 +81,12 @@ function normalizar(texto) {
         .toLowerCase();
 }
 
-// Reemplaza todo el contenido de la página por un mensaje de texto.
+function limpiarDireccion(valor) {
+    const texto = limpio(valor);
+    if (!texto || texto === "PENDIENTE_VERIFICACION") return "";
+    return texto;
+}
+
 function mostrarMensaje(texto) {
     if (!contenedorRecursos) return;
     const p = document.createElement("p");
@@ -102,14 +95,12 @@ function mostrarMensaje(texto) {
     contenedorRecursos.replaceChildren(p);
 }
 
-// Mensaje cuando una lista queda vacía (distingue si hay una búsqueda activa).
 function mensajeVacio() {
     return filtros.busqueda
         ? "No hay resultados para tu búsqueda."
         : "Todavía no hay recursos en esta categoría.";
 }
 
-// Crea un link que abre en una pestaña nueva.
 function crearEnlace(url, texto) {
     const enlace = document.createElement("a");
     enlace.href = url;
@@ -119,7 +110,6 @@ function crearEnlace(url, texto) {
     return enlace;
 }
 
-// Crea un título de texto con la clase de CSS que le pase.
 function crearTitulo(clase, texto) {
     const p = document.createElement("p");
     p.className = clase;
@@ -127,14 +117,12 @@ function crearTitulo(clase, texto) {
     return p;
 }
 
-// Crea el contenedor donde van a vivir las tarjetas de un grupo.
 function crearGrupoTarjetas() {
     const grupo = document.createElement("div");
     grupo.className = "grupo-tarjetas";
     return grupo;
 }
 
-// Sitios de fichas conocidos (se compara el dominio exacto, no un "contiene").
 const SITIOS_FICHA = [
     ["imdb.com", "IMDb"],
     ["themoviedb.org", "TMDB"],
@@ -154,7 +142,6 @@ function nombreDeSitio(enlace) {
     }
 }
 
-// Fila de arriba de las películas/series: ícono, tipo y año.
 function crearMetaAudiovisual(element, tipo) {
     const meta = document.createElement("div");
     meta.className = "tarjeta-meta";
@@ -183,7 +170,6 @@ function crearMetaAudiovisual(element, tipo) {
     return meta;
 }
 
-// Tarjeta simple, la que usan los cursos, los recursos y las películas.
 function crearTarjeta(element) {
     const tarjeta = document.createElement("div");
     const enlace = crearEnlace(element.enlace, "");
@@ -231,7 +217,6 @@ function crearTarjeta(element) {
 // 4) HERRAMIENTAS PARA LISTAS, GRUPOS Y BÚSQUEDA
 // =====================================================================
 
-// Saca de una lista los ítems repetidos (mismo nombre y enlace).
 function quitarRepetidos(lista) {
     const vistos = new Set();
     return lista.filter((item) => {
@@ -242,19 +227,15 @@ function quitarRepetidos(lista) {
     });
 }
 
-// Ítems de una lista del JSON que tienen enlace seguro, sin repetidos.
 function itemsValidos(lista) {
     if (!Array.isArray(lista)) return [];
     return quitarRepetidos(lista.filter((item) => item && esEnlaceSeguro(item.enlace)));
 }
 
-// Cuenta los ítems válidos de una lista del JSON.
 function contar(lista) {
     return itemsValidos(lista).length;
 }
 
-// Busca un grupo dentro de un Map y, si todavía no existe, lo crea.
-// Devuelve el contenido del grupo.
 function obtenerGrupo(mapa, texto, crearContenido) {
     const titulo = String(texto ?? "").replace(/\s+/g, " ").trim();
     const clave = normalizar(titulo);
@@ -264,7 +245,6 @@ function obtenerGrupo(mapa, texto, crearContenido) {
     return mapa.get(clave).contenido;
 }
 
-// Filtra los ítems de cada grupo de un Map y descarta los grupos que quedan vacíos.
 function filtrarMapa(mapa, filtrarItems) {
     const resultado = new Map();
     mapa.forEach((grupo, clave) => {
@@ -274,7 +254,6 @@ function filtrarMapa(mapa, filtrarItems) {
     return resultado;
 }
 
-// Ejecuta la función recién cuando pasaron "ms" sin nuevas llamadas.
 function conRetraso(funcion, ms) {
     let temporizador;
     return (...args) => {
@@ -283,10 +262,6 @@ function conRetraso(funcion, ms) {
     };
 }
 
-// Diccionario de siglas y sinónimos ocultos para el buscador.
-// Es un Map (y no un objeto) para que buscar "constructor" o "toString"
-// no encuentre propiedades heredadas y rompa la búsqueda.
-// Las claves y los valores van en minúsculas y sin tildes.
 const ALIAS_BUSQUEDA = new Map(Object.entries({
     uba: ["universidad de buenos aires"],
     utn: ["universidad tecnologica nacional"],
@@ -313,7 +288,6 @@ const ALIAS_BUSQUEDA = new Map(Object.entries({
     ia: ["inteligencia artificial"]
 }));
 
-// La consulta se prepara una sola vez por búsqueda (no por cada ítem).
 let consultaCache = { texto: null, q: "", compacta: "", sinonimos: [] };
 
 function obtenerConsulta() {
@@ -329,7 +303,6 @@ function obtenerConsulta() {
     return consultaCache;
 }
 
-// Dice si alguno de los textos coincide con lo que se buscó.
 function coincideBusqueda(...textos) {
     const consulta = obtenerConsulta();
     if (!consulta.q) return true;
@@ -337,12 +310,10 @@ function coincideBusqueda(...textos) {
     const contenido = normalizar(textos.filter(Boolean).join(" "));
     if (contenido.includes(consulta.q)) return true;
 
-    // También busca sin espacios, puntos ni guiones ("numero9" -> "numero 9")
     if (consulta.compacta && contenido.replace(/[^a-z0-9]/g, "").includes(consulta.compacta)) {
         return true;
     }
 
-    // Si lo buscado es una sigla conocida, busca también por su nombre completo
     return consulta.sinonimos.some((s) => contenido.includes(s));
 }
 
@@ -350,8 +321,6 @@ function coincideBusqueda(...textos) {
 // 5) REGIONES Y ZONAS
 // =====================================================================
 
-// "clave" es lo que se busca dentro del campo "categoria" del JSON.
-// El orden de esta lista es el orden en la página.
 const REGIONES = [
     { clave: "pampeana", titulo: "Región Pampeana" },
     { clave: "cuyo", titulo: "Región de Cuyo" },
@@ -362,19 +331,13 @@ const REGIONES = [
 ];
 
 const TITULO_VIRTUALES = "Carreras 100% virtuales y gratuitas";
-
-// Región donde caen los centros que NO tienen campo "categoria" en el JSON.
-// Hoy todos los centros son de Buenos Aires, así que van a la Pampeana.
 const REGION_DE_LOS_CENTROS = REGIONES[0].titulo;
-
-// Zona donde caen los centros sin zona válida en el campo "provincia".
 const ZONA_SIN_ASIGNAR = "Sin zona asignada";
 
 function esRegionVirtual(texto) {
     return normalizar(texto).includes("virtuales");
 }
 
-// Convierte la categoría de una universidad (o centro) en el título de región.
 function obtenerRegion(categoria) {
     const norm = normalizar(categoria);
     if (esRegionVirtual(norm)) return TITULO_VIRTUALES;
@@ -383,25 +346,21 @@ function obtenerRegion(categoria) {
     return limpio(categoria).replace(/^Universidades en\s+/i, "").trim() || "Otras";
 }
 
-// Posición de una región en el orden de la página.
 function ordenRegion(titulo) {
     if (esRegionVirtual(titulo)) return -1;
     const i = REGIONES.findIndex((r) => r.titulo === titulo);
     return i === -1 ? REGIONES.length : i;
 }
 
-// Acorta el título de una región para que entre bien en un chip.
 function textoChipRegion(titulo) {
     if (esRegionVirtual(titulo)) return "100% virtuales";
     return titulo.replace(/^Región\s+(del?\s+)?/i, "");
 }
 
 // =====================================================================
-// 5.a) ESTADO DE LOS FILTROS (se guarda en la URL y en sessionStorage)
+// 5.a) ESTADO DE LOS FILTROS
 // =====================================================================
 
-// "" = todos. Región, zona, localidad y recurso guardan la clave
-// normalizada (la misma que usan los Map del árbol).
 const filtros = {
     region: "",
     zona: "",
@@ -411,7 +370,6 @@ const filtros = {
     busqueda: ""
 };
 
-// Nombre que lleva cada filtro en la URL (?reg=...&zona=...).
 const PARAMS_URL = {
     region: "reg",
     zona: "zona",
@@ -423,14 +381,10 @@ const PARAMS_URL = {
 
 let categoriaActual = CATEGORIA_INICIAL;
 
-// Elementos de la barra de filtros (se arman más abajo).
 let barraBuscador = null;
 let barraFiltro = null;
 let barraFiltroRecursos = null;
 
-// Se guarda en sessionStorage: sobrevive a la recarga, pero una visita
-// nueva (otra pestaña) arranca de cero. Para que recuerde también entre
-// visitas, cambiá "sessionStorage" por "localStorage" en las dos funciones.
 function guardarEstado() {
     try {
         sessionStorage.setItem(CLAVE_ESTADO, JSON.stringify({
@@ -439,10 +393,9 @@ function guardarEstado() {
             scroll: window.scrollY
         }));
     } catch {
-        // si el navegador bloquea el storage, simplemente no se guarda
+        // storage no disponible
     }
 
-    // Actualiza la barra de direcciones sin llenar el historial
     const params = new URLSearchParams();
     if (categoriaActual) params.set("cat", categoriaActual);
     Object.entries(PARAMS_URL).forEach(([campo, nombre]) => {
@@ -457,7 +410,7 @@ function guardarEstado() {
             location.pathname + (consulta ? "?" + consulta : "") + location.hash
         );
     } catch {
-        // algunos navegadores limitan cuántas veces se puede cambiar la URL
+        // historial limitado por el navegador
     }
 }
 
@@ -470,7 +423,6 @@ function leerEstado() {
     }
 }
 
-// Dice si existe un botón del menú para esa categoría.
 function existeBoton(clave) {
     return Boolean(
         menuComenzaRecorrido &&
@@ -479,8 +431,6 @@ function existeBoton(clave) {
     );
 }
 
-// Opciones del filtro de grado. El JSON no trae este dato, así que se
-// deduce del nombre de la carrera (ver obtenerGrado).
 const GRADOS = ["Ingeniería", "Licenciatura", "Tecnicatura", "Otras"];
 
 function obtenerGrado(nombre) {
@@ -495,7 +445,6 @@ function obtenerGrado(nombre) {
 // 5.b) BARRAS DE FILTROS, BUSCADOR Y FLECHA PARA SUBIR
 // =====================================================================
 
-// Una fila del filtro: etiqueta a la izquierda y los chips al lado.
 function crearFila(etiqueta, id) {
     const fila = document.createElement("div");
     fila.className = "filtro-fila";
@@ -512,7 +461,6 @@ function crearFila(etiqueta, id) {
     return fila;
 }
 
-// Una fila del filtro que usa un select en lugar de chips.
 function crearFilaSelect(etiqueta, id) {
     const fila = crearFila(etiqueta, id);
 
@@ -524,8 +472,6 @@ function crearFilaSelect(etiqueta, id) {
     return fila;
 }
 
-// Dibuja los chips de una fila. Si el chip que tenía el foco se vuelve a
-// dibujar, le devuelve el foco (así se puede navegar con teclado).
 function pintarChips(fila, opciones, valorActual, alElegir) {
     const contenedor = fila.querySelector(".filtro-chips");
     const activo = document.activeElement;
@@ -561,8 +507,6 @@ function crearBotonLimpiar(alLimpiar) {
     return btn;
 }
 
-// Arma una barra de filtros con sus filas, su botón de limpiar y su resumen.
-// Arranca oculta: cada categoría decide cuándo mostrarla.
 function crearBarra(filas, idBotonLimpiar, alLimpiar, idResumen) {
     const barra = document.createElement("div");
     barra.className = "filtro-regiones";
@@ -616,8 +560,6 @@ function crearBarraBuscador() {
     input.autocomplete = "off";
     input.setAttribute("aria-label", "Buscar recursos");
 
-    // Se espera un momento después de la última tecla para no redibujar
-    // toda la página con cada letra. Se lee el valor al momento de ejecutar.
     const aplicar = conRetraso(() => {
         filtros.busqueda = input.value.trim();
         mostrarCategoria(categoriaActual);
@@ -636,15 +578,11 @@ function crearBarraBuscador() {
     return wrap;
 }
 
-// Mantiene el texto del buscador igual al filtro (por ejemplo, al cargar desde la URL).
-// Se compara sin espacios de los costados para no borrar el espacio que el
-// usuario está escribiendo entre dos palabras.
 function sincronizarBuscador() {
     const input = barraBuscador && barraBuscador.querySelector("#buscadorGlobal");
     if (input && input.value.trim() !== filtros.busqueda) input.value = filtros.busqueda;
 }
 
-// Muestra u oculta cada botón "Limpiar filtros" según haya algo para limpiar.
 function actualizarBotonesLimpiar() {
     const estados = [
         [barraBuscador, "#btnLimpiarBusqueda", Boolean(filtros.busqueda)],
@@ -658,7 +596,6 @@ function actualizarBotonesLimpiar() {
     });
 }
 
-// Cambia uno o varios filtros de universidades y vuelve a dibujar.
 function cambiarFiltrosUniversidades(cambios) {
     Object.assign(filtros, cambios);
     mostrarCategoria(CLAVE_UNIVERSIDADES);
@@ -673,14 +610,12 @@ function limpiarFiltroRecurso() {
     mostrarCategoria(categoriaActual);
 }
 
-// Llena los chips con lo que realmente hay en los datos.
 function llenarFiltro(regiones) {
     const filaRegion = barraFiltro.querySelector("#filaRegion");
     const filaZona = barraFiltro.querySelector("#filaZona");
     const filaLocalidad = barraFiltro.querySelector("#filaLocalidad");
     const filaGrado = barraFiltro.querySelector("#filaGrado");
 
-    // Región
     const opcionesRegion = [{ valor: "", texto: "Todo el país" }].concat(
         [...regiones.entries()]
             .sort((a, b) => ordenRegion(a[1].titulo) - ordenRegion(b[1].titulo))
@@ -690,12 +625,11 @@ function llenarFiltro(regiones) {
         cambiarFiltrosUniversidades({ region: valor, zona: "", localidad: "" })
     );
 
-    // Provincia / zona: solo aparece si hay una región elegida con zonas
     const region = regiones.get(filtros.region);
     const opcionesZona = [{ valor: "", texto: "Todas" }];
     if (region) {
         [...region.contenido.entries()]
-            .filter(([, { titulo }]) => titulo) // salta las zonas sin nombre
+            .filter(([, { titulo }]) => titulo)
             .sort((a, b) => a[1].titulo.localeCompare(b[1].titulo, "es"))
             .forEach(([clave, { titulo }]) => opcionesZona.push({ valor: clave, texto: titulo }));
     }
@@ -704,7 +638,6 @@ function llenarFiltro(regiones) {
         cambiarFiltrosUniversidades({ zona: valor, localidad: "" })
     );
 
-    // Localidad / distrito: solo las que existen en la región y zona elegidas
     const localidades = localidadesDisponibles(regiones);
     const select = filaLocalidad.querySelector("select");
     select.replaceChildren(
@@ -714,15 +647,12 @@ function llenarFiltro(regiones) {
             .map(([clave, titulo]) => new Option(titulo, clave))
     );
     select.value = filtros.localidad;
-    // Las universidades no tienen localidad y los centros no tienen grado,
-    // así que elegir una cosa limpia la otra.
     select.onchange = () =>
         cambiarFiltrosUniversidades(
             select.value ? { localidad: select.value, grado: "" } : { localidad: "" }
         );
     filaLocalidad.hidden = localidades.size === 0;
 
-    // Grado
     const opcionesGrado = [{ valor: "", texto: "Todos" }].concat(
         GRADOS.map((g) => ({ valor: g, texto: g }))
     );
@@ -731,7 +661,6 @@ function llenarFiltro(regiones) {
     );
 }
 
-// Map de clave -> nombre de las localidades según región y zona elegidas.
 function localidadesDisponibles(regiones) {
     const resultado = new Map();
 
@@ -750,7 +679,6 @@ function localidadesDisponibles(regiones) {
     return resultado;
 }
 
-// Texto chico que dice cuántos resultados se están mostrando.
 function actualizarResumen(totalUnis, totalCentros) {
     if (!barraFiltro) return;
     const resumen = barraFiltro.querySelector("#filtroResumen");
@@ -760,8 +688,6 @@ function actualizarResumen(totalUnis, totalCentros) {
     resumen.textContent = partes.length ? "Mostrando " + partes.join(" y ") : "";
 }
 
-// Botón de flecha: con un clic sube directo al menú; si se mantiene
-// presionado, sube despacio.
 function crearBotonSubir() {
     const boton = document.createElement("button");
     boton.type = "button";
@@ -770,7 +696,6 @@ function crearBotonSubir() {
     boton.title = "Clic: ir al menú · Mantener: subir despacio";
     boton.textContent = "↑";
 
-    // Aviso único (no vuelve a salir una vez visto)
     let aviso = document.createElement("span");
     aviso.className = "tooltip-subir";
     aviso.setAttribute("aria-hidden", "true");
@@ -784,7 +709,7 @@ function crearBotonSubir() {
     };
 
     const reducirMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const VELOCIDAD = 14; // píxeles por frame (subí o bajá para ajustar la velocidad)
+    const VELOCIDAD = 14;
     let rafId = null;
     let temporizador = null;
     let manteniendo = false;
@@ -810,7 +735,6 @@ function crearBotonSubir() {
         if (evento.button !== 0) return;
         manteniendo = false;
         detenerSubida();
-        // Si lo sostenés más de 200 ms, arranca la subida continua
         temporizador = setTimeout(() => {
             manteniendo = true;
             subirPaso();
@@ -822,8 +746,6 @@ function crearBotonSubir() {
     });
 
     boton.addEventListener("click", (evento) => {
-        // Si venía manteniendo presionado, no salta de golpe al menú.
-        // (evento.detail === 0 es un clic con teclado: ese siempre cuenta)
         if (manteniendo && evento.detail !== 0) {
             manteniendo = false;
             return;
@@ -839,14 +761,13 @@ function crearBotonSubir() {
         else window.scrollTo({ top: 0, behavior: comportamiento });
     });
 
-    // Muestra la flecha solo después de bajar un poco
     const actualizarVisibilidad = () => {
         const abajo = window.scrollY > 350;
         boton.classList.toggle("visible", abajo);
 
         if (abajo && aviso && !aviso.classList.contains("visible")) {
             aviso.classList.add("visible");
-            setTimeout(ocultarAviso, 5000); // se oculta solo a los 5 segundos
+            setTimeout(ocultarAviso, 5000);
         }
     };
 
@@ -857,10 +778,9 @@ function crearBotonSubir() {
 }
 
 // =====================================================================
-// 5.c) HERO O BANNER DE CADA CATEGORÍA (los números salen del JSON)
+// 5.c) HERO O BANNER DE CADA CATEGORÍA
 // =====================================================================
 
-// Cuenta universidades, carreras y centros tal como se muestran en la página.
 function resumenArbol(regiones) {
     const unis = new Set();
     let carreras = 0;
@@ -881,7 +801,6 @@ function resumenArbol(regiones) {
     return { unis: unis.size, carreras, centros };
 }
 
-// En "titulo", cada parte es [texto, color]: "" = blanco, "azul" o "amarillo".
 const HEROES = {
     eventos: {
         badges: ["Comunidad IT", "Eventos"],
@@ -992,7 +911,6 @@ function pintarHero(clave) {
 // 6) UNIVERSIDADES
 // =====================================================================
 
-// Tarjeta desplegable: arriba el nombre y la cantidad, al click se abre la lista.
 function crearTarjetaDesplegable(titulo, etiqueta, items) {
     if (items.length === 0) {
         const tarjeta = document.createElement("div");
@@ -1023,7 +941,6 @@ function crearTarjetaDesplegable(titulo, etiqueta, items) {
     return tarjeta;
 }
 
-// Arma la tarjeta de una universidad con sus carreras.
 function crearTarjetaUniversidad(universidad, carreras) {
     const items = carreras.map((carrera) => {
         const li = document.createElement("li");
@@ -1041,6 +958,13 @@ function crearTarjetaUniversidad(universidad, carreras) {
             li.append(nota);
         }
 
+        if (carrera.direccion) {
+            const sede = document.createElement("span");
+            sede.className = "carrera-direccion";
+            sede.textContent = "Sede / Dirección: " + carrera.direccion;
+            li.append(sede);
+        }
+
         return li;
     });
 
@@ -1048,7 +972,6 @@ function crearTarjetaUniversidad(universidad, carreras) {
     return crearTarjetaDesplegable(universidad, n === 1 ? "1 carrera" : `${n} carreras`, items);
 }
 
-// Bloque con todas las tarjetas de universidades de una zona, en orden alfabético.
 function construirGrupoUniversidades(unis) {
     const grupo = crearGrupoTarjetas();
 
@@ -1065,8 +988,6 @@ function construirGrupoUniversidades(unis) {
 // 7) CENTROS DE FORMACIÓN PROFESIONAL (CFP) Y LABORAL (CFL)
 // =====================================================================
 
-// Distritos que el JSON escribe de dos formas distintas (CFP y CFL).
-// Clave: nombre normalizado; valor: nombre con el que se muestra.
 const DISTRITOS_UNIFICADOS = new Map([
     ["malvinas", "Malvinas Argentinas"],
     ["san nicolas", "San Nicolás de los Arroyos"],
@@ -1078,7 +999,6 @@ function unificarDistrito(nombre) {
     return DISTRITOS_UNIFICADOS.get(normalizar(nombre)) || nombre;
 }
 
-// Saca el distrito de un centro (descripción de los CFP o campo "localidad" de los CFL).
 function extraerDistrito(centro) {
     const desc = limpio(centro.descripcion);
     const enDescripcion = desc.match(/Distrito:\s*(.+?)\.(?:\s|$)/i);
@@ -1091,14 +1011,11 @@ function extraerDistrito(centro) {
     return localidad ? unificarDistrito(localidad[1].trim()) : "Sin distrito";
 }
 
-// Localidad puntual que figura en la descripción de los CFP ("" si no hay).
 function extraerLocalidadPuntual(centro) {
     const m = limpio(centro.descripcion).match(/Localidad:\s*(.+?)\.(?:\s|$)/i);
     return m ? m[1].trim() : "";
 }
 
-// Zona de un centro, a partir del campo "provincia" del JSON. Si está vacío
-// o solo dice "Buenos Aires", va a "Sin zona asignada" y avisa en la consola.
 function obtenerZonaDeCentro(centro) {
     const zona = limpio(centro.provincia);
     if (!zona || normalizar(zona) === "buenos aires") {
@@ -1108,16 +1025,13 @@ function obtenerZonaDeCentro(centro) {
     return zona;
 }
 
-// Dice si un dato de contacto sirve para mostrarse.
 function tieneDato(valor) {
     const v = normalizar(valor);
     return v !== "" && v !== "-" && v !== "sin datos";
 }
 
-// Solo se arma un link "mailto:" si el texto parece un mail simple y completo.
 const REGEX_CORREO = /^[^\s@,;<>?&]+@[^\s@,;<>?&]+\.[^\s@,;<>?&]+$/;
 
-// Línea chica de texto (domicilio, teléfono, mail). Si es mail, es un link.
 function crearDetalle(texto, esCorreo = false) {
     const span = document.createElement("span");
     span.className = "carrera-aclaracion";
@@ -1133,7 +1047,6 @@ function crearDetalle(texto, esCorreo = false) {
     return span;
 }
 
-// Fila de un centro dentro de la tarjeta de su localidad.
 function crearItemCentro(centro) {
     const li = document.createElement("li");
     li.append(limpio(centro.nombre_completo) || limpio(centro.nombre));
@@ -1151,7 +1064,6 @@ function crearItemCentro(centro) {
     return li;
 }
 
-// Bloque de los centros de una zona: una tarjeta por localidad.
 function construirGrupoCentros(localidades) {
     const grupo = crearGrupoTarjetas();
     grupo.classList.add("grupo-centros");
@@ -1177,8 +1089,6 @@ function construirGrupoCentros(localidades) {
 // 8) ARMADO DE LA PÁGINA DE UNIVERSIDADES Y CENTROS
 // =====================================================================
 
-// Junta universidades y centros en un solo árbol:
-//   región -> zona -> { universidades, centros por localidad }
 function construirArbol(universidades, cfp, cfl) {
     const regiones = new Map();
 
@@ -1190,7 +1100,6 @@ function construirArbol(universidades, cfp, cfl) {
         }));
     };
 
-    // Universidades: cada fila del JSON es una carrera.
     universidades.filter((item) => item && item.universidad).forEach((item) => {
         const region = obtenerRegion(item.categoria);
         const zona = obtenerZona(region, esRegionVirtual(region) ? "" : item.provincia);
@@ -1198,19 +1107,19 @@ function construirArbol(universidades, cfp, cfl) {
 
         const nombre = limpio(item.nombre);
         const aclaracion = limpio(item.aclaracion);
+        const direccion = limpiarDireccion(item.direccion);
         const esDuplicada = carreras.some(
             (c) =>
                 normalizar(c.nombre) === normalizar(nombre) &&
-                normalizar(c.aclaracion) === normalizar(aclaracion)
+                normalizar(c.aclaracion) === normalizar(aclaracion) &&
+                normalizar(c.direccion) === normalizar(direccion)
         );
 
         if (nombre && !esDuplicada) {
-            carreras.push({ nombre, enlace: item.enlace, aclaracion });
+            carreras.push({ nombre, enlace: item.enlace, aclaracion, direccion });
         }
     });
 
-    // Centros: CFP primero y después CFL. Si el centro tiene "categoria" en
-    // el JSON, va a esa región; si no, cae en la Pampeana.
     [...cfp, ...cfl].filter(Boolean).forEach((centro) => {
         const region = centro.categoria
             ? obtenerRegion(centro.categoria)
@@ -1222,7 +1131,6 @@ function construirArbol(universidades, cfp, cfl) {
     return regiones;
 }
 
-// Los datos no cambian mientras la página está abierta: el árbol se arma una sola vez.
 let arbolCache = null;
 
 function obtenerArbol() {
@@ -1237,9 +1145,6 @@ function obtenerArbol() {
     return arbolCache;
 }
 
-// Convierte el árbol en elementos HTML, aplicando los filtros de región,
-// provincia/zona, localidad, grado y búsqueda. Devuelve también cuántos
-// resultados hay.
 function construirPaginaUniversidades(regiones) {
     const elementos = [];
     let totalUnis = 0;
@@ -1256,7 +1161,6 @@ function construirPaginaUniversidades(regiones) {
             [...zonas.entries()]
                 .filter(([claveZona]) => !filtros.zona || claveZona === filtros.zona)
                 .forEach(([, { titulo: zona, contenido: { unis, localidades } }]) => {
-                    // Las universidades no tienen localidad: si se elige una, se ocultan
                     let unisFiltradas = unis;
                     if (filtros.localidad) {
                         unisFiltradas = new Map();
@@ -1264,7 +1168,7 @@ function construirPaginaUniversidades(regiones) {
                         unisFiltradas = filtrarMapa(unis, (carreras, uni) =>
                             carreras.filter((c) =>
                                 (!filtros.grado || obtenerGrado(c.nombre) === filtros.grado) &&
-                                coincideBusqueda(region, zona, uni.titulo, c.nombre, c.aclaracion)
+                                coincideBusqueda(region, zona, uni.titulo, c.nombre, c.aclaracion, c.direccion)
                             )
                         );
                     }
@@ -1286,8 +1190,6 @@ function construirPaginaUniversidades(regiones) {
                     }
 
                     const hayUnis = unisFiltradas.size > 0;
-                    // Los centros de formación no son carreras de grado:
-                    // si hay un grado elegido, no se muestran.
                     const hayCentros = !filtros.grado && centrosFiltrados.size > 0;
                     if (!hayUnis && !hayCentros) return;
 
@@ -1369,12 +1271,9 @@ function crearBannersRecomendados(lista) {
     return wrap;
 }
 
-// --- Universidades y centros (con filtros) ---
 function mostrarUniversidades() {
     const regiones = obtenerArbol();
 
-    // Si un filtro guardado (o puesto a mano en la URL) ya no coincide con los
-    // datos, se limpia: así no queda un filtro "fantasma" con cero resultados.
     if (filtros.region && !regiones.has(filtros.region)) {
         filtros.region = "";
         filtros.zona = "";
@@ -1384,7 +1283,6 @@ function mostrarUniversidades() {
         filtros.zona = "";
     }
     if (filtros.grado && !GRADOS.includes(filtros.grado)) filtros.grado = "";
-    // Grado y localidad no se pueden combinar (uno oculta lo que muestra el otro)
     if (filtros.grado && filtros.localidad) filtros.grado = "";
     if (filtros.localidad && !localidadesDisponibles(regiones).has(filtros.localidad)) {
         filtros.localidad = "";
@@ -1403,7 +1301,6 @@ function mostrarUniversidades() {
     contenedorRecursos.replaceChildren(...elementos);
 }
 
-// --- Recursos agrupados por "categoria" (Bibliotecas, Películas, Series, etc.) ---
 function mostrarAgrupada(clave) {
     const todos = itemsValidos(datos[clave]);
 
@@ -1413,22 +1310,18 @@ function mostrarAgrupada(clave) {
         return;
     }
 
-    // Los chips se arman con TODOS los ítems (sin la búsqueda), así la
-    // categoría elegida no se pierde cuando una búsqueda no la incluye.
     const grupos = new Map();
     todos.forEach((item) => {
         obtenerGrupo(grupos, limpio(item.categoria) || "Otros", () => []).push(item);
     });
 
     const ordenados = [...grupos.entries()].sort((a, b) => {
-        // "Otros" siempre al final, el resto alfabético
         const aOtros = normalizar(a[1].titulo) === "otros";
         const bOtros = normalizar(b[1].titulo) === "otros";
         if (aOtros !== bOtros) return aOtros ? 1 : -1;
         return a[1].titulo.localeCompare(b[1].titulo, "es");
     });
 
-    // Si un filtro guardado ya no existe en el JSON, se limpia
     if (filtros.recurso && !grupos.has(filtros.recurso)) filtros.recurso = "";
 
     if (barraFiltroRecursos) {
@@ -1475,7 +1368,6 @@ function mostrarAgrupada(clave) {
     contenedorRecursos.replaceChildren(...elementos);
 }
 
-// --- Categorías con varias listas (cursos) ---
 function mostrarCompuesta(clave) {
     const elementos = [];
 
@@ -1496,7 +1388,6 @@ function mostrarCompuesta(clave) {
     contenedorRecursos.replaceChildren(...elementos);
 }
 
-// --- Resto de categorías (recursos simples) ---
 function mostrarSimple(clave) {
     const items = itemsValidos(datos[clave]).filter((item) =>
         coincideBusqueda(item.nombre, item.plataforma, item.aclaracion)
@@ -1520,7 +1411,6 @@ function mostrarCategoria(clave) {
     const esAgrupada = CATEGORIAS_AGRUPADAS.includes(clave);
     contenedorRecursos.classList.toggle("modo-universidades", esUniversidades);
 
-    // Los filtros solo se ven en su sección
     if (barraFiltro) barraFiltro.hidden = !esUniversidades;
     if (barraFiltroRecursos) barraFiltroRecursos.hidden = !esAgrupada;
     sincronizarBuscador();
@@ -1530,12 +1420,10 @@ function mostrarCategoria(clave) {
     else if (CATEGORIAS_COMPUESTAS[clave]) mostrarCompuesta(clave);
     else mostrarSimple(clave);
 
-    // Se guarda al final, cuando los filtros ya fueron validados
     actualizarBotonesLimpiar();
     guardarEstado();
 }
 
-// Marca como "apretado" solo el botón de la categoría activa.
 function activarBoton(clave) {
     if (!menuComenzaRecorrido) return;
     menuComenzaRecorrido.querySelectorAll("button").forEach((boton) => {
@@ -1543,7 +1431,6 @@ function activarBoton(clave) {
     });
 }
 
-// Un solo listener para todo el menú.
 if (menuComenzaRecorrido) {
     menuComenzaRecorrido.addEventListener("click", (evento) => {
         const boton = evento.target.closest("button[data-categoria]");
@@ -1554,7 +1441,6 @@ if (menuComenzaRecorrido) {
     });
 }
 
-// Armado de las barras y el banner: van todos juntos, justo debajo del menú.
 if (menuComenzaRecorrido && contenedorRecursos) {
     barraBuscador = crearBarraBuscador();
     barraFiltro = crearBarraFiltro();
@@ -1567,8 +1453,6 @@ if (menuComenzaRecorrido && contenedorRecursos) {
 // 10) CARGA INICIAL
 // =====================================================================
 
-// Trae los filtros guardados: primero lo que diga la URL (por ejemplo un
-// link compartido) y, si no hay nada, lo que quedó en sessionStorage.
 function restaurarFiltros(params, guardado) {
     let categoria = CATEGORIA_INICIAL;
     const campos = Object.keys(PARAMS_URL);
@@ -1606,10 +1490,6 @@ async function iniciar() {
         return;
     }
 
-    // "manual" evita que el navegador intente restaurar el scroll por su
-    // cuenta antes de que el contenido esté dibujado (se hace más abajo).
-    // El guardado al salir se activa recién ahora, para no pisar el estado
-    // guardado si la persona se va antes de que termine de cargar.
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     window.addEventListener("pagehide", guardarEstado);
 
@@ -1619,8 +1499,6 @@ async function iniciar() {
     activarBoton(categoria);
     mostrarCategoria(categoria);
 
-    // El contenido se dibuja recién ahora, por eso el scroll se restaura acá
-    // (solo si es la misma categoría que había guardada)
     if (guardado && guardado.categoria === categoria && Number.isFinite(guardado.scroll)) {
         requestAnimationFrame(() => window.scrollTo(0, guardado.scroll));
     }
