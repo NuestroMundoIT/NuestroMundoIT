@@ -975,15 +975,31 @@ function resumenArbol(regiones) {
     let carreras = 0;
     let centros = 0;
 
-    regiones.forEach((region) => {
-        region.contenido.forEach((zona) => {
-            zona.contenido.unis.forEach((uni) => {
-                unis.add(normalizar(uni.titulo));
-                carreras += uni.contenido.length;
-            });
-            zona.contenido.localidades.forEach((loc) => {
-                centros += loc.contenido.length;
-            });
+    if (!Array.isArray(regiones)) {
+        console.warn("resumenArbol: regiones no es un array", regiones);
+        return { unis: 0, carreras: 0, centros: 0 };
+    }
+
+    regiones.forEach((region, rIdx) => {
+        const zonas = Array.isArray(region?.contenido) ? region.contenido : [];
+        zonas.forEach((zona, zIdx) => {
+            const listaUnis = zona?.contenido?.unis;
+            const listaLocs = zona?.contenido?.localidades;
+
+            if (!Array.isArray(listaUnis)) {
+                console.warn(`Falta unis en región ${rIdx}, zona ${zIdx}`, zona);
+            } else {
+                listaUnis.forEach((uni) => {
+                    if (uni?.titulo) unis.add(normalizar(uni.titulo));
+                    if (Array.isArray(uni?.contenido)) carreras += uni.contenido.length;
+                });
+            }
+
+            if (Array.isArray(listaLocs)) {
+                listaLocs.forEach((loc) => {
+                    if (Array.isArray(loc?.contenido)) centros += loc.contenido.length;
+                });
+            }
         });
     });
 
@@ -1223,7 +1239,6 @@ function extraerLocalidadPuntual(centro) {
 function obtenerZonaDeCentro(centro) {
     const zona = limpio(centro.provincia);
     if (!zona || normalizar(zona) === "buenos aires") {
-        console.warn("Centro sin zona válida en el JSON:", centro);
         return ZONA_SIN_ASIGNAR;
     }
     return zona;
@@ -1366,8 +1381,9 @@ function construirPaginaUniversidades(regiones) {
             [...zonas.entries()]
                 .filter(([claveZona]) => !filtros.zona || claveZona === filtros.zona)
                 .forEach(([, { titulo: zona, contenido: { unis, localidades } }]) => {
+                    const tieneLocalidadEnZona = filtros.localidad && localidades.has(filtros.localidad);
                     let unisFiltradas = unis;
-                    if (filtros.localidad) {
+                    if (tieneLocalidadEnZona) {
                         unisFiltradas = new Map();
                     } else if (hayFiltroDeCarrera) {
                         unisFiltradas = filtrarMapa(unis, (carreras, uni) =>
@@ -1489,10 +1505,12 @@ function mostrarUniversidades() {
     if (filtros.region && !regiones.has(filtros.region)) {
         filtros.region = "";
         filtros.zona = "";
+        filtros.localidad = "";
     }
     const regionElegida = regiones.get(filtros.region);
     if (filtros.zona && (!regionElegida || !regionElegida.contenido.has(filtros.zona))) {
         filtros.zona = "";
+        filtros.localidad = "";
     }
     if (filtros.grado && !GRADOS.includes(filtros.grado)) filtros.grado = "";
     if (filtros.grado && filtros.localidad) filtros.grado = "";
