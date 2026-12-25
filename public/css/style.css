@@ -1362,3 +1362,27 @@ footer {
     align-items: center;
   }
 }
+.btn-reportar-item,
+.btn-copiar-enlace {
+    display: inline-block;
+    margin-top: 6px;
+    margin-right: 8px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid #3a4052;
+    background: #0a0f1d;
+    color: #efeaff;
+    font-size: 0.78rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-reportar-item:hover,
+.btn-copiar-enlace:hover {
+    border-color: #64748b;
+}
+
+.btn-copiar-enlace.copiado {
+    border-color: #38bdf8;
+    color: #7dd3fc;
+}
