@@ -110,7 +110,7 @@ function abrirModalReporte(datosItem) {
     const estiloCampo = "width:100%;box-sizing:border-box;padding:8px;margin-bottom:8px;border-radius:8px;border:1px solid #3a4052;background:#0a0f1d;color:#efeaff;font-size:0.9rem";
 
     Swal.fire({
-        title: tieneEnlace ? "Reportar enlace o sede" : "Reportar sede o datos",
+        title: tieneEnlace ? "Reportar enlace" : "Reportar datos",
         background: "#1d212eee",
         color: "#d2d2d3",
         showConfirmButton: false,
@@ -210,7 +210,7 @@ function abrirModalReporte(datosItem) {
     });
 }
 
-function crearBotonReporte(datosItem, texto = "Reportar enlace o sede") {
+function crearBotonReporte(datosItem, texto = "Reportar enlace") {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "btn-reportar-item";
