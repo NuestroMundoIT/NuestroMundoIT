@@ -21,7 +21,7 @@ const CATEGORIAS_COMPUESTAS = {
 const CLAVE_ESTADO = "nmit_estado";
 const LARGO_MAX_BUSQUEDA = 100;
 
-const URL_ENVIO_REPORTE = "https://formsubmit.co/ajax/nuestromundoit@gmail.com";
+const URL_ENVIO_REPORTE = "https://formsubmit.co/ajax/efa5ec7f4a2e44e8b6e1f11908db91db";
 
 // =====================================================================
 // 2) AVISOS Y REPORTES
