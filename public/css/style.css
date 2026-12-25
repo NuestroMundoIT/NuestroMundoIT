@@ -607,6 +607,25 @@ footer {
   color: var(--color-muted);
 }
 
+.btn-reportar-item {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.btn-reportar-item:hover,
+.btn-reportar-item:focus-visible {
+  color: var(--color-accent);
+}
+
 /* Tarjetas simples */
 .contenedor-recursos:not(.modo-universidades) > div:hover {
   border-color: var(--color-accent);

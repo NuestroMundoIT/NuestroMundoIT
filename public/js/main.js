@@ -21,8 +21,10 @@ const CATEGORIAS_COMPUESTAS = {
 const CLAVE_ESTADO = "nmit_estado";
 const LARGO_MAX_BUSQUEDA = 100;
 
+const URL_ENVIO_REPORTE = "https://formsubmit.co/ajax/nuestromundoit@gmail.com";
+
 // =====================================================================
-// 2) AVISOS
+// 2) AVISOS Y REPORTES
 // =====================================================================
 
 function mostrarAviso(titulo, html) {
@@ -33,6 +35,127 @@ function mostrarAviso(titulo, html) {
         background: "#1d212eee",
         color: "#d2d2d3"
     });
+}
+
+function escaparHtml(texto) {
+    return String(texto ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+}
+
+function abrirModalReporte(datosItem) {
+    if (typeof Swal === "undefined") return;
+
+    const lineas = [
+        `Tipo: ${datosItem.tipo}`,
+        `Institución: ${datosItem.institucion}`,
+        datosItem.nombre ? `Ítem: ${datosItem.nombre}` : "",
+        datosItem.enlace ? `URL: ${datosItem.enlace}` : "",
+        datosItem.direccion ? `Sede / Dirección: ${datosItem.direccion}` : ""
+    ].filter(Boolean);
+
+    const textoReporte = lineas.join("\n");
+    const asunto = `NMIT - Reporte: ${datosItem.institucion || datosItem.tipo}`;
+
+    Swal.fire({
+        title: "Reportar enlace o sede",
+        background: "#1d212eee",
+        color: "#d2d2d3",
+        showConfirmButton: false,
+        showCloseButton: true,
+        html: `
+            <p style="font-size:0.9rem;margin-bottom:10px;text-align:left">
+                Se enviará automáticamente al equipo de NMIT:
+            </p>
+            <textarea id="nmitReporteTexto" rows="6" readonly style="width:100%;padding:8px;border-radius:8px;border:1px solid #3a4052;background:#0a0f1d;color:#efeaff;font-size:0.82rem;resize:vertical">${escaparHtml(textoReporte)}</textarea>
+            <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px">
+                <button type="button" id="nmitEnviarReporte" class="swal2-confirm swal2-styled" style="margin:0">Enviar reporte</button>
+                <button type="button" id="nmitCopiarReporte" class="swal2-cancel swal2-styled" style="margin:0">Copiar</button>
+            </div>
+        `,
+        didOpen: () => {
+            const btnEnviar = document.getElementById("nmitEnviarReporte");
+            const btnCopiar = document.getElementById("nmitCopiarReporte");
+            const area = document.getElementById("nmitReporteTexto");
+
+            if (btnEnviar && area) {
+                btnEnviar.addEventListener("click", async () => {
+                    btnEnviar.disabled = true;
+                    btnEnviar.textContent = "Enviando...";
+
+                    try {
+                        const res = await fetch(URL_ENVIO_REPORTE, {
+                            method: "POST",
+                            headers: {
+                                "Content-Type": "application/json",
+                                Accept: "application/json"
+                            },
+                            body: JSON.stringify({
+                                _subject: asunto,
+                                _captcha: "false",
+                                tipo: datosItem.tipo,
+                                institucion: datosItem.institucion,
+                                item: datosItem.nombre || "",
+                                enlace: datosItem.enlace || "",
+                                direccion: datosItem.direccion || "",
+                                mensaje: area.value
+                            })
+                        });
+
+                        const data = await res.json().catch(() => ({}));
+                        if (!res.ok || data.success === "false") {
+                            throw new Error("Envío rechazado");
+                        }
+
+                        Swal.fire({
+                            icon: "success",
+                            title: "¡Reporte enviado!",
+                            text: "Gracias por avisar. Lo revisamos para actualizar el directorio.",
+                            background: "#1d212eee",
+                            color: "#d2d2d3",
+                            timer: 2200,
+                            showConfirmButton: false
+                        });
+                    } catch {
+                        btnEnviar.disabled = false;
+                        btnEnviar.textContent = "Reintentar envío";
+                        mostrarAviso(
+                            "No se pudo enviar",
+                            "<p>Probá copiar el reporte o intentar de nuevo en unos segundos.</p>"
+                        );
+                    }
+                });
+            }
+
+            if (btnCopiar && area) {
+                btnCopiar.addEventListener("click", async () => {
+                    try {
+                        await navigator.clipboard.writeText(area.value);
+                        btnCopiar.textContent = "¡Copiado!";
+                    } catch {
+                        area.select();
+                        document.execCommand("copy");
+                        btnCopiar.textContent = "¡Seleccionado!";
+                    }
+                });
+            }
+        }
+    });
+}
+
+function crearBotonReporte(datosItem) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "btn-reportar-item";
+    btn.textContent = "Reportar enlace o sede";
+    btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        abrirModalReporte(datosItem);
+    });
+    return btn;
 }
 
 if (discordAnuncio) {
@@ -965,6 +1088,16 @@ function crearTarjetaUniversidad(universidad, carreras) {
             li.append(sede);
         }
 
+        li.append(
+            crearBotonReporte({
+                tipo: "Universidad",
+                institucion: universidad,
+                nombre: carrera.nombre,
+                enlace: esEnlaceSeguro(carrera.enlace) ? carrera.enlace : "",
+                direccion: carrera.direccion
+            })
+        );
+
         return li;
     });
 
@@ -1049,7 +1182,8 @@ function crearDetalle(texto, esCorreo = false) {
 
 function crearItemCentro(centro) {
     const li = document.createElement("li");
-    li.append(limpio(centro.nombre_completo) || limpio(centro.nombre));
+    const nombreCentro = limpio(centro.nombre_completo) || limpio(centro.nombre);
+    li.append(nombreCentro);
 
     const distrito = extraerDistrito(centro);
     const localidad = extraerLocalidadPuntual(centro);
@@ -1060,6 +1194,16 @@ function crearItemCentro(centro) {
     if (tieneDato(centro.domicilio)) li.append(crearDetalle(limpio(centro.domicilio)));
     if (tieneDato(centro.telefono)) li.append(crearDetalle("Tel: " + limpio(centro.telefono)));
     if (tieneDato(centro.correo)) li.append(crearDetalle(limpio(centro.correo), true));
+
+    li.append(
+        crearBotonReporte({
+            tipo: "Centro de formación",
+            institucion: distrito,
+            nombre: nombreCentro,
+            enlace: esEnlaceSeguro(centro.enlace) ? centro.enlace : "",
+            direccion: tieneDato(centro.domicilio) ? limpio(centro.domicilio) : ""
+        })
+    );
 
     return li;
 }
