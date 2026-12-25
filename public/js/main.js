@@ -48,16 +48,15 @@ function escaparHtml(texto) {
 function abrirModalReporte(datosItem) {
     if (typeof Swal === "undefined") return;
 
-    const lineas = [
+    const textoReporte = [
         `Tipo: ${datosItem.tipo}`,
         `Institución: ${datosItem.institucion}`,
         datosItem.nombre ? `Ítem: ${datosItem.nombre}` : "",
         datosItem.enlace ? `URL: ${datosItem.enlace}` : "",
         datosItem.direccion ? `Sede / Dirección: ${datosItem.direccion}` : ""
-    ].filter(Boolean);
+    ].filter(Boolean).join("\n");
 
-    const textoReporte = lineas.join("\n");
-    const asunto = `NMIT - Reporte: ${datosItem.institucion || datosItem.tipo}`;
+    const estiloCampo = "width:100%;box-sizing:border-box;padding:8px;margin-bottom:8px;border-radius:8px;border:1px solid #3a4052;background:#0a0f1d;color:#efeaff;font-size:0.9rem";
 
     Swal.fire({
         title: "Reportar enlace o sede",
@@ -66,81 +65,105 @@ function abrirModalReporte(datosItem) {
         showConfirmButton: false,
         showCloseButton: true,
         html: `
-            <p style="font-size:0.9rem;margin-bottom:10px;text-align:left">
-                Se enviará automáticamente al equipo de NMIT:
+            <select id="nmitMotivo" aria-label="Motivo del reporte" style="${estiloCampo}">
+                <option value="">¿Qué problema hay?</option>
+                <option>El enlace no funciona</option>
+                <option>La sede o dirección está mal</option>
+                <option>La carrera o centro ya no existe</option>
+                <option>Otro</option>
+            </select>
+            <input id="nmitDetalle" maxlength="300" placeholder="Detalle (opcional)" aria-label="Detalle" style="${estiloCampo}">
+            <p style="font-size:0.9rem;margin:4px 0 10px;text-align:left">
+                Se enviará al equipo de NMIT:
             </p>
-            <textarea id="nmitReporteTexto" rows="6" readonly style="width:100%;padding:8px;border-radius:8px;border:1px solid #3a4052;background:#0a0f1d;color:#efeaff;font-size:0.82rem;resize:vertical">${escaparHtml(textoReporte)}</textarea>
+            <textarea id="nmitReporteTexto" rows="6" readonly style="${estiloCampo};resize:vertical">${escaparHtml(textoReporte)}</textarea>
             <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px">
                 <button type="button" id="nmitEnviarReporte" class="swal2-confirm swal2-styled" style="margin:0">Enviar reporte</button>
                 <button type="button" id="nmitCopiarReporte" class="swal2-cancel swal2-styled" style="margin:0">Copiar</button>
             </div>
         `,
         didOpen: () => {
+            const motivo = document.getElementById("nmitMotivo");
+            const detalle = document.getElementById("nmitDetalle");
+            const area = document.getElementById("nmitReporteTexto");
             const btnEnviar = document.getElementById("nmitEnviarReporte");
             const btnCopiar = document.getElementById("nmitCopiarReporte");
-            const area = document.getElementById("nmitReporteTexto");
 
-            if (btnEnviar && area) {
-                btnEnviar.addEventListener("click", async () => {
-                    btnEnviar.disabled = true;
-                    btnEnviar.textContent = "Enviando...";
+            // Texto completo: motivo + detalle + datos del ítem
+            const armarMensaje = () => [
+                motivo.value ? `Motivo: ${motivo.value}` : "",
+                detalle.value.trim() ? `Detalle: ${detalle.value.trim()}` : "",
+                textoReporte
+            ].filter(Boolean).join("\n");
 
-                    try {
-                        const res = await fetch(URL_ENVIO_REPORTE, {
-                            method: "POST",
-                            headers: {
-                                "Content-Type": "application/json",
-                                Accept: "application/json"
-                            },
-                            body: JSON.stringify({
-                                _subject: asunto,
-                                _captcha: "false",
-                                tipo: datosItem.tipo,
-                                institucion: datosItem.institucion,
-                                item: datosItem.nombre || "",
-                                enlace: datosItem.enlace || "",
-                                direccion: datosItem.direccion || "",
-                                mensaje: area.value
-                            })
-                        });
+            motivo.addEventListener("change", () => {
+                motivo.style.borderColor = "#3a4052";
+            });
 
-                        const data = await res.json().catch(() => ({}));
-                        if (!res.ok || data.success === "false") {
-                            throw new Error("Envío rechazado");
-                        }
+            btnEnviar.addEventListener("click", async () => {
+                if (!motivo.value) {
+                    motivo.style.borderColor = "#ffd43b";
+                    motivo.focus();
+                    return;
+                }
 
-                        Swal.fire({
-                            icon: "success",
-                            title: "¡Reporte enviado!",
-                            text: "Gracias por avisar. Lo revisamos para actualizar el directorio.",
-                            background: "#1d212eee",
-                            color: "#d2d2d3",
-                            timer: 2200,
-                            showConfirmButton: false
-                        });
-                    } catch {
-                        btnEnviar.disabled = false;
-                        btnEnviar.textContent = "Reintentar envío";
-                        mostrarAviso(
-                            "No se pudo enviar",
-                            "<p>Probá copiar el reporte o intentar de nuevo en unos segundos.</p>"
-                        );
+                btnEnviar.disabled = true;
+                btnEnviar.textContent = "Enviando...";
+
+                try {
+                    const res = await fetch(URL_ENVIO_REPORTE, {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json",
+                            Accept: "application/json"
+                        },
+                        body: JSON.stringify({
+                            _subject: `NMIT - ${motivo.value}: ${datosItem.institucion || datosItem.tipo}`,
+                            _captcha: "false",
+                            motivo: motivo.value,
+                            detalle: detalle.value.trim(),
+                            tipo: datosItem.tipo,
+                            institucion: datosItem.institucion,
+                            item: datosItem.nombre || "",
+                            enlace: datosItem.enlace || "",
+                            direccion: datosItem.direccion || "",
+                            mensaje: armarMensaje()
+                        })
+                    });
+
+                    const data = await res.json().catch(() => ({}));
+                    if (!res.ok || data.success === "false") {
+                        throw new Error("Envío rechazado");
                     }
-                });
-            }
 
-            if (btnCopiar && area) {
-                btnCopiar.addEventListener("click", async () => {
-                    try {
-                        await navigator.clipboard.writeText(area.value);
-                        btnCopiar.textContent = "¡Copiado!";
-                    } catch {
-                        area.select();
-                        document.execCommand("copy");
-                        btnCopiar.textContent = "¡Seleccionado!";
-                    }
-                });
-            }
+                    Swal.fire({
+                        icon: "success",
+                        title: "¡Reporte enviado!",
+                        text: "Gracias por avisar. Lo revisamos para actualizar el directorio.",
+                        background: "#1d212eee",
+                        color: "#d2d2d3",
+                        timer: 2200,
+                        showConfirmButton: false
+                    });
+                } catch {
+                    // Se avisa dentro del mismo modal para no perder lo escrito
+                    btnEnviar.disabled = false;
+                    btnEnviar.textContent = "Reintentar envío";
+                    Swal.showValidationMessage("No se pudo enviar. Reintentá o copiá el reporte.");
+                }
+            });
+
+            btnCopiar.addEventListener("click", async () => {
+                try {
+                    await navigator.clipboard.writeText(armarMensaje());
+                    btnCopiar.textContent = "¡Copiado!";
+                } catch {
+                    area.value = armarMensaje();
+                    area.select();
+                    document.execCommand("copy");
+                    btnCopiar.textContent = "¡Seleccionado!";
+                }
+            });
         }
     });
 }
