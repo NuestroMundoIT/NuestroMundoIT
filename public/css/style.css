@@ -486,6 +486,17 @@ footer {
   opacity: 0.6;
 }
 
+.descripcion-seccion-centros {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: none;
+  margin: -10px 0 6px;
+  color: var(--color-muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  text-align: left;
+}
+
 .modo-universidades .tarjeta-universidad {
   display: block;
   width: 100%;
@@ -607,22 +618,33 @@ footer {
   color: var(--color-muted);
 }
 
-.btn-reportar-item {
+.btn-reportar-item,
+.btn-copiar-enlace {
   display: inline-block;
   margin-top: 6px;
-  padding: 0;
-  border: none;
-  background: none;
-  color: var(--color-muted);
+  margin-right: 8px;
+  padding: 4px 10px;
+  border: 1px solid #3a4052;
+  border-radius: 6px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
   font-family: var(--font-body);
-  font-size: 0.72rem;
-  text-decoration: underline;
-  text-underline-offset: 2px;
+  font-size: 0.78rem;
+  text-decoration: none;
   cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
 }
 
 .btn-reportar-item:hover,
-.btn-reportar-item:focus-visible {
+.btn-reportar-item:focus-visible,
+.btn-copiar-enlace:hover,
+.btn-copiar-enlace:focus-visible {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.btn-copiar-enlace.copiado {
+  border-color: var(--color-accent);
   color: var(--color-accent);
 }
 
@@ -1101,6 +1123,11 @@ footer {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .descripcion-seccion-centros {
+    margin: -8px 0 4px;
+    font-size: 0.88rem;
+  }
+
   .contenedor-sugerencias {
     flex-direction: column;
     min-height: 0;
@@ -1154,6 +1181,11 @@ footer {
     flex-direction: column;
     align-items: flex-start;
     padding: 1.1rem 1.25rem;
+  }
+
+  .descripcion-seccion-centros {
+    font-size: 0.85rem;
+    line-height: 1.5;
   }
 }
 
@@ -1293,6 +1325,12 @@ footer {
     font-size: 0.9rem;
   }
 
+  .descripcion-seccion-centros {
+    margin: -6px 0 2px;
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
+
   .contenedor-sugerencias {
     gap: 20px;
     margin: 30px 0;
@@ -1361,28 +1399,4 @@ footer {
   .contacto ul {
     align-items: center;
   }
-}
-.btn-reportar-item,
-.btn-copiar-enlace {
-    display: inline-block;
-    margin-top: 6px;
-    margin-right: 8px;
-    padding: 4px 10px;
-    border-radius: 6px;
-    border: 1px solid #3a4052;
-    background: #0a0f1d;
-    color: #efeaff;
-    font-size: 0.78rem;
-    text-decoration: none;
-    cursor: pointer;
-}
-
-.btn-reportar-item:hover,
-.btn-copiar-enlace:hover {
-    border-color: #64748b;
-}
-
-.btn-copiar-enlace.copiado {
-    border-color: #38bdf8;
-    color: #7dd3fc;
 }

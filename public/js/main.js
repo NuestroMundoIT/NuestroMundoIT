@@ -1410,6 +1410,13 @@ function construirPaginaUniversidades(regiones) {
                         bloque.push(
                             crearTitulo("subtitulo-tipo", "Centros de Formación Profesional y Laboral")
                         );
+
+                        const descripcionCentros = document.createElement("p");
+                        descripcionCentros.className = "descripcion-seccion-centros";
+                        descripcionCentros.textContent =
+                            "Son instituciones públicas y gratuitas dedicadas a la capacitación en oficios y habilidades técnicas para el mundo laboral. Ofrecen cursos cortos con certificación oficial orientados a una salida laboral rápida o a la actualización profesional; al no contar siempre con un sitio web unificado, se muestran sus datos de sede para consultar directamente.";
+                        bloque.push(descripcionCentros);
+
                         bloque.push(construirGrupoCentros(centrosFiltrados));
                         totalCentros += [...centrosFiltrados.values()].reduce(
                             (suma, loc) => suma + loc.contenido.length, 0
