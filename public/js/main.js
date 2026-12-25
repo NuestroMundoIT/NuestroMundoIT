@@ -1622,7 +1622,6 @@ function restaurarFiltros(params, guardado) {
 
 async function iniciar() {
     if (!contenedorRecursos) return;
-
     try {
         const response = await fetch("../document.json");
         if (!response.ok) throw new Error(`Error ${response.status}`);
