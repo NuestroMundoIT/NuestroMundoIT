@@ -1113,13 +1113,13 @@ const HEROES = {
     },
     peliculas_series: {
         badges: ["Películas y series"],
-        titulo: [["Películas y ", ""], ["series ", "azul"], ["para ", ""], ["ver", "amarillo"]],
+        titulo: [["Películas y ", ""], ["series ", "azul"], ["para ", ""], ["ver", ""]],
         descripcion: "Una selección de películas y series que acercan la ciencia, la tecnología, la ingeniería, y el arte a través del lenguaje audiovisual.",
         stats: (d) => [{ valor: String(contar(d.peliculas_series)), etiqueta: "Títulos" }]
     },
     cursos_gratuitos: {
         badges: ["100% Gratuito", "Cursos"],
-        titulo: [["Cursos ", ""], ["gratuitos ", "azul"], ["para ", ""], ["capacitarte", "amarillo"]],
+        titulo: [["Cursos ", ""], ["gratuitos ", "azul"], ["para ", ""], ["capacitarte", ""]],
         descripcion: "Cursos virtuales autoasistidos y también presenciales o virtuales sincrónicos para formarte en tecnología sin pagar.",
         stats: (d) => {
             const auto = contar(d.cursos_autoasistidos);
