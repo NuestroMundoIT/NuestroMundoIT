@@ -1973,35 +1973,99 @@
         },
         {
             "categoria": "Universidades en Región de Cuyo",
-            "nombre": "",
-            "universidad": "Universidad Nacional de San Luis",
-            "enlace": "",
-            "provincia": "San Luis",
-            "aclaracion": ""
-        },
-        {
-            "categoria": "Universidades en Región de Cuyo",
-            "nombre": "",
-            "universidad": "Universidad Nacional de Villa Mercedes",
-            "enlace": "",
-            "provincia": "San Luis",
-            "aclaracion": ""
-        },
-        {
-            "categoria": "Universidades en Región de Cuyo",
-            "nombre": "",
-            "universidad": "Universidad Nacional de los Comechingones",
-            "enlace": "",
-            "provincia": "San Luis",
-            "aclaracion": ""
-        },
-        {
-            "categoria": "Universidades en Región de Cuyo",
-            "nombre": "",
+            "nombre": "Tecnicatura Universitaria en Desarrollo de Software",
             "universidad": "Universidad de La Punta",
-            "enlace": "",
+            "enlace": "https://ulp.edu.ar/paginas/oferta_educativa/tecnicaturas/ict_tuds.php",
             "provincia": "San Luis",
-            "aclaracion": ""
+            "aclaracion": "Virtual y sincrónica por la tarde, con exámenes finales presenciales en algunas materias - 3 años"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura Universitaria en Ciberseguridad y Seguridad de la Información",
+            "universidad": "Universidad de La Punta",
+            "enlace": "https://ulp.edu.ar/paginas/oferta_educativa/tecnicaturas/ict_tucsi.php",
+            "provincia": "San Luis",
+            "aclaracion": "A distancia por la tarde, con un examen final presencial - 2 años"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura Universitaria en Ciencia de Datos e Inteligencia Artificial",
+            "universidad": "Universidad de La Punta",
+            "enlace": "https://www.ulp.edu.ar/paginas/oferta_educativa/carreras.php",
+            "provincia": "San Luis",
+            "aclaracion": "A distancia, con algunos encuentros presenciales - 2 años"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería en Informática",
+            "universidad": "Universidad Nacional de San Luis",
+            "enlace": "https://fmn.unsl.edu.ar/carrera/ingenieria-en-informatica/",
+            "provincia": "San Luis",
+            "aclaracion": "Facultad de Ciencias Físico Matemáticas y Naturales - Presencial (5 años). Título intermedio: Analista Desarrollador/a Universitario/a de Sistemas Informáticos"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería en Computación",
+            "universidad": "Universidad Nacional de San Luis",
+            "enlace": "https://fmn.unsl.edu.ar/carrera/ingenieria-en-computacion/",
+            "provincia": "San Luis",
+            "aclaracion": "Facultad de Ciencias Físico Matemáticas y Naturales - Presencial (5 años). Título intermedio: Analista Universitario en Computación"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Licenciatura en Ciencias de la Computación",
+            "universidad": "Universidad Nacional de San Luis",
+            "enlace": "https://fmn.unsl.edu.ar/carrera/licenciatura-en-ciencias-de-la-computacion/",
+            "provincia": "San Luis",
+            "aclaracion": "Facultad de Ciencias Físico Matemáticas y Naturales - Presencial (5 años). Título intermedio: Analista Programador Universitario"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Profesorado en Ciencias de la Computación",
+            "universidad": "Universidad Nacional de San Luis",
+            "enlace": "https://fmn.unsl.edu.ar/carrera/profesorado-en-ciencias-de-la-computacion/",
+            "provincia": "San Luis",
+            "aclaracion": "Facultad de Ciencias Físico Matemáticas y Naturales - Presencial (4 años)"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Licenciatura en Análisis y Gestión de Datos",
+            "universidad": "Universidad Nacional de San Luis",
+            "enlace": "https://carreras.unsl.edu.ar/facultades/fcfmyn",
+            "provincia": "San Luis",
+            "aclaracion": "A distancia (4 años y un cuatrimestre). Título intermedio: Analista Universitario en Datos"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura Universitaria en Redes de Computadoras",
+            "universidad": "Universidad Nacional de San Luis",
+            "enlace": "https://fmn.unsl.edu.ar/carrera/tecnicatura-universitaria-en-redes-de-computadoras/",
+            "provincia": "San Luis",
+            "aclaracion": "Facultad de Ciencias Físico Matemáticas y Naturales - Presencial (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Tecnicatura Universitaria en Web",
+            "universidad": "Universidad Nacional de San Luis",
+            "enlace": "https://fmn.unsl.edu.ar/carrera/tecnicatura-universitaria-en-web/",
+            "provincia": "San Luis",
+            "aclaracion": "Facultad de Ciencias Físico Matemáticas y Naturales - Presencial (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Ingeniería en Sistemas de Información",
+            "universidad": "Universidad Nacional de Villa Mercedes",
+            "enlace": "https://www.unvime.edu.ar/eica/ingenieria-en-sistemas-de-informacion/",
+            "provincia": "San Luis",
+            "aclaracion": "Escuela de Ingeniería y Ciencias Ambientales - Presencial (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región de Cuyo",
+            "nombre": "Programador Universitario de Sistemas",
+            "universidad": "Universidad Nacional de Villa Mercedes",
+            "enlace": "https://www.unvime.edu.ar/eica/programador-universitario-de-sistemas/",
+            "provincia": "San Luis",
+            "aclaracion": "Escuela de Ingeniería y Ciencias Ambientales - Presencial (3 años)"
         },
         {
             "categoria": "Universidades en Región del Noroeste",
@@ -2517,83 +2581,203 @@
         },
         {
             "categoria": "Universidades en Región Patagónica",
-            "nombre": "",
-            "universidad": " Universidad Nacional del Comahue",
-            "enlace": "",
+            "nombre": "Licenciatura en Ciencias de la Computación",
+            "universidad": "Universidad Nacional del Comahue",
+            "enlace": "https://www.fi.uncoma.edu.ar/index.php/academica/carreras-fai/licenciatura-en-computacion-2013/",
             "provincia": "Neuquén",
-            "aclaracion": ""
+            "aclaracion": "Facultad de Informática - Neuquén Capital - Presencial (5 años). Título intermedio: Analista Programador Universitario"
         },
         {
             "categoria": "Universidades en Región Patagónica",
-            "nombre": "",
-            "universidad": "Universidad Nacional del Comahue (Sede)",
-            "enlace": "",
-            "provincia": "Rio Negro",
-            "aclaracion": ""
+            "nombre": "Licenciatura en Sistemas de Información",
+            "universidad": "Universidad Nacional del Comahue",
+            "enlace": "https://www.fi.uncoma.edu.ar/index.php/academica/carreras-fai/licenciatura-en-sistemas-de-informacion-ord-1420-2013/",
+            "provincia": "Neuquén",
+            "aclaracion": "Facultad de Informática - Neuquén Capital - Presencial (5 años)"
         },
         {
             "categoria": "Universidades en Región Patagónica",
-            "nombre": "",
+            "nombre": "Profesorado en Informática",
+            "universidad": "Universidad Nacional del Comahue",
+            "enlace": "https://www.fi.uncoma.edu.ar/index.php/academica/carreras-fai/10-profesorado-en-informatica-ord-11852013/",
+            "provincia": "Neuquén",
+            "aclaracion": "Facultad de Informática - Neuquén Capital - Presencial (4 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Tecnicatura Universitaria en Desarrollo Web",
+            "universidad": "Universidad Nacional del Comahue",
+            "enlace": "https://www.fi.uncoma.edu.ar/index.php/academica/carreras-fai/tecnicatura/",
+            "provincia": "Neuquén",
+            "aclaracion": "Facultad de Informática - Neuquén Capital - Presencial (2,5 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Tecnicatura Universitaria en Administración de Sistemas y Software Libre",
+            "universidad": "Universidad Nacional del Comahue",
+            "enlace": "https://www.fi.uncoma.edu.ar/index.php/academica/carreras-fai/tec-software-libre/",
+            "provincia": "Neuquén",
+            "aclaracion": "Facultad de Informática - Neuquén Capital - Presencial (2,5 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Ingeniería en Computación",
+            "universidad": "Universidad Nacional de Río Negro",
+            "enlace": "https://www.unrn.edu.ar/carreras/Ingenieria-en-Computacion-78",
+            "provincia": "Río Negro",
+            "aclaracion": "Sede Andina (Bariloche) - 5 años. Título intermedio: Técnico/a Universitario/a en Computación (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Licenciatura en Sistemas",
+            "universidad": "Universidad Nacional de Río Negro",
+            "enlace": "https://www.unrn.edu.ar/archivos/planes/16/Plan%20de%20Estudios%20Licenciatura%20en%20Sistemas%20PLAN%202022.docx%20(1).pdf",
+            "provincia": "Río Negro",
+            "aclaracion": "Sede Atlántica (Viedma) - 5 años"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Tecnicatura Universitaria en Desarrollo de Software",
             "universidad": "Universidad Nacional de Río Negro",
             "enlace": "",
-            "provincia": "Rio Negro",
-            "aclaracion": ""
+            "provincia": "Río Negro",
+            "aclaracion": "SIN CONFIRMAR en fuentes oficiales: revisar antes de publicar"
         },
         {
             "categoria": "Universidades en Región Patagónica",
-            "nombre": "",
-            "universidad": "Instituto Balseiro (Bariloche)",
+            "nombre": "Tecnicatura Universitaria en Ciencia de Datos",
+            "universidad": "Universidad Nacional de Río Negro",
             "enlace": "",
-            "provincia": "Rio Negro",
-            "aclaracion": ""
+            "provincia": "Río Negro",
+            "aclaracion": "SIN CONFIRMAR en fuentes oficiales: revisar antes de publicar"
         },
         {
             "categoria": "Universidades en Región Patagónica",
-            "nombre": "",
+            "nombre": "Ingeniería en Telecomunicaciones",
+            "universidad": "Instituto Balseiro (UNCUYO / CNEA)",
+            "enlace": "https://www.ib.edu.ar/carrera/ingenieria-en-telecomunicaciones/",
+            "provincia": "Río Negro",
+            "aclaracion": "San Carlos de Bariloche"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Ingeniería en Sistemas",
             "universidad": "Universidad Nacional de La Pampa",
-            "enlace": "",
+            "enlace": "https://www.ing.unlpam.edu.ar/carreras?p=ingenieriaensistemas",
             "provincia": "La Pampa",
-            "aclaracion": ""
+            "aclaracion": "Facultad de Ingeniería - General Pico - Presencial (5 años)"
         },
         {
             "categoria": "Universidades en Región Patagónica",
-            "nombre": "",
+            "nombre": "Ingeniería en Computación",
+            "universidad": "Universidad Nacional de La Pampa",
+            "enlace": "https://www.ing.unlpam.edu.ar/carreras?p=ingenieriaencomputacion",
+            "provincia": "La Pampa",
+            "aclaracion": "Facultad de Ingeniería - General Pico - Presencial (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Analista Programador",
+            "universidad": "Universidad Nacional de La Pampa",
+            "enlace": "https://www.ing.unlpam.edu.ar/carreras?p=analistaprogramador",
+            "provincia": "La Pampa",
+            "aclaracion": "Facultad de Ingeniería - General Pico - Presencial (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Tecnicatura Universitaria en Telecomunicaciones",
+            "universidad": "Universidad Nacional de La Pampa",
+            "enlace": "https://www.ing.unlpam.edu.ar/carreras?p=tecnicatura",
+            "provincia": "La Pampa",
+            "aclaracion": "Facultad de Ingeniería - General Pico - Presencial (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Tecnicatura en Informática de Gestión",
+            "universidad": "Universidad Nacional de La Pampa",
+            "enlace": "https://exactas.unlpam.edu.ar/carreras/tecnicaturas/tecnicatura-en-informatica-de-gestion-distancia/",
+            "provincia": "La Pampa",
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales - A distancia (2,5 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Licenciatura en Informática",
             "universidad": "Universidad Nacional de la Patagonia San Juan Bosco",
-            "enlace": "",
+            "enlace": "https://www.ing.unp.edu.ar/dpto-informatica.html",
             "provincia": "Chubut",
-            "aclaracion": ""
+            "aclaracion": "Comodoro Rivadavia / Puerto Madryn - (5 años)"
         },
         {
             "categoria": "Universidades en Región Patagónica",
-            "nombre": "",
+            "nombre": "Licenciatura en Sistemas",
+            "universidad": "Universidad Nacional de la Patagonia San Juan Bosco",
+            "enlace": "https://www.ing.unp.edu.ar/dpto-informatica.html",
+            "provincia": "Chubut",
+            "aclaracion": "Sede Trelew - Orientación Planificación, Gestión y Control de Proyectos (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Analista Programador Universitario",
+            "universidad": "Universidad Nacional de la Patagonia San Juan Bosco",
+            "enlace": "https://www.ing.unp.edu.ar/analista-programador-universitario.html",
+            "provincia": "Chubut",
+            "aclaracion": "Comodoro Rivadavia / Trelew / Puerto Madryn / Esquel - Presencial (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Licenciatura en Sistemas",
             "universidad": "Universidad Nacional de la Patagonia Austral",
-            "enlace": "",
-            "provincia": "Chubut",
-            "aclaracion": ""
-        },
-        {
-            "categoria": "Universidades en Región Patagónica",
-            "nombre": "",
-            "universidad": "Universidad Nacional de la Patagonia Austral (Sede)",
-            "enlace": "",
+            "enlace": "https://www.unpa.edu.ar/noticia/el-consejo-superior-aprobo-la-propuesta-academica-2027-de-la-unpa",
             "provincia": "Santa Cruz",
-            "aclaracion": ""
+            "aclaracion": "UARG (Río Gallegos)"
         },
         {
             "categoria": "Universidades en Región Patagónica",
-            "nombre": "",
-            "universidad": "Universidad Nacional de la Patagonia Austral (Sede)",
-            "enlace": "",
+            "nombre": "Ingeniería en Sistemas",
+            "universidad": "Universidad Nacional de la Patagonia Austral",
+            "enlace": "https://www.unpa.edu.ar/noticia/el-consejo-superior-aprobo-la-propuesta-academica-2027-de-la-unpa",
             "provincia": "Santa Cruz",
-            "aclaracion": ""
+            "aclaracion": "UACO (Caleta Olivia)"
         },
         {
             "categoria": "Universidades en Región Patagónica",
-            "nombre": "",
+            "nombre": "Analista de Sistemas",
+            "universidad": "Universidad Nacional de la Patagonia Austral",
+            "enlace": "https://www.unpa.edu.ar/noticia/el-consejo-superior-aprobo-la-propuesta-academica-2027-de-la-unpa",
+            "provincia": "Santa Cruz",
+            "aclaracion": "UACO (Caleta Olivia) / UARG (Río Gallegos) / UART (Río Turbio)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Tecnicatura Universitaria en Desarrollo Web",
+            "universidad": "Universidad Nacional de la Patagonia Austral",
+            "enlace": "https://www.unpa.edu.ar/noticia/el-consejo-superior-aprobo-la-propuesta-academica-2027-de-la-unpa",
+            "provincia": "Santa Cruz",
+            "aclaracion": "UACO (Caleta Olivia)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Tecnicatura Universitaria en Redes de Computadoras",
+            "universidad": "Universidad Nacional de la Patagonia Austral",
+            "enlace": "https://www.unpa.edu.ar/noticia/el-consejo-superior-aprobo-la-propuesta-academica-2027-de-la-unpa",
+            "provincia": "Santa Cruz",
+            "aclaracion": "UACO (Caleta Olivia)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Licenciatura en Sistemas",
             "universidad": "Universidad Nacional de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
-            "enlace": "",
+            "enlace": "https://www.untdf.edu.ar/institutos/idei/sistemas",
             "provincia": "Tierra del Fuego",
-            "aclaracion": ""
+            "aclaracion": "Instituto de Desarrollo Económico e Innovación - Ushuaia - Presencial (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Analista Universitario en Sistemas",
+            "universidad": "Universidad Nacional de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+            "enlace": "https://www.untdf.edu.ar/estudia-en-la-untdf/pregrado/analista/",
+            "provincia": "Tierra del Fuego",
+            "aclaracion": "Instituto de Desarrollo Económico e Innovación - Ushuaia - Presencial (3 años)"
         },
         {
             "categoria": "Universidades en Región Pampeana",
