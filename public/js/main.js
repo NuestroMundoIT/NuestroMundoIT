@@ -1085,13 +1085,13 @@ function resumenArbol(regiones) {
 const HEROES = {
     eventos: {
         badges: ["Comunidad IT", "Eventos"],
-        titulo: [["Eventos para ", ""], ["conectar ", "azul"], ["y ", ""], ["crecer", "amarillo"]],
+        titulo: [["Eventos para ", ""], ["conectar ", "azul"], ["y ", ""], ["crecer", ""]],
         descripcion: "Encontrá eventos del mundo IT para aprender, conocer gente y seguir creciendo en tecnología.",
         stats: (d) => [{ valor: String(contar(d.eventos)), etiqueta: "Eventos" }]
     },
     recursos_opensource: {
         badges: ["Open source", "Recursos"],
-        titulo: [["Recursos ", ""], ["open source ", "azul"], ["para ", ""], ["aprender", "amarillo"]],
+        titulo: [["Recursos ", ""], ["open source ", "azul"], ["para ", ""], ["aprender", ""]],
         descripcion: "Herramientas, repositorios y sitios abiertos para estudiar y practicar por tu cuenta.",
         stats: (d) => [
             { valor: String(contar(d.recursos_opensource)), etiqueta: "Recursos" },
@@ -1100,7 +1100,7 @@ const HEROES = {
     },
     universidades_gratuitas: {
         badges: ["Federal", "Públicas y no aranceladas"],
-        titulo: [["Universidades Públicas: ", ""], ["De Ushuaia ", "azul"], ["a ", ""], ["La Quiaca", "amarillo"]],
+        titulo: [["Universidades Públicas: ", ""], ["De Ushuaia ", "azul"], ["a ", ""], ["La Quiaca", ""]],
         descripcion: "Explorá carreras de grado, licenciaturas, ingenierías y tecnicaturas públicas y no aranceladas en cada rincón de nuestro país, además de centros de formación profesional y laboral.",
         stats: () => {
             const { unis, carreras, centros } = resumenArbol(obtenerArbol());

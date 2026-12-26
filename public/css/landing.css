@@ -1,0 +1,157 @@
+/* Estilos SOLO para la landing: todo cuelga de body.landing */
+@import url("https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800;900&display=swap");
+
+body.landing {
+  --oro: #f59e0b;
+  --terracota: #b45309;
+  --celeste: #74acdf;
+  --crema: #f5efe6;
+  --guarda: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='20'%3E%3Crect width='48' height='20' fill='%23090d16'/%3E%3Cpath fill='%23b45309' d='M24 2 34 10 24 18 14 10z'/%3E%3Cpath fill='%23f59e0b' d='M24 5 30 10 24 15 18 10z'/%3E%3Cpath fill='%23f5efe6' d='M24 8 27 10 24 12 21 10z'/%3E%3Cpath fill='%2374acdf' d='M0 0H8L12 10 8 20H0L4 10zM48 0H40L36 10 40 20H48L44 10z'/%3E%3C/svg%3E");
+
+  color: var(--crema);
+  background-color: #090d16;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(245, 239, 230, 0.018) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, rgba(180, 83, 9, 0.025) 0 1px, transparent 1px 6px);
+}
+
+/* Guardas pampa arriba y abajo */
+body.landing::before,
+body.landing::after {
+  content: "";
+  display: block;
+  height: 20px;
+  background: var(--guarda) repeat-x;
+  border-block: 1px solid rgba(180, 83, 9, 0.5);
+}
+
+/* Header */
+body.landing header {
+  border-bottom: 1px solid rgba(180, 83, 9, 0.3);
+}
+
+body.landing .logo h2 {
+  color: var(--crema);
+}
+
+body.landing .logo div p {
+  border: 1px solid rgba(116, 172, 223, 0.4);
+  background: rgba(116, 172, 223, 0.2);
+  color: var(--celeste);
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+body.landing .menu a:hover,
+body.landing .descargo-responsabilidad:hover {
+  color: var(--oro);
+}
+
+/* Hero */
+body.landing main {
+  background: radial-gradient(circle at 50% 35%, rgba(245, 158, 11, 0.12), rgba(180, 83, 9, 0.07) 28%, rgba(116, 172, 223, 0.05) 50%, transparent 74%);
+}
+
+body.landing .made-in-argentina {
+  padding-bottom: 10px;
+}
+
+body.landing .made-in-argentina div {
+  border-color: rgba(245, 158, 11, 0.45);
+  border-radius: 999px;
+  background: #1a1614;
+  color: var(--celeste);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+body.landing .made-in-argentina p::before {
+  content: "☀ ";
+  color: var(--oro);
+}
+
+body.landing .acerca-de-nosotros {
+  min-height: 0;
+  padding: 30px 20px;
+}
+
+body.landing .acerca-de-nosotros h1 {
+  font-family: "Bitter", Georgia, serif;
+  font-weight: 900;
+  color: var(--crema);
+  text-shadow: 0 4px 18px rgba(245, 158, 11, 0.18);
+}
+
+/* Rombo entre líneas celestes */
+body.landing .acerca-de-nosotros-presentacion::after {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 8px auto 24px;
+  background: var(--oro);
+  transform: rotate(45deg);
+  box-shadow: 20px -20px 0 -3px var(--celeste), -20px 20px 0 -3px var(--celeste);
+}
+
+/* Tarjetas de redes */
+body.landing .acerca-de-nosotros-redes {
+  min-height: 0;
+  padding-block: 20px 30px;
+}
+
+body.landing .acerca-de-nosotros-redes-instagram,
+body.landing .acerca-de-nosotros-redes-discord {
+  border: 2px solid rgba(180, 83, 9, 0.6);
+  border-top: 6px solid var(--oro);
+  background-color: #1a1614;
+  color: var(--oro);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.75);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+body.landing .acerca-de-nosotros-redes-discord {
+  border-color: rgba(116, 172, 223, 0.45);
+  border-top-color: var(--celeste);
+  color: var(--celeste);
+}
+
+body.landing .acerca-de-nosotros-redes a:hover > div {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px -10px #000, 0 0 24px -6px rgba(245, 158, 11, 0.3);
+}
+
+/* Texto y botón principal */
+body.landing .subtitulo1 {
+  min-height: 0;
+  padding-block-end: 60px;
+}
+
+body.landing .boton-index {
+  margin-top: 32px;
+  padding: 18px 36px;
+  border: 2px solid #fbbf24;
+  background: linear-gradient(90deg, var(--oro), var(--terracota));
+  color: #090d16;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  box-shadow: 0 10px 28px -6px rgba(245, 158, 11, 0.5);
+  transition: transform 0.2s;
+}
+
+body.landing .boton-index:hover {
+  transform: scale(1.02);
+}
+
+/* Footer */
+body.landing footer {
+  border-top: 1px solid rgba(180, 83, 9, 0.3);
+}
+
+body.landing footer h3 {
+  color: var(--oro);
+}

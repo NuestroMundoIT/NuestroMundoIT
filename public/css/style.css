@@ -5,7 +5,7 @@
   --color-accent: #74c0fc;
   --color-surface: #2b303f6c;
   --color-surface-solid: #1d212e;
-  --color-border-accent: rgba(116, 192, 252, 0.35);
+  --color-border-accent: rgba(116, 172, 223, 0.45);
   --color-muted: #9aa3b2;
 
   --font-heading: "Plus Jakarta Sans", sans-serif;
@@ -311,13 +311,11 @@ footer {
   border: 1px solid var(--color-surface);
   border-radius: 10px;
   background-color: var(--color-surface);
-  color: var(--color-accent);
 }
 
 .recorrido-menu a {
   display: inline-block;
   padding: 8px 14px;
-  color: inherit;
   font-family: var(--font-body);
   font-size: inherit;
   text-decoration: none;
@@ -974,10 +972,6 @@ footer {
   color: var(--color-accent);
 }
 
-.hero-amarillo {
-  color: #ffd43b;
-}
-
 .hero-descripcion {
   max-width: 560px;
   font-size: 0.95rem;
@@ -1458,3 +1452,98 @@ footer {
     text-align: left;
   }
 }
+/* ===== TEMA FOLKLÓRICO: pegar al FINAL de style.css ===== */
+:root {
+  --color-bg: #090d16;
+  --color-text: #f5efe6;
+  --color-accent: #74acdf;
+  --color-surface: rgba(58, 42, 30, 0.42);
+  --color-surface-solid: #1a1614;
+  --color-border-accent: rgba(180, 83, 9, 0.6);
+  --color-muted: #b5ada3;
+  --color-oro: #f59e0b;
+  --color-terracota: #b45309;
+  --font-heading: "Bitter", Georgia, serif;
+  --guarda: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='20'%3E%3Crect width='48' height='20' fill='%23090d16'/%3E%3Cpath fill='%23b45309' d='M24 2 34 10 24 18 14 10z'/%3E%3Cpath fill='%23f59e0b' d='M24 5 30 10 24 15 18 10z'/%3E%3Cpath fill='%23f5efe6' d='M24 8 27 10 24 12 21 10z'/%3E%3Cpath fill='%2374acdf' d='M0 0H8L12 10 8 20H0L4 10zM48 0H40L36 10 40 20H48L44 10z'/%3E%3C/svg%3E");
+}
+
+/* Fondo y guardas */
+body {
+  background-image:
+    repeating-linear-gradient(0deg, rgba(245, 239, 230, 0.018) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, rgba(180, 83, 9, 0.025) 0 1px, transparent 1px 6px);
+}
+body::before,
+body::after {
+  content: "";
+  display: block;
+  height: 20px;
+  background: var(--guarda) repeat-x;
+  border-block: 1px solid var(--color-border-accent);
+}
+
+/* Header y footer */
+header { border-bottom: 1px solid rgba(180, 83, 9, 0.3); }
+footer { border-top: 1px solid rgba(180, 83, 9, 0.3); }
+footer h3 { color: var(--color-oro); }
+.menu a:hover,
+.menu-footer a:hover,
+.descargo-responsabilidad:hover { color: var(--color-oro); }
+
+/* Tarjetas */
+.contenedor-recursos > div:not(.grupo-tarjetas, .banners-recomendados),
+.modo-universidades .tarjeta-universidad,
+.hero-stat {
+  border: 1px solid rgba(116, 172, 223, 0.45);
+  border-top: 3px solid var(--color-accent);
+  background: var(--color-surface-solid);
+}
+.contenedor-recursos:not(.modo-universidades) > div:not(.banners-recomendados):hover,
+.modo-universidades .tarjeta-universidad:hover {
+  border-color: var(--color-accent);
+  box-shadow: 0 12px 28px -12px #000, 0 0 20px -8px var(--color-accent);
+}
+
+/* Títulos y acentos */
+.hero-amarillo,
+.hero-stat strong,
+.modo-universidades .subtitulo-categoria,
+.contenedor-recursos:not(.modo-universidades) .subtitulo-categoria { color: var(--color-oro); }
+.subtitulo-categoria { font-family: var(--font-heading); }
+
+/* Navegación de categorías y chips */
+.recorrido-menu li,
+.chip { border: 1px solid var(--color-border-accent); }
+.chip:hover,
+.chip:focus-visible { border-color: var(--color-border-accent); }
+.chip[aria-pressed="true"] {
+  border-color: var(--color-border-accent);
+  background-color: var(--color-border-accent);
+  color: var(--color-bg);
+}
+
+/* Botones */
+.boton-recursos {
+  border: 2px solid var(--color-border-accent);
+  background: linear-gradient(90deg, var(--color-oro), var(--color-terracota));
+  color: var(--color-bg);
+  font-weight: 800;
+}
+.btn-reportar-item,
+.btn-copiar-enlace,
+.btn-limpiar-filtros,
+.input-buscador,
+.filtro-select {
+  border-color: var(--color-border-accent);
+  color: var(--color-text);
+}
+
+/* Banners, botón subir y tooltip */
+.contenedor-recursos:not(.modo-universidades) > div.banners-recomendados > a.banner-recomendado {
+  background: linear-gradient(90deg, var(--color-surface-solid), #2a1d14);
+}
+.banner-recomendado-tag { background: rgba(116, 172, 223, 0.15); }
+.boton-subir,
+.boton-subir.visible:hover,
+.tooltip-subir { background-color: var(--color-surface-solid); }
+.contenedor-sugerencias { border-block: 1px solid var(--color-border-accent); }
