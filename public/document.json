@@ -2189,9 +2189,17 @@
         },
         {
             "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura en Energías Renovables",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://exactas.unca.edu.ar/academ/carreras/ter.html",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Tecnología y Ciencias Aplicadas - Presencial (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
             "nombre": "Tecnicatura Universitaria en Diseño de Software",
             "universidad": "Universidad Nacional de Catamarca",
-            "enlace": "https://www.unca.edu.ar/tecno",
+            "enlace": "https://tecno.unca.edu.ar/tecnicatura-en-diseno-software",
             "provincia": "Catamarca",
             "aclaracion": "Facultad de Tecnología y Ciencias Aplicadas (3 años)"
         },
@@ -2199,7 +2207,7 @@
             "categoria": "Universidades en Región del Noroeste",
             "nombre": "Tecnicatura en Informática - Orientación Diseño Web",
             "universidad": "Universidad Nacional de Catamarca",
-            "enlace": "https://www.unca.edu.ar/pregrado",
+            "enlace": "https://exactas.unca.edu.ar/academ/carreras/ti-dw.html",
             "provincia": "Catamarca",
             "aclaracion": "Facultad de Ciencias Exactas y Naturales - Presencial (3 años)"
         },
@@ -2207,7 +2215,7 @@
             "categoria": "Universidades en Región del Noroeste",
             "nombre": "Tecnicatura en Informática - Orientación Mantenimiento de Equipos",
             "universidad": "Universidad Nacional de Catamarca",
-            "enlace": "https://www.unca.edu.ar/pregrado",
+            "enlace": "https://exactas.unca.edu.ar/academ/carreras/ti-me.html",
             "provincia": "Catamarca",
             "aclaracion": "Facultad de Ciencias Exactas y Naturales - Presencial (3 años)"
         },
@@ -2215,25 +2223,25 @@
             "categoria": "Universidades en Región del Noroeste",
             "nombre": "Tecnicatura en Informática - Orientación Redes",
             "universidad": "Universidad Nacional de Catamarca",
-            "enlace": "https://www.unca.edu.ar/pregrado",
+            "enlace": "https://exactas.unca.edu.ar/academ/carreras/ti-r.html",
             "provincia": "Catamarca",
-            "aclaracion": "Facultad de Ciencias Exactas y Naturales"
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales (3 años)"
         },
         {
             "categoria": "Universidades en Región del Noroeste",
             "nombre": "Tecnicatura en Ciencia de Datos",
             "universidad": "Universidad Nacional de Catamarca",
-            "enlace": "https://www.unca.edu.ar/pregrado",
+            "enlace": "https://exactas.unca.edu.ar/academ/carreras/tcd.pdf",
             "provincia": "Catamarca",
-            "aclaracion": "Facultad de Ciencias Exactas y Naturales"
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales (3 años)"
         },
         {
             "categoria": "Universidades en Región del Noroeste",
             "nombre": "Tecnicatura en Ciberseguridad",
             "universidad": "Universidad Nacional de Catamarca",
-            "enlace": "https://www.unca.edu.ar/pregrado",
+            "enlace": "https://exactas.unca.edu.ar/academ/carreras/tcs.pdf",
             "provincia": "Catamarca",
-            "aclaracion": "Facultad de Ciencias Exactas y Naturales"
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales (3 años)"
         },
         {
             "categoria": "Universidades en Región del Noroeste",
