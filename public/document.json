@@ -2189,6 +2189,70 @@
         },
         {
             "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Ingeniería en Alimentos",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://agrarias.unca.edu.ar/?page_id=26206",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Ciencias Agrarias - Presencial (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Ingeniería Agronómica",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://agrarias.unca.edu.ar/?page_id=26206",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Ciencias Agrarias - Presencial (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Ingeniería en Agrimensura",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://tecno.unca.edu.ar/ingenieria-en-agrimensura/",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Tecnología y Ciencias Aplicadas - Presencial (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Ingeniería de Minas",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://tecno.unca.edu.ar/ingenieria-de-minas/",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Tecnología y Ciencias Aplicadas - Presencial (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Ingeniería en Electrónica",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://tecno.unca.edu.ar/ingenieria-electronica/",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Tecnología y Ciencias Aplicadas - Presencial (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Licenciatura en Ciberseguridad",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://informes-exactas.unca.edu.ar/exactas_sitio/carreras/licenciatura-ciberseguridad.php",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales - Presencial (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Licenciatura en Ciencias de Datos",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://informes-exactas.unca.edu.ar/exactas_sitio/carreras/licenciatura-ciencias-datos.php",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales - Presencial (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Licenciatura en Energías Renovables",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://informes-exactas.unca.edu.ar/exactas_sitio/carreras/licenciatura-energias-renovables.php",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales - Presencial (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
             "nombre": "Tecnicatura en Energías Renovables",
             "universidad": "Universidad Nacional de Catamarca",
             "enlace": "https://exactas.unca.edu.ar/academ/carreras/ter.html",
