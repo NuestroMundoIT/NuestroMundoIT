@@ -2629,27 +2629,51 @@
         },
         {
             "categoria": "Universidades en Región Patagónica",
+            "nombre": "Ingeniería Electrónica",
+            "universidad": "Universidad Nacional de Río Negro",
+            "enlace": "https://www.unrn.edu.ar/carreras/Ingenieria-Electronica-109",
+            "provincia": "Río Negro",
+            "aclaracion": "Sede Andina (Bariloche) - 5 años. Título intermedio: Técnico/a Universitario/a en Electrónica (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
             "nombre": "Licenciatura en Sistemas",
             "universidad": "Universidad Nacional de Río Negro",
-            "enlace": "https://www.unrn.edu.ar/archivos/planes/16/Plan%20de%20Estudios%20Licenciatura%20en%20Sistemas%20PLAN%202022.docx%20(1).pdf",
+            "enlace": "https://www.unrn.edu.ar/carreras/Licenciatura-en-Sistemas-16",
             "provincia": "Río Negro",
-            "aclaracion": "Sede Atlántica (Viedma) - 5 años"
+            "aclaracion": "Sede Atlántica (Viedma) - 5 años. Título intermedio: Técnico/a Universitario/a en Programación (3 años)"
         },
         {
             "categoria": "Universidades en Región Patagónica",
-            "nombre": "Tecnicatura Universitaria en Desarrollo de Software",
+            "nombre": "Ingenieria Agronómica",
             "universidad": "Universidad Nacional de Río Negro",
-            "enlace": "",
+            "enlace": "https://www.unrn.edu.ar/carreras/Ingenieria-Agronomica-1",
             "provincia": "Río Negro",
-            "aclaracion": "SIN CONFIRMAR en fuentes oficiales: revisar antes de publicar"
+            "aclaracion": "Sede Atlántica (Viedma) - 5 años."
         },
         {
             "categoria": "Universidades en Región Patagónica",
-            "nombre": "Tecnicatura Universitaria en Ciencia de Datos",
+            "nombre": "Ingenieria Ambiental",
             "universidad": "Universidad Nacional de Río Negro",
-            "enlace": "",
+            "enlace": "https://www.unrn.edu.ar/carreras/Ingenieria-Ambiental-4",
             "provincia": "Río Negro",
-            "aclaracion": "SIN CONFIRMAR en fuentes oficiales: revisar antes de publicar"
+            "aclaracion": "Sede Atlántica (Viedma) - 5 años."
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Ingenieria en Biotecnología",
+            "universidad": "Universidad Nacional de Río Negro",
+            "enlace": "https://www.unrn.edu.ar/carreras/Ingenieria-en-Biotecnologia-2",
+            "provincia": "Río Negro",
+            "aclaracion": "Sede Atlántica (Viedma) - 5 años."
+        },
+        {
+            "categoria": "Universidades en Región Patagónica",
+            "nombre": "Ingenieria en Telecomunicaciones",
+            "universidad": "Universidad Nacional de Río Negro",
+            "enlace": "https://www.unrn.edu.ar/carreras/Ingenieria-en-Telecomunicaciones-6",
+            "provincia": "Río Negro",
+            "aclaracion": "Sede Atlántica (Viedma) - 5 años."
         },
         {
             "categoria": "Universidades en Región Patagónica",
@@ -2703,7 +2727,7 @@
             "categoria": "Universidades en Región Patagónica",
             "nombre": "Licenciatura en Informática",
             "universidad": "Universidad Nacional de la Patagonia San Juan Bosco",
-            "enlace": "https://www.ing.unp.edu.ar/dpto-informatica.html",
+            "enlace": "https://www.ing.unp.edu.ar/lic-informatica.html",
             "provincia": "Chubut",
             "aclaracion": "Comodoro Rivadavia / Puerto Madryn - (5 años)"
         },
@@ -2711,7 +2735,7 @@
             "categoria": "Universidades en Región Patagónica",
             "nombre": "Licenciatura en Sistemas",
             "universidad": "Universidad Nacional de la Patagonia San Juan Bosco",
-            "enlace": "https://www.ing.unp.edu.ar/dpto-informatica.html",
+            "enlace": "https://www.ing.unp.edu.ar/lic-sistemas.html",
             "provincia": "Chubut",
             "aclaracion": "Sede Trelew - Orientación Planificación, Gestión y Control de Proyectos (5 años)"
         },
