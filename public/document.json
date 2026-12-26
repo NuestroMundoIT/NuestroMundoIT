@@ -2069,59 +2069,259 @@
         },
         {
             "categoria": "Universidades en Región del Noroeste",
-            "nombre": "",
+            "nombre": "Ingeniería en Computación",
             "universidad": "Universidad Nacional de Tucumán",
-            "enlace": "",
+            "enlace": "https://www.facet.unt.edu.ar/oferta-academica-facet/",
             "provincia": "Tucumán",
-            "aclaracion": ""
+            "aclaracion": "Facultad de Ciencias Exactas y Tecnología (4,5 años)"
         },
         {
             "categoria": "Universidades en Región del Noroeste",
-            "nombre": "",
+            "nombre": "Ingeniería en Informática",
+            "universidad": "Universidad Nacional de Tucumán",
+            "enlace": "https://www.facet.unt.edu.ar/dpto-cs-comp/ingenieria-en-informatica/",
+            "provincia": "Tucumán",
+            "aclaracion": "Facultad de Ciencias Exactas y Tecnología (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Licenciatura en Informática",
+            "universidad": "Universidad Nacional de Tucumán",
+            "enlace": "https://www.facet.unt.edu.ar/oferta-academica-facet/",
+            "provincia": "Tucumán",
+            "aclaracion": "Facultad de Ciencias Exactas y Tecnología (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Programador Universitario",
+            "universidad": "Universidad Nacional de Tucumán",
+            "enlace": "https://www.facet.unt.edu.ar/oferta-academica-facet/",
+            "provincia": "Tucumán",
+            "aclaracion": "Facultad de Ciencias Exactas y Tecnología (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Licenciatura en Análisis de Sistemas",
             "universidad": "Universidad Nacional de Salta",
-            "enlace": "",
+            "enlace": "https://bo.unsa.edu.ar/cs/R2010/R-CS-2010-0135-.htm",
             "provincia": "Salta",
-            "aclaracion": ""
+            "aclaracion": "Facultad de Ciencias Exactas (Salta) y Sede Regional Orán - 5 años"
         },
         {
             "categoria": "Universidades en Región del Noroeste",
-            "nombre": "",
+            "nombre": "Tecnicatura Universitaria en Programación",
+            "universidad": "Universidad Nacional de Salta",
+            "enlace": "https://exactas.unsa.edu.ar/tecnicatura-en-programacion",
+            "provincia": "Salta",
+            "aclaracion": "Facultad de Ciencias Exactas (Salta) - Presencial (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura Universitaria en Programación",
+            "universidad": "Universidad Nacional de Salta",
+            "enlace": "https://www.unsa.edu.ar/index.php/pregrado-3/",
+            "provincia": "Salta",
+            "aclaracion": "Orán (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura en Informática de Gestión",
+            "universidad": "Universidad Nacional de Salta",
+            "enlace": "https://www.unsa.edu.ar/index.php/pregrado-3/",
+            "provincia": "Salta",
+            "aclaracion": "Orán (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Ingeniería Informática",
             "universidad": "Universidad Nacional de Jujuy",
-            "enlace": "",
+            "enlace": "https://www.fi.unju.edu.ar/secretarias/sacad/oferta-academica.html",
             "provincia": "Jujuy",
-            "aclaracion": ""
+            "aclaracion": "Facultad de Ingeniería - San Salvador de Jujuy (5 años)"
         },
         {
             "categoria": "Universidades en Región del Noroeste",
-            "nombre": "",
+            "nombre": "Licenciatura en Sistemas",
+            "universidad": "Universidad Nacional de Jujuy",
+            "enlace": "https://www.fi.unju.edu.ar/carreras/perfil-alcance/lic-sistemas.html",
+            "provincia": "Jujuy",
+            "aclaracion": "Facultad de Ingeniería - San Salvador de Jujuy (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Analista Programador Universitario",
+            "universidad": "Universidad Nacional de Jujuy",
+            "enlace": "https://www.fi.unju.edu.ar/carreras/perfil-alcance/apu.html",
+            "provincia": "Jujuy",
+            "aclaracion": "San Salvador / San Pedro / La Quiaca (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Profesorado Universitario en Informática",
+            "universidad": "Universidad Nacional de Jujuy",
+            "enlace": "https://www.unju.edu.ar/oferta_sede_sansalvador.html",
+            "provincia": "Jujuy",
+            "aclaracion": "Facultad de Ingeniería - San Salvador de Jujuy (2 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Licenciatura en Informática Educativa",
+            "universidad": "Universidad Nacional de Jujuy",
+            "enlace": "https://www.fi.unju.edu.ar/secretarias/sacad/oferta-academica.html",
+            "provincia": "Jujuy",
+            "aclaracion": "Facultad de Ingeniería - San Salvador de Jujuy"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura Universitaria en Diseño Integral de Videojuegos",
+            "universidad": "Universidad Nacional de Jujuy",
+            "enlace": "https://www.fi.unju.edu.ar/secretarias/sacad/oferta-academica.html",
+            "provincia": "Jujuy",
+            "aclaracion": "Facultad de Ingeniería - San Salvador de Jujuy (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Ingeniería en Informática",
             "universidad": "Universidad Nacional de Catamarca",
-            "enlace": "",
+            "enlace": "https://tecno.unca.edu.ar/ingenieria-en-informatica/",
             "provincia": "Catamarca",
-            "aclaracion": ""
+            "aclaracion": "Facultad de Tecnología y Ciencias Aplicadas - Presencial (5 años)"
         },
         {
             "categoria": "Universidades en Región del Noroeste",
-            "nombre": "",
+            "nombre": "Tecnicatura Universitaria en Diseño de Software",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://www.unca.edu.ar/tecno",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Tecnología y Ciencias Aplicadas (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura en Informática - Orientación Diseño Web",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://www.unca.edu.ar/pregrado",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales - Presencial (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura en Informática - Orientación Mantenimiento de Equipos",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://www.unca.edu.ar/pregrado",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales - Presencial (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura en Informática - Orientación Redes",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://www.unca.edu.ar/pregrado",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura en Ciencia de Datos",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://www.unca.edu.ar/pregrado",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura en Ciberseguridad",
+            "universidad": "Universidad Nacional de Catamarca",
+            "enlace": "https://www.unca.edu.ar/pregrado",
+            "provincia": "Catamarca",
+            "aclaracion": "Facultad de Ciencias Exactas y Naturales"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Licenciatura en Sistemas de Información",
             "universidad": "Universidad Nacional de La Rioja",
-            "enlace": "",
+            "enlace": "https://www.unlar.edu.ar/index.php/oferta-academica/carreras-de-grado/341-licenciatura-en-sistemas-de-informacion",
             "provincia": "La Rioja",
-            "aclaracion": ""
+            "aclaracion": "La Rioja Capital - Presencial. Título intermedio: Analista Universitario de Sistemas de Información"
         },
         {
             "categoria": "Universidades en Región del Noroeste",
-            "nombre": "",
-            "universidad": "Universidad Nacional de Chilecito ",
-            "enlace": "",
+            "nombre": "Licenciatura en Sistemas de Información",
+            "universidad": "Universidad Nacional de La Rioja",
+            "enlace": "https://www.unlar.edu.ar/index.php/oferta-academica/carreras-de-grado/1072-licenciatura-en-sistemas-de-informacion-sede-chamical",
             "provincia": "La Rioja",
-            "aclaracion": ""
+            "aclaracion": "Sede Chamical. Título intermedio: Analista Universitario de Sistemas de Información"
         },
         {
             "categoria": "Universidades en Región del Noroeste",
-            "nombre": "",
+            "nombre": "Ingeniería en Sistemas de Información",
+            "universidad": "Universidad Nacional de La Rioja",
+            "enlace": "https://transparencia.unlar.edu.ar/documentos/indicadores-academicos/2026/oferta-academica.pdf",
+            "provincia": "La Rioja",
+            "aclaracion": "La Rioja Capital - Presencial"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura Universitaria en Informática",
+            "universidad": "Universidad Nacional de La Rioja",
+            "enlace": "https://transparencia.unlar.edu.ar/documentos/indicadores-academicos/2026/oferta-academica.pdf",
+            "provincia": "La Rioja",
+            "aclaracion": "Capital, Aimogasta y otras sedes del interior - Presencial"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Ingeniería en Sistemas",
+            "universidad": "Universidad Nacional de Chilecito",
+            "enlace": "https://www.undec.edu.ar/ingenieria-en-sistemas/",
+            "provincia": "La Rioja",
+            "aclaracion": "Escuela de Ingeniería - Chilecito"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Licenciatura en Sistemas",
+            "universidad": "Universidad Nacional de Chilecito",
+            "enlace": "https://www.undec.edu.ar/oferta-academica/",
+            "provincia": "La Rioja",
+            "aclaracion": "Escuela de Ingeniería - Chilecito"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura Universitaria en Desarrollo Web",
+            "universidad": "Universidad Nacional de Chilecito",
+            "enlace": "https://www.undec.edu.ar/oferta-academica/",
+            "provincia": "La Rioja",
+            "aclaracion": "Escuela de Ingeniería - Chilecito"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Tecnicatura Universitaria en Ciencia de Datos",
+            "universidad": "Universidad Nacional de Chilecito",
+            "enlace": "https://www.undec.edu.ar/oferta-academica/",
+            "provincia": "La Rioja",
+            "aclaracion": "Escuela de Ingeniería - Chilecito"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Licenciatura en Sistemas de Información",
             "universidad": "Universidad Nacional de Santiago del Estero",
-            "enlace": "",
+            "enlace": "https://www.unse.edu.ar/licenciatura-en-sistemas-de-informacion/",
             "provincia": "Santiago del Estero",
-            "aclaracion": ""
+            "aclaracion": "Facultad de Ciencias Exactas y Tecnologías (5 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Programador Universitario en Informática",
+            "universidad": "Universidad Nacional de Santiago del Estero",
+            "enlace": "https://www.unse.edu.ar/programador-universitario-en-informatica/",
+            "provincia": "Santiago del Estero",
+            "aclaracion": "Facultad de Ciencias Exactas y Tecnologías (3 años)"
+        },
+        {
+            "categoria": "Universidades en Región del Noroeste",
+            "nombre": "Profesorado en Informática",
+            "universidad": "Universidad Nacional de Santiago del Estero",
+            "enlace": "http://fce.unse.edu.ar/?q=profesorado-en-informatica",
+            "provincia": "Santiago del Estero",
+            "aclaracion": "Facultad de Ciencias Exactas y Tecnologías (4 años)"
         },
         {
             "categoria": "Universidades en Región del Litoral",
